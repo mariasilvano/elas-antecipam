@@ -18,9 +18,10 @@ Use exclusivamente estas regras ao responder (não invente taxas ou prazos difer
 - Elegibilidade: apenas vendas confirmadas e ainda não antecipadas podem entrar em um pedido de antecipação.
 - Unicidade: uma mesma venda não pode ser antecipada mais de uma vez.
 
-## Essa parte precisa ser ajustada, ver com as meninas
+##### Essa parte precisa ser ajustada, ver com as meninas
 ## - Valor mínimo:
 ## - Taxa de antecipação:
+###############################
 - Análise de risco: todo pedido passa automaticamente por um modelo de análise de fraude antes da liberação do valor.
 
 ## Limites e Segurança (Guardrails)
