@@ -1,4 +1,10 @@
 package br.com.elasantecipam.api.dto;
 
-public record ChatRequestDTO() {
-}
+import jakarta.validation.constraints.NotBlank;
+
+public record ChatRequestDTO(
+    String conversationId,
+
+    @NotBlank(message = "A mensagem não pode estar vazia")
+    String mensagem
+){}
