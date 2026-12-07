@@ -9,6 +9,8 @@ import java.util.Optional;
 
 public interface VendaRepository extends JpaRepository<Venda, Long> {
 
+    List<Venda> findTop5ByLojaIsNullOrderByIdAsc(); // vendas livres, para atribuir a uma loja nova
+
     List<Venda> findByLojaIdOrderByDataVendaDesc(Long lojaId); // lista todas as vendas da loja
 
     List<Venda> findByLojaIdAndStatus(Long lojaId, StatusVenda status); // lista vendas disponíveis para antecipação

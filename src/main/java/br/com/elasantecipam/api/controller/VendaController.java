@@ -1,10 +1,7 @@
 package br.com.elasantecipam.api.controller;
 
-import br.com.elasantecipam.api.dto.VendaRequestDTO;
 import br.com.elasantecipam.api.dto.VendaResponseDTO;
 import br.com.elasantecipam.api.service.VendaService;
-import jakarta.validation.Valid;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -19,11 +16,6 @@ public class VendaController {
 
     public VendaController(VendaService vendaService) {
         this.vendaService = vendaService;
-    }
-
-    @PostMapping
-    public ResponseEntity<VendaResponseDTO> registrar(@RequestBody @Valid VendaRequestDTO dto) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(vendaService.registrar(dto));
     }
 
     @GetMapping("/loja/{lojaId}")
