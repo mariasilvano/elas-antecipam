@@ -1,0 +1,61 @@
+id_lojista,nome_fantasia,categoria_loja,cidade,uf,ticket_medio_loja,hora_abre,hora_fecha,data_cadastro
+1001,Cantinho da Jô,artesanato,Salvador,BA,154.61,9,18,2025-07-11
+1002,Encanto da Cris,salao_de_beleza,Recife,PE,154.33,9,20,2025-02-15
+1003,Cantinho da Ju,padaria,Rio de Janeiro,RJ,42.8,6,21,2023-07-11
+1004,Raiz da Ju,lanchonete,São Luís,MA,32.95,17,2,2023-10-28
+1005,Flor da Dani,farmacia,Rio de Janeiro,RJ,90.53,7,22,2025-05-26
+1006,Sol da Ana,artesanato,Belo Horizonte,MG,183.97,9,18,2025-12-27
+1007,Doce da Rosa,artesanato,São Paulo,SP,56.57,9,18,2023-12-02
+1008,Casa da Lia,padaria,Belo Horizonte,MG,44.03,6,21,2025-01-22
+1009,Cantinho da Cris,loja_de_roupas,Rio de Janeiro,RJ,112.09,9,20,2022-10-12
+1010,Bela da Ju,acaiteria,Manaus,AM,27.62,11,23,2024-10-01
+1011,Estrela da Ana,papelaria,Salvador,BA,69.94,8,19,2023-04-14
+1012,Sol da Dani,papelaria,Rio de Janeiro,RJ,60.95,8,19,2023-03-09
+1013,Doce da Dani,padaria,São Paulo,SP,38.61,6,21,2022-01-12
+1014,Estrela da Lu,lanchonete,Fortaleza,CE,41.06,17,2,2025-03-17
+1015,Doce da Lu,farmacia,Belém,PA,93.47,7,22,2022-06-21
+1016,Ponto da Ana,acaiteria,Rio de Janeiro,RJ,31.96,11,23,2025-02-21
+1017,Ponto da Cris,farmacia,Castanhal,PA,42.47,7,22,2023-04-01
+1018,Bela da Lu,acaiteria,Curitiba,PR,36.77,11,23,2023-09-05
+1019,Bela da Lia,padaria,São Paulo,SP,34.86,6,21,2023-03-17
+1020,Estrela da Lia,farmacia,Recife,PE,72.51,7,22,2024-09-23
+1021,Flor da Bia,papelaria,Manaus,AM,63.34,8,19,2022-05-16
+1022,Doce da Lia,acaiteria,Belo Horizonte,MG,21.35,11,23,2024-01-22
+1023,Cantinho da Bia,lanchonete,Fortaleza,CE,35.55,17,2,2023-07-26
+1024,Sol da Lia,lanchonete,Salvador,BA,29.13,17,2,2022-05-12
+1025,Encanto da Jô,moveis_e_decoracao,São Luís,MA,692.46,9,18,2024-11-15
+1026,Estrela da Cris,moveis_e_decoracao,Manaus,AM,699.47,9,18,2023-11-06
+1027,Encanto da Bia,salao_de_beleza,Fortaleza,CE,84.28,9,20,2023-11-15
+1028,Ponto da Ju,loja_de_roupas,São Paulo,SP,235.62,9,20,2022-09-23
+1029,Estrela da Mari,artesanato,Fortaleza,CE,144.1,9,18,2023-10-11
+1030,Casa da Mari,farmacia,Castanhal,PA,73.26,7,22,2022-05-07
+1031,Sol da Mari,salao_de_beleza,Ananindeua,PA,72.41,9,20,2022-08-05
+1032,Encanto da Lia,farmacia,São Paulo,SP,67.75,7,22,2024-05-21
+1033,Flor da Lu,farmacia,Manaus,AM,79.26,7,22,2023-12-31
+1034,Cantinho da Dani,pet_shop,Castanhal,PA,113.05,8,19,2023-02-05
+1035,Cantinho da Lu,farmacia,Rio de Janeiro,RJ,106.1,7,22,2022-02-02
+1036,Ponto da Rosa,pet_shop,Recife,PE,167.56,8,19,2022-06-12
+1037,Casa da Cris,loja_de_roupas,Ananindeua,PA,220.67,9,20,2024-12-26
+1038,Sol da Rosa,salao_de_beleza,Salvador,BA,156.99,9,20,2025-05-29
+1039,Encanto da Mari,loja_de_roupas,Ananindeua,PA,177.56,9,20,2023-03-13
+1040,Doce da Ju,padaria,Curitiba,PR,28.05,6,21,2022-03-09
+1041,Raiz da Ana,moveis_e_decoracao,Castanhal,PA,1379.87,9,18,2025-01-27
+1042,Ponto da Jô,pet_shop,Castanhal,PA,183.52,8,19,2023-04-19
+1043,Flor da Cris,lanchonete,São Luís,MA,34.19,17,2,2025-01-25
+1044,Bela da Ana,pet_shop,Curitiba,PR,192.98,8,19,2022-07-04
+1045,Estrela da Rosa,padaria,Belo Horizonte,MG,30.02,6,21,2025-12-28
+1046,Doce da Ana,padaria,Curitiba,PR,18.65,6,21,2024-10-13
+1047,Estrela da Dani,farmacia,Curitiba,PR,49.9,7,22,2022-07-16
+1048,Sol da Bia,pet_shop,Belém,PA,166.06,8,19,2024-01-03
+1049,Flor da Ju,moveis_e_decoracao,Recife,PE,1097.37,9,18,2024-04-12
+1050,Doce da Cris,salao_de_beleza,Belo Horizonte,MG,175.95,9,20,2023-09-21
+1051,Raiz da Jô,farmacia,Ananindeua,PA,102.78,7,22,2023-12-03
+1052,Raiz da Lu,salao_de_beleza,Salvador,BA,87.92,9,20,2025-04-10
+1053,Raiz da Cris,farmacia,São Paulo,SP,73.01,7,22,2024-06-23
+1054,Raiz da Lia,loja_de_roupas,Curitiba,PR,101.32,9,20,2022-06-07
+1055,Doce da Bia,farmacia,São Luís,MA,64.83,7,22,2025-05-21
+1056,Encanto da Ju,padaria,Rio de Janeiro,RJ,23.54,6,21,2022-09-06
+1057,Flor da Jô,padaria,Fortaleza,CE,35.42,6,21,2024-06-05
+1058,Bela da Mari,acaiteria,São Paulo,SP,27.16,11,23,2024-05-06
+1059,Ponto da Dani,salao_de_beleza,Belém,PA,160.02,9,20,2022-06-02
+1060,Raiz da Dani,salao_de_beleza,São Luís,MA,177.55,9,20,2025-09-15

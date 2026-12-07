@@ -1,0 +1,1161 @@
+id_venda,data_hora,id_lojista,categoria_loja,cidade,uf,ticket_medio_loja,cartao,bandeira,tipo_pagamento,parcelas,modo_captura,valor,cliente_novo,vendas_cartao_10min,fraude
+75464,2026-10-01 00:20,1023,lanchonete,Fortaleza,CE,35.55,C19998470,mastercard,debito,1,chip,27.01,nao,1,0
+75465,2026-10-01 08:37,1015,farmacia,Belém,PA,93.47,C66103064,mastercard,credito,1,chip,113.75,nao,1,0
+75466,2026-10-01 08:50,1048,pet_shop,Belém,PA,166.06,C20780419,elo,debito,1,aproximacao,107.28,sim,1,0
+75467,2026-10-01 09:50,1057,padaria,Fortaleza,CE,35.42,C37158837,mastercard,credito,1,aproximacao,21.8,nao,1,0
+75468,2026-10-01 10:06,1035,farmacia,Rio de Janeiro,RJ,106.1,C10277007,mastercard,debito,1,aproximacao,52.86,nao,1,0
+75469,2026-10-01 10:33,1036,pet_shop,Recife,PE,167.56,C73076851,elo,credito,1,chip,377.75,sim,1,0
+75470,2026-10-01 11:06,1044,pet_shop,Curitiba,PR,192.98,C10112261,visa,credito,4,chip,161.81,nao,1,0
+75471,2026-10-01 11:10,1052,salao_de_beleza,Salvador,BA,87.92,C12794762,visa,credito,1,chip,227.45,nao,1,0
+75472,2026-10-01 11:21,1032,farmacia,São Paulo,SP,67.75,C55346426,visa,credito,1,chip,77.97,sim,1,0
+75473,2026-10-01 11:33,1060,salao_de_beleza,São Luís,MA,177.55,C87772314,mastercard,credito,2,chip,154.67,nao,1,0
+75474,2026-10-01 12:26,1018,acaiteria,Curitiba,PR,36.77,C26883431,mastercard,debito,1,chip,17.43,nao,1,0
+75475,2026-10-01 12:40,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C62115535,mastercard,credito,1,aproximacao,140.33,sim,1,0
+75476,2026-10-01 12:43,1005,farmacia,Rio de Janeiro,RJ,90.53,C89128002,visa,credito,1,chip,85.87,nao,1,0
+75477,2026-10-01 13:22,1057,padaria,Fortaleza,CE,35.42,C36180534,mastercard,debito,1,aproximacao,19.92,sim,1,0
+75478,2026-10-01 13:38,1032,farmacia,São Paulo,SP,67.75,C14208739,visa,credito,1,aproximacao,50.9,nao,1,0
+75479,2026-10-01 13:48,1033,farmacia,Manaus,AM,79.26,C53334220,mastercard,debito,1,chip,82.65,nao,1,0
+75480,2026-10-01 13:55,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C83782797,elo,debito,1,digitada,289.01,nao,1,0
+75481,2026-10-01 13:56,1032,farmacia,São Paulo,SP,67.75,C11895531,elo,debito,1,aproximacao,52.05,sim,1,0
+75482,2026-10-01 14:04,1037,loja_de_roupas,Ananindeua,PA,220.67,C38107809,visa,debito,1,aproximacao,199.09,sim,1,0
+75483,2026-10-01 14:23,1019,padaria,São Paulo,SP,34.86,C63569155,mastercard,credito,1,aproximacao,60.57,nao,1,0
+75484,2026-10-01 14:47,1031,salao_de_beleza,Ananindeua,PA,72.41,C75299576,visa,credito,10,digitada,473.67,sim,1,0
+75485,2026-10-01 16:30,1033,farmacia,Manaus,AM,79.26,C78197413,mastercard,credito,1,aproximacao,65.16,sim,1,0
+75486,2026-10-01 16:51,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C91480795,elo,debito,1,chip,77.42,sim,1,0
+75487,2026-10-01 17:02,1054,loja_de_roupas,Curitiba,PR,101.32,C87007790,mastercard,credito,1,aproximacao,104.13,nao,1,0
+75488,2026-10-01 17:37,1001,artesanato,Salvador,BA,154.61,C22579156,visa,credito,1,aproximacao,358.48,nao,1,0
+75489,2026-10-01 18:28,1047,farmacia,Curitiba,PR,49.9,C21018985,mastercard,debito,1,aproximacao,49.73,sim,1,0
+75490,2026-10-01 18:29,1048,pet_shop,Belém,PA,166.06,C62916064,elo,credito,6,chip,1001.26,sim,1,0
+75491,2026-10-01 19:17,1043,lanchonete,São Luís,MA,34.19,C99874856,elo,credito,1,aproximacao,18.83,nao,1,0
+75492,2026-10-01 19:22,1005,farmacia,Rio de Janeiro,RJ,90.53,C18139665,amex,credito,1,chip,71.71,nao,1,0
+75493,2026-10-01 19:56,1016,desconhecida,Rio de Janeiro,RJ,31.96,C54072976,elo,debito,1,aproximacao,41.2,nao,1,0
+75494,2026-10-01 20:28,1013,padaria,São Paulo,SP,38.61,C99604956,mastercard,credito,1,aproximacao,48.96,nao,1,0
+75495,2026-10-01 21:15,1032,farmacia,São Paulo,SP,67.75,C35030202,visa,debito,1,chip,59.8,nao,1,0
+75496,2026-10-01 22:44,1043,lanchonete,São Luís,MA,34.19,C22449616,mastercard,debito,1,aproximacao,46.72,nao,1,0
+75497,2026-10-01 23:04,1043,lanchonete,São Luís,MA,34.19,C25328717,visa,debito,1,aproximacao,28.22,sim,1,0
+75498,2026-10-02 00:02,1043,lanchonete,São Luís,MA,34.19,C24097455,mastercard,debito,1,aproximacao,28.48,sim,1,0
+75499,2026-10-02 00:16,1055,farmacia,São Luís,MA,64.83,C68630874,visa,credito,12,digitada,2907.02,sim,1,1
+75500,2026-10-02 08:32,1047,farmacia,Curitiba,PR,49.9,C58504758,mastercard,credito,1,chip,35.57,nao,1,0
+75501,2026-10-02 09:54,1025,moveis_e_decoracao,São Luís,MA,692.46,C46781661,visa,credito,1,chip,610.01,sim,1,0
+75502,2026-10-02 10:13,1034,pet_shop,Castanhal,PA,113.05,C85168567,visa,credito,1,chip,140.36,nao,1,0
+75503,2026-10-02 11:11,1052,salao_de_beleza,Salvador,BA,87.92,C51563612,mastercard,debito,1,chip,120.53,nao,1,0
+75504,2026-10-02 11:37,1056,padaria,Rio de Janeiro,RJ,23.54,C17266175,elo,credito,1,chip,38.35,nao,1,0
+75505,2026-10-02 11:44,1025,moveis_e_decoracao,São Luís,MA,692.46,C32362698,elo,debito,1,aproximacao,580.8,nao,1,0
+75506,2026-10-02 12:22,1048,pet_shop,Belém,PA,166.06,C50904051,visa,debito,1,aproximacao,75.11,nao,1,0
+75507,2026-10-02 12:58,1001,artesanato,Salvador,BA,154.61,C87181492,visa,debito,1,aproximacao,69.6,nao,1,0
+75508,2026-10-02 12:59,1060,salao_de_beleza,São Luís,MA,177.55,C41980735,visa,credito,1,chip,260.68,nao,1,0
+75509,2026-10-02 13:15,1012,papelaria,Rio de Janeiro,RJ,60.95,C31788917,mastercard,credito,1,aproximacao,25.58,sim,1,0
+75510,2026-10-02 13:46,1005,farmacia,Rio de Janeiro,RJ,90.53,C84130704,mastercard,credito,1,aproximacao,85.6,sim,1,0
+75511,2026-10-02 15:14,1029,artesanato,Fortaleza,CE,144.1,C77649668,mastercard,debito,1,chip,384.89,nao,1,0
+75512,2026-10-02 15:21,1027,salao_de_beleza,Fortaleza,CE,84.28,C81492716,hipercard,credito,1,aproximacao,95.01,nao,1,0
+75513,2026-10-02 15:24,1008,padaria,Belo Horizonte,MG,44.03,C33174337,visa,debito,1,aproximacao,48.95,nao,1,0
+75514,2026-10-02 15:50,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C93640558,mastercard,credito,1,chip,181.66,nao,1,0
+75515,2026-10-02 16:13,1044,pet_shop,Curitiba,PR,192.98,C88996126,mastercard,credito,1,aproximacao,85.68,nao,1,0
+75516,2026-10-02 16:37,1026,moveis_e_decoracao,Manaus,AM,699.47,C86071475,visa,debito,1,chip,503.79,nao,1,0
+75517,2026-10-02 17:35,1030,farmacia,Castanhal,PA,73.26,C75638655,mastercard,debito,1,aproximacao,65.72,sim,1,0
+75518,2026-10-02 17:37,1027,salao_de_beleza,Fortaleza,CE,84.28,C20921673,mastercard,credito,1,aproximacao,95.69,nao,1,0
+75519,2026-10-02 17:49,1016,acaiteria,Rio de Janeiro,RJ,31.96,C97331881,elo,debito,1,chip,16.36,nao,1,0
+75520,2026-10-02 17:57,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C74619621,mastercard,debito,1,aproximacao,1722.94,nao,1,0
+75521,2026-10-02 18:40,1036,pet_shop,Recife,PE,167.56,C39269890,mastercard,credito,1,aproximacao,73.27,sim,1,0
+75522,2026-10-02 18:52,1053,farmacia,São Paulo,SP,73.01,C93475437,elo,credito,1,chip,41.78,nao,1,0
+75523,2026-10-02 18:57,1052,salao_de_beleza,Salvador,BA,87.92,C69287806,mastercard,debito,1,aproximacao,72.1,nao,1,0
+75524,2026-10-02 19:01,1015,farmacia,Belém,PA,93.47,C37093382,mastercard,credito,1,chip,74.49,sim,1,0
+75525,2026-10-02 19:23,1037,loja_de_roupas,Ananindeua,PA,220.67,C35257607,visa,debito,1,aproximacao,229.27,nao,1,0
+75526,2026-10-02 20:00,1035,farmacia,Rio de Janeiro,RJ,106.1,C22068226,visa,credito,1,aproximacao,53.54,nao,1,0
+75527,2026-10-02 21:56,1043,lanchonete,São Luís,MA,34.19,C95131115,visa,debito,1,aproximacao,27.83,nao,1,0
+75528,2026-10-02 23:07,1043,lanchonete,São Luís,MA,34.19,C89891293,mastercard,debito,1,chip,32.3,sim,1,0
+75529,2026-10-03 00:18,1027,salao_de_beleza,Fortaleza,CE,84.28,C41478439,visa,credito,8,digitada,1964.11,sim,1,1
+75530,2026-10-03 02:43,1033,farmacia,Manaus,AM,79.26,C40370601,elo,credito,8,digitada,1350.88,sim,1,1
+75531,2026-10-03 07:26,1013,padaria,São Paulo,SP,38.61,C94668014,mastercard,credito,1,chip,78.86,sim,1,0
+75532,2026-10-03 07:43,1005,farmacia,Rio de Janeiro,RJ,90.53,C19577757,elo,debito,1,aproximacao,222.76,nao,1,0
+75533,2026-10-03 08:00,1003,padaria,Rio de Janeiro,RJ,42.8,C63431380,visa,debito,1,chip,32.39,nao,1,0
+75534,2026-10-03 08:13,1017,farmacia,Castanhal,PA,42.47,C95654632,visa,debito,1,chip,47.79,nao,1,0
+75535,2026-10-03 08:40,1048,pet_shop,Belém,PA,166.06,C26161137,visa,credito,1,aproximacao,113.85,nao,1,0
+75536,2026-10-03 08:49,1048,desconhecida,Belém,PA,166.06,C26527400,mastercard,debito,1,chip,89.07,nao,1,0
+75537,2026-10-03 09:33,1056,padaria,Rio de Janeiro,RJ,23.54,C69093087,visa,credito,1,chip,15.55,sim,1,0
+75538,2026-10-03 09:54,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C34763727,elo,credito,2,chip,1317.22,nao,1,0
+75539,2026-10-03 09:59,1033,farmacia,Manaus,AM,79.26,C22401418,mastercard,debito,1,aproximacao,107.83,nao,1,0
+75540,2026-10-03 10:28,1019,padaria,São Paulo,SP,34.86,C11590190,visa,credito,1,aproximacao,27.45,nao,1,0
+75541,2026-10-03 10:39,1034,pet_shop,Castanhal,PA,113.05,C35810440,mastercard,debito,1,aproximacao,76.06,sim,1,0
+75542,2026-10-03 11:00,1034,pet_shop,Castanhal,PA,113.05,C86673984,mastercard,debito,1,aproximacao,103.62,nao,1,0
+75543,2026-10-03 11:04,1019,padaria,São Paulo,SP,34.86,C86019055,visa,credito,1,aproximacao,32.76,sim,1,0
+75544,2026-10-03 12:20,1005,farmacia,Rio de Janeiro,RJ,90.53,C60493755,mastercard,credito,2,aproximacao,170.39,sim,1,0
+75545,2026-10-03 12:28,1015,farmacia,Belém,PA,93.47,C75917215,visa,credito,1,aproximacao,97.15,nao,1,0
+75546,2026-10-03 12:36,1056,padaria,Rio de Janeiro,RJ,23.54,C60149841,visa,debito,1,aproximacao,32.82,sim,1,0
+75547,2026-10-03 12:36,1002,salao_de_beleza,Recife,PE,154.33,C20416238,visa,debito,1,aproximacao,61.99,sim,1,0
+75548,2026-10-03 13:02,1051,farmacia,Ananindeua,PA,102.78,C98077072,visa,credito,1,chip,74.45,nao,1,0
+75549,2026-10-03 13:30,1060,salao_de_beleza,São Luís,MA,177.55,C87772314,mastercard,debito,1,aproximacao,139.18,nao,1,0
+75550,2026-10-03 14:00,1012,papelaria,Rio de Janeiro,RJ,60.95,C52372611,mastercard,credito,1,chip,38.74,sim,1,0
+75551,2026-10-03 14:16,1052,salao_de_beleza,Salvador,BA,87.92,C82185298,elo,credito,1,chip,93.02,nao,1,0
+75552,2026-10-03 15:09,1016,acaiteria,Rio de Janeiro,RJ,31.96,C55736168,elo,credito,1,aproximacao,27.32,nao,1,0
+75553,2026-10-03 16:26,1048,pet_shop,Belém,PA,166.06,C77913729,mastercard,credito,4,chip,257.6,nao,1,0
+75554,2026-10-03 16:48,1038,salao_de_beleza,Salvador,BA,156.99,C98756517,mastercard,debito,1,chip,143.24,nao,1,0
+75555,2026-10-03 16:49,1027,salao_de_beleza,Fortaleza,CE,84.28,C55656343,hipercard,credito,1,chip,49.57,nao,1,0
+75556,2026-10-03 16:54,1031,salao_de_beleza,Ananindeua,PA,72.41,C16795780,elo,debito,1,chip,85.24,sim,1,0
+75557,2026-10-03 16:58,1011,papelaria,Salvador,BA,69.94,C76005275,mastercard,credito,1,aproximacao,42.69,nao,1,0
+75558,2026-10-03 17:08,1022,acaiteria,Belo Horizonte,MG,21.35,C58992671,mastercard,debito,1,aproximacao,29.13,sim,1,0
+75559,2026-10-03 17:30,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C85610344,elo,debito,1,chip,70.76,nao,1,0
+75560,2026-10-03 17:37,1006,artesanato,Belo Horizonte,MG,183.97,C13254643,mastercard,debito,1,aproximacao,486.41,nao,1,0
+75561,2026-10-03 18:21,1019,padaria,São Paulo,SP,34.86,C11590190,visa,credito,1,chip,28.6,nao,1,0
+75562,2026-10-03 20:39,1056,padaria,Rio de Janeiro,RJ,23.54,C69501919,elo,debito,1,aproximacao,11.72,sim,1,0
+75563,2026-10-03 21:11,1020,farmacia,Recife,PE,72.51,C37540910,mastercard,credito,1,chip,71.29,nao,1,0
+75564,2026-10-03 21:15,1032,farmacia,São Paulo,SP,67.75,C21799782,mastercard,credito,1,aproximacao,118.18,nao,1,0
+75565,2026-10-03 22:06,1023,lanchonete,Fortaleza,CE,35.55,C59604244,mastercard,credito,1,aproximacao,42.41,nao,1,0
+75566,2026-10-04 01:26,1014,lanchonete,Fortaleza,CE,41.06,C72171996,elo,debito,1,chip,25.02,nao,1,0
+75567,2026-10-04 04:06,1031,salao_de_beleza,Ananindeua,PA,72.41,C35011851,visa,credito,10,digitada,1436.04,sim,1,1
+75568,2026-10-04 08:47,1056,padaria,Rio de Janeiro,RJ,23.54,C43906060,mastercard,credito,1,chip,42.13,nao,1,0
+75569,2026-10-04 09:00,1031,salao_de_beleza,Ananindeua,PA,72.41,C87901528,visa,credito,1,aproximacao,127.55,nao,1,0
+75570,2026-10-04 09:17,1031,salao_de_beleza,Ananindeua,PA,72.41,C94184323,visa,debito,1,aproximacao,67.86,nao,1,0
+75571,2026-10-04 10:23,1025,moveis_e_decoracao,São Luís,MA,692.46,C58534026,mastercard,debito,1,aproximacao,1016.95,sim,1,0
+75572,2026-10-04 10:24,1049,moveis_e_decoracao,Recife,PE,1097.37,C25476431,mastercard,credito,5,aproximacao,1080.42,nao,1,0
+75573,2026-10-04 10:26,1002,salao_de_beleza,Recife,PE,154.33,C76140384,mastercard,debito,1,chip,180.13,nao,1,0
+75574,2026-10-04 10:40,1039,loja_de_roupas,Ananindeua,PA,177.56,C10386177,mastercard,credito,1,aproximacao,140.29,sim,1,0
+75575,2026-10-04 10:52,1056,padaria,Rio de Janeiro,RJ,23.54,C50260382,visa,debito,1,aproximacao,21.91,nao,1,0
+75576,2026-10-04 11:03,1058,acaiteria,São Paulo,SP,27.16,C45750997,mastercard,debito,1,aproximacao,33.04,nao,1,0
+75577,2026-10-04 11:06,1018,acaiteria,Curitiba,PR,36.77,C32918517,mastercard,credito,1,chip,49.76,nao,1,0
+75578,2026-10-04 11:26,1003,padaria,Rio de Janeiro,RJ,42.8,C70218193,mastercard,debito,1,aproximacao,52.42,sim,1,0
+75579,2026-10-04 11:43,1044,pet_shop,Curitiba,PR,192.98,C93961070,amex,debito,1,chip,406.91,nao,1,0
+75580,2026-10-04 12:21,1051,farmacia,Ananindeua,PA,102.78,C72998771,hipercard,debito,1,aproximacao,124.04,sim,1,0
+75581,2026-10-04 13:21,1045,padaria,Belo Horizonte,MG,30.02,C67740519,visa,debito,1,aproximacao,12.65,sim,1,0
+75582,2026-10-04 13:25,1025,moveis_e_decoracao,São Luís,MA,692.46,C86115323,visa,credito,10,chip,450.47,sim,1,0
+75583,2026-10-04 14:26,1016,acaiteria,Rio de Janeiro,RJ,31.96,C97331881,elo,debito,1,chip,16.94,nao,1,0
+75584,2026-10-04 15:23,1029,artesanato,Fortaleza,CE,144.1,C42258801,visa,credito,1,aproximacao,240.23,nao,1,0
+75586,2026-10-04 15:58,1017,farmacia,Castanhal,PA,42.47,C91703568,visa,debito,1,chip,32.58,nao,1,0
+75587,2026-10-04 16:26,1056,padaria,Rio de Janeiro,RJ,23.54,C59705202,mastercard,credito,1,chip,22.08,sim,1,0
+75588,2026-10-04 16:39,1044,pet_shop,Curitiba,PR,192.98,C51544757,mastercard,credito,1,chip,1293.01,sim,1,1
+75589,2026-10-04 16:43,1060,salao_de_beleza,São Luís,MA,177.55,C18152115,mastercard,credito,1,chip,165.62,nao,1,0
+75590,2026-10-04 16:43,1042,pet_shop,Castanhal,PA,183.52,C51559938,mastercard,credito,1,chip,97.81,nao,1,0
+75591,2026-10-04 17:03,1022,acaiteria,Belo Horizonte,MG,21.35,C30749529,visa,credito,1,aproximacao,11.26,nao,1,0
+75592,2026-10-04 17:06,1027,salao_de_beleza,Fortaleza,CE,84.28,C66236381,mastercard,debito,1,aproximacao,114.05,sim,1,0
+75593,2026-10-04 17:27,1012,papelaria,Rio de Janeiro,RJ,60.95,C85267386,visa,credito,1,chip,84.77,nao,1,0
+75594,2026-10-04 17:39,1058,acaiteria,São Paulo,SP,27.16,C56218465,mastercard,debito,1,chip,41.76,nao,1,0
+75595,2026-10-04 18:04,1027,salao_de_beleza,Fortaleza,CE,84.28,C33848934,mastercard,debito,1,aproximacao,119.99,nao,1,0
+75596,2026-10-04 18:31,1030,farmacia,Castanhal,PA,73.26,C98517715,visa,debito,1,aproximacao,68.73,nao,1,0
+75597,2026-10-04 18:32,1030,farmacia,Castanhal,PA,73.26,C90069077,visa,credito,1,chip,36.59,nao,1,0
+75598,2026-10-04 18:52,1039,loja_de_roupas,Ananindeua,PA,177.56,C91637769,visa,credito,1,aproximacao,63.29,nao,1,0
+75599,2026-10-04 18:59,1039,loja_de_roupas,Ananindeua,PA,177.56,C91637769,visa,credito,1,aproximacao,42.43,nao,2,0
+75600,2026-10-04 19:31,1046,padaria,Curitiba,PR,18.65,C79716149,mastercard,credito,1,chip,11.52,nao,1,0
+75601,2026-10-04 23:04,1024,lanchonete,Salvador,BA,29.13,C32218092,hipercard,debito,1,chip,34.12,nao,1,0
+75602,2026-10-05 01:12,1024,lanchonete,Salvador,BA,29.13,C54529087,visa,credito,1,chip,25.47,nao,1,0
+75603,2026-10-05 06:23,1008,padaria,Belo Horizonte,MG,44.03,C43873914,visa,credito,1,aproximacao,33.27,nao,1,0
+75604,2026-10-05 07:46,1033,farmacia,Manaus,AM,79.26,C94715173,visa,debito,1,aproximacao,85.89,nao,1,0
+75605,2026-10-05 08:16,1056,padaria,Rio de Janeiro,RJ,23.54,C43906060,elo,debito,1,chip,31.53,nao,1,0
+75606,2026-10-05 09:32,1012,papelaria,Rio de Janeiro,RJ,60.95,C24728861,visa,credito,1,aproximacao,191.51,sim,1,0
+75607,2026-10-05 09:45,1027,salao_de_beleza,Fortaleza,CE,84.28,C93174942,elo,credito,1,aproximacao,77.94,nao,1,0
+75608,2026-10-05 09:58,1029,artesanato,Fortaleza,CE,144.1,C18638856,visa,debito,1,aproximacao,232.28,sim,1,0
+75609,2026-10-05 10:05,1007,artesanato,São Paulo,SP,56.57,C13811549,visa,credito,1,aproximacao,61.41,nao,1,0
+75610,2026-10-05 10:31,1015,farmacia,Belém,PA,93.47,C19652773,visa,credito,1,aproximacao,64.65,nao,1,0
+75611,2026-10-05 10:42,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C89833709,mastercard,credito,1,aproximacao,105.12,sim,1,0
+75612,2026-10-05 10:50,1017,farmacia,Castanhal,PA,42.47,C36453290,visa,debito,1,aproximacao,26.71,sim,1,0
+75613,2026-10-05 10:52,1033,farmacia,Manaus,AM,79.26,C98611174,mastercard,credito,1,aproximacao,112.9,nao,1,0
+75614,2026-10-05 11:23,1055,farmacia,São Luís,MA,64.83,C75647523,mastercard,debito,1,aproximacao,63.94,nao,1,0
+75615,2026-10-05 12:11,1025,moveis_e_decoracao,São Luís,MA,692.46,C38655920,amex,credito,6,chip,777.59,nao,1,0
+75616,2026-10-05 12:16,1038,salao_de_beleza,Salvador,BA,156.99,C95505498,visa,debito,1,aproximacao,104.74,nao,1,0
+75617,2026-10-05 12:23,1056,padaria,Rio de Janeiro,RJ,23.54,C95258781,mastercard,credito,1,aproximacao,14.04,nao,1,0
+75618,2026-10-05 12:23,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C77097508,elo,credito,10,chip,1152.36,nao,1,0
+75619,2026-10-05 12:46,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C82358108,hipercard,debito,1,aproximacao,175.19,sim,1,0
+75620,2026-10-05 12:47,1025,moveis_e_decoracao,São Luís,MA,692.46,C71278598,visa,debito,1,aproximacao,638.23,sim,1,0
+75621,2026-10-05 12:48,1053,farmacia,São Paulo,SP,73.01,C69091537,mastercard,debito,1,aproximacao,142.73,nao,1,0
+75622,2026-10-05 12:55,1030,farmacia,Castanhal,PA,73.26,C48811503,visa,credito,1,aproximacao,78.84,sim,1,0
+75623,2026-10-05 13:12,1032,farmacia,São Paulo,SP,67.75,C71610586,visa,credito,1,chip,37.6,nao,1,0
+75624,2026-10-05 13:13,1005,farmacia,Rio de Janeiro,RJ,90.53,C15941886,mastercard,debito,1,aproximacao,72.72,sim,1,0
+75625,2026-10-05 13:16,1033,farmacia,Manaus,AM,79.26,C89525135,visa,credito,1,chip,48.68,nao,1,0
+75626,2026-10-05 13:44,1025,moveis_e_decoracao,São Luís,MA,692.46,C84094834,mastercard,credito,6,chip,745.32,nao,1,0
+75627,2026-10-05 13:51,1059,salao_de_beleza,Belém,PA,160.02,C97947345,mastercard,credito,3,aproximacao,169.66,nao,1,0
+75628,2026-10-05 14:09,1011,papelaria,Salvador,BA,69.94,C89776259,mastercard,credito,1,chip,116.81,nao,1,0
+75629,2026-10-05 14:18,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C20977206,visa,credito,1,chip,76.84,nao,1,0
+75630,2026-10-05 16:27,1029,artesanato,Fortaleza,CE,144.1,C98507536,mastercard,debito,1,aproximacao,325.87,nao,1,0
+75631,2026-10-05 16:42,1007,artesanato,São Paulo,SP,56.57,C76038661,visa,credito,1,chip,40.93,sim,1,0
+75632,2026-10-05 16:54,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C91929421,amex,credito,4,aproximacao,812.0,nao,1,0
+75633,2026-10-05 17:05,1031,salao_de_beleza,Ananindeua,PA,72.41,C82448701,visa,credito,1,aproximacao,102.99,nao,1,0
+75634,2026-10-05 17:11,1054,loja_de_roupas,Curitiba,PR,101.32,C38606145,mastercard,debito,1,chip,63.49,sim,1,0
+75635,2026-10-05 18:25,1051,farmacia,Ananindeua,PA,102.78,C35695809,mastercard,credito,1,aproximacao,121.0,sim,1,0
+75636,2026-10-05 18:52,1010,acaiteria,Manaus,AM,27.62,C27727577,elo,debito,1,aproximacao,53.7,nao,1,0
+75637,2026-10-05 19:38,1028,loja_de_roupas,São Paulo,SP,235.62,C22416999,mastercard,debito,1,aproximacao,344.17,sim,1,0
+75638,2026-10-05 19:41,1022,acaiteria,Belo Horizonte,MG,21.35,C28926835,visa,credito,1,aproximacao,11.76,sim,1,0
+75639,2026-10-05 19:46,1030,farmacia,Castanhal,PA,73.26,C69167062,visa,debito,1,aproximacao,70.4,nao,1,0
+75640,2026-10-05 19:49,1057,padaria,Fortaleza,CE,35.42,C56987618,mastercard,debito,1,chip,41.78,nao,1,0
+75641,2026-10-05 20:04,1035,farmacia,Rio de Janeiro,RJ,106.1,C40895858,mastercard,credito,1,aproximacao,133.16,sim,1,0
+75642,2026-10-05 20:10,1053,farmacia,São Paulo,SP,73.01,C20406239,visa,credito,3,chip,457.28,sim,1,0
+75643,2026-10-05 20:38,1043,lanchonete,São Luís,MA,34.19,C50901618,visa,credito,1,aproximacao,36.85,nao,1,0
+75644,2026-10-05 22:04,1016,acaiteria,Rio de Janeiro,RJ,31.96,C59474420,visa,credito,1,chip,20.9,sim,1,0
+75645,2026-10-05 22:50,1023,lanchonete,Fortaleza,CE,35.55,C54055180,visa,debito,1,aproximacao,25.35,nao,1,0
+75646,2026-10-05 22:57,1022,acaiteria,Belo Horizonte,MG,21.35,C86678729,elo,debito,1,aproximacao,16.57,nao,1,0
+75647,2026-10-06 01:34,1025,moveis_e_decoracao,São Luís,MA,692.46,C90989759,elo,credito,12,digitada,4715.01,sim,1,1
+75648,2026-10-06 03:53,1038,salao_de_beleza,Salvador,BA,156.99,C33561078,hipercard,credito,10,digitada,1286.96,sim,1,1
+75649,2026-10-06 08:14,1053,farmacia,São Paulo,SP,73.01,C39250559,mastercard,debito,1,aproximacao,118.64,sim,1,0
+75650,2026-10-06 09:28,1051,farmacia,Ananindeua,PA,102.78,C82557186,visa,debito,1,chip,44.23,nao,1,0
+75651,2026-10-06 09:32,1013,padaria,São Paulo,SP,38.61,C86034980,visa,debito,1,chip,31.1,sim,1,0
+75652,2026-10-06 10:01,1039,loja_de_roupas,Ananindeua,PA,177.56,C95100917,visa,debito,1,aproximacao,61.64,sim,1,0
+75653,2026-10-06 10:14,1034,pet_shop,Castanhal,PA,113.05,C90650987,mastercard,credito,2,aproximacao,192.87,nao,1,0
+75654,2026-10-06 10:58,1019,padaria,São Paulo,SP,34.86,C98245917,amex,debito,1,chip,17.1,nao,1,0
+75655,2026-10-06 11:45,1037,loja_de_roupas,Ananindeua,PA,220.67,C35257607,visa,credito,1,aproximacao,197.64,nao,1,0
+75656,2026-10-06 12:00,1028,loja_de_roupas,São Paulo,SP,235.62,C73471252,visa,credito,1,chip,184.87,sim,1,0
+75657,2026-10-06 12:00,1027,salao_de_beleza,Fortaleza,CE,84.28,C72378588,visa,credito,1,aproximacao,74.67,nao,1,0
+75658,2026-10-06 12:27,1049,moveis_e_decoracao,Recife,PE,1097.37,C57264014,mastercard,credito,3,aproximacao,1617.9,nao,1,0
+75659,2026-10-06 13:10,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C83782797,visa,credito,1,chip,173.01,nao,1,0
+75660,2026-10-06 13:14,1011,papelaria,Salvador,BA,69.94,C15035258,visa,credito,1,aproximacao,88.53,nao,1,0
+75661,2026-10-06 13:52,1021,papelaria,Manaus,AM,63.34,C96379706,amex,debito,1,chip,42.85,nao,1,0
+75662,2026-10-06 14:09,1035,farmacia,Rio de Janeiro,RJ,106.1,C77236786,mastercard,debito,1,chip,81.29,nao,1,0
+75663,2026-10-06 14:15,1048,pet_shop,Belém,PA,166.06,C79214642,elo,credito,2,aproximacao,193.47,sim,1,0
+75664,2026-10-06 14:21,1027,salao_de_beleza,Fortaleza,CE,84.28,C99377612,hipercard,credito,2,aproximacao,200.29,nao,1,0
+75665,2026-10-06 14:32,1060,salao_de_beleza,São Luís,MA,177.55,C86444900,elo,debito,1,chip,399.96,nao,1,0
+75666,2026-10-06 15:07,1025,moveis_e_decoracao,São Luís,MA,692.46,C79564364,visa,credito,5,chip,2505.17,nao,1,0
+75667,2026-10-06 15:19,1030,farmacia,Castanhal,PA,73.26,C71377787,elo,credito,1,chip,52.2,nao,1,0
+75668,2026-10-06 15:26,1019,padaria,São Paulo,SP,34.86,C19144029,hipercard,credito,1,aproximacao,37.3,sim,1,0
+75669,2026-10-06 16:10,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C52675185,mastercard,credito,1,chip,79.36,nao,1,0
+75670,2026-10-06 16:10,1034,pet_shop,Castanhal,PA,113.05,C10483559,mastercard,credito,1,chip,129.77,sim,1,0
+75671,2026-10-06 16:21,1005,farmacia,Rio de Janeiro,RJ,90.53,C88595682,amex,debito,1,chip,62.41,sim,1,0
+75672,2026-10-06 16:36,1037,loja_de_roupas,Ananindeua,PA,220.67,C57792403,mastercard,debito,1,aproximacao,451.35,nao,1,0
+75673,2026-10-06 16:39,1033,farmacia,Manaus,AM,79.26,C32027244,visa,credito,1,aproximacao,75.24,nao,1,0
+75674,2026-10-06 17:20,1059,salao_de_beleza,Belém,PA,160.02,C28523781,mastercard,debito,1,chip,408.36,nao,1,0
+75675,2026-10-06 18:38,1003,padaria,Rio de Janeiro,RJ,42.8,C92704607,visa,credito,1,aproximacao,31.77,nao,1,0
+75676,2026-10-06 19:25,1031,salao_de_beleza,Ananindeua,PA,72.41,C18987622,visa,debito,1,chip,76.99,nao,1,0
+75677,2026-10-06 19:44,1016,acaiteria,Rio de Janeiro,RJ,31.96,C51847611,visa,debito,1,aproximacao,47.27,nao,1,0
+75678,2026-10-06 19:57,1056,padaria,Rio de Janeiro,RJ,23.54,C55582692,elo,credito,1,aproximacao,24.45,nao,1,0
+75679,2026-10-06 20:40,1043,lanchonete,São Luís,MA,34.19,C61388033,mastercard,credito,1,chip,37.52,nao,1,0
+75680,2026-10-06 20:46,1008,padaria,Belo Horizonte,MG,44.03,C51270457,elo,credito,1,aproximacao,33.48,nao,1,0
+75681,2026-10-06 22:54,1024,lanchonete,Salvador,BA,29.13,C18083871,elo,credito,1,chip,44.76,nao,1,0
+75682,2026-10-07 04:28,1004,lanchonete,São Luís,MA,32.95,C93750997,visa,credito,10,chip,1089.23,sim,1,1
+75683,2026-10-07 05:45,1011,papelaria,Salvador,BA,69.94,C69822042,visa,credito,8,digitada,845.64,sim,1,1
+75684,2026-10-07 07:36,1005,farmacia,Rio de Janeiro,RJ,90.53,C62630089,hipercard,credito,1,aproximacao,48.28,sim,1,0
+75685,2026-10-07 08:34,1030,farmacia,Castanhal,PA,73.26,C37918074,mastercard,credito,1,aproximacao,100.71,sim,1,0
+75686,2026-10-07 09:25,1021,papelaria,Manaus,AM,63.34,C68652888,mastercard,credito,1,aproximacao,103.24,sim,1,0
+75687,2026-10-07 09:34,1025,moveis_e_decoracao,São Luís,MA,692.46,C20167052,mastercard,credito,3,aproximacao,752.33,nao,1,0
+75688,2026-10-07 09:46,1005,farmacia,Rio de Janeiro,RJ,90.53,C59005901,elo,credito,1,chip,105.17,nao,1,0
+75689,2026-10-07 09:57,1049,moveis_e_decoracao,Recife,PE,1097.37,C62719419,visa,credito,2,chip,1349.13,nao,1,0
+75690,2026-10-07 10:27,1051,farmacia,Ananindeua,PA,102.78,C24719798,elo,credito,3,chip,1402.59,sim,1,1
+75691,2026-10-07 10:46,1048,pet_shop,Belém,PA,166.06,C75772562,mastercard,credito,1,aproximacao,238.13,sim,1,0
+75692,2026-10-07 10:49,1056,padaria,Rio de Janeiro,RJ,23.54,C17197345,hipercard,credito,1,chip,50.07,sim,1,0
+75693,2026-10-07 11:37,1016,acaiteria,Rio de Janeiro,RJ,31.96,C36799951,mastercard,debito,1,aproximacao,35.13,nao,1,0
+75694,2026-10-07 11:49,1021,papelaria,Manaus,AM,63.34,C61492757,visa,credito,1,chip,61.99,nao,1,0
+75695,2026-10-07 12:04,1020,farmacia,Recife,PE,72.51,C11125622,visa,credito,1,aproximacao,80.64,sim,1,0
+75696,2026-10-07 12:04,1025,moveis_e_decoracao,São Luís,MA,692.46,C92691431,visa,credito,4,aproximacao,486.73,nao,1,0
+75697,2026-10-07 13:00,1032,farmacia,São Paulo,SP,67.75,C27837750,mastercard,credito,1,aproximacao,25.87,nao,1,0
+75698,2026-10-07 13:13,1025,moveis_e_decoracao,São Luís,MA,692.46,C47262348,mastercard,debito,1,chip,1173.0,nao,1,0
+75699,2026-10-07 13:37,1052,salao_de_beleza,Salvador,BA,87.92,C41115772,mastercard,debito,1,aproximacao,229.49,nao,1,0
+75700,2026-10-07 13:51,1012,papelaria,Rio de Janeiro,RJ,60.95,C73486572,elo,credito,1,chip,62.48,nao,1,0
+75701,2026-10-07 13:52,1044,pet_shop,Curitiba,PR,192.98,C24015309,visa,credito,1,chip,293.56,nao,1,0
+75702,2026-10-07 14:06,1049,moveis_e_decoracao,Recife,PE,1097.37,C52848258,elo,credito,3,aproximacao,869.43,nao,1,0
+75703,2026-10-07 14:38,1034,pet_shop,Castanhal,PA,113.05,C79511768,visa,debito,1,aproximacao,186.32,nao,1,0
+75704,2026-10-07 15:04,1038,salao_de_beleza,Salvador,BA,156.99,C69395617,visa,debito,1,chip,184.76,nao,1,0
+75705,2026-10-07 15:05,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C64988879,elo,credito,1,aproximacao,101.59,nao,1,0
+75706,2026-10-07 15:11,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C65322823,visa,debito,1,chip,135.31,nao,1,0
+75707,2026-10-07 15:46,1027,salao_de_beleza,Fortaleza,CE,84.28,C86446229,mastercard,credito,1,aproximacao,97.62,sim,1,0
+75708,2026-10-07 15:50,1058,acaiteria,São Paulo,SP,27.16,C97462343,visa,debito,1,aproximacao,15.67,nao,1,0
+75709,2026-10-07 15:56,1006,artesanato,Belo Horizonte,MG,183.97,C15150874,elo,credito,1,aproximacao,120.72,nao,1,0
+75710,2026-10-07 16:09,1039,loja_de_roupas,Ananindeua,PA,177.56,C23669731,visa,credito,1,aproximacao,119.09,sim,1,0
+75711,2026-10-07 16:21,1044,pet_shop,Curitiba,PR,192.98,C20066032,mastercard,credito,1,chip,126.17,nao,1,0
+75712,2026-10-07 18:02,1040,padaria,Curitiba,PR,28.05,C89861699,visa,credito,1,chip,58.53,nao,1,0
+75713,2026-10-07 21:39,1043,lanchonete,São Luís,MA,34.19,C27333174,visa,credito,1,aproximacao,53.33,nao,1,0
+75714,2026-10-07 22:13,1018,acaiteria,Curitiba,PR,36.77,C55250251,mastercard,credito,1,digitada,50.33,sim,1,1
+75715,2026-10-07 22:14,1018,acaiteria,Curitiba,PR,36.77,C55250251,elo,credito,1,aproximacao,11.45,sim,2,1
+75716,2026-10-07 22:15,1018,acaiteria,Curitiba,PR,36.77,C55250251,visa,credito,1,digitada,14.89,sim,3,1
+75717,2026-10-07 22:17,1018,acaiteria,Curitiba,PR,36.77,C55250251,mastercard,credito,1,digitada,43.92,sim,4,1
+75718,2026-10-07 22:37,1004,lanchonete,São Luís,MA,32.95,C20663071,visa,credito,1,chip,61.75,nao,1,0
+75719,2026-10-08 00:53,1004,lanchonete,São Luís,MA,32.95,C44017201,mastercard,credito,1,aproximacao,16.5,sim,1,0
+75720,2026-10-08 01:36,1004,lanchonete,São Luís,MA,32.95,C21512945,mastercard,credito,1,chip,31.32,nao,1,0
+75721,2026-10-08 04:33,1043,lanchonete,São Luís,MA,34.19,C32617505,mastercard,credito,10,digitada,956.72,sim,1,1
+75722,2026-10-08 06:38,1046,padaria,Curitiba,PR,18.65,C55367566,elo,credito,1,aproximacao,8.14,sim,1,0
+75723,2026-10-08 07:15,1005,farmacia,Rio de Janeiro,RJ,90.53,C69917465,visa,credito,1,chip,87.01,nao,1,0
+75724,2026-10-08 08:07,1035,farmacia,Rio de Janeiro,RJ,106.1,C88711762,elo,debito,1,aproximacao,90.64,nao,1,0
+75725,2026-10-08 09:28,1027,salao_de_beleza,Fortaleza,CE,84.28,C93174942,mastercard,credito,1,chip,66.44,nao,1,0
+75726,2026-10-08 09:44,1049,moveis_e_decoracao,Recife,PE,1097.37,C48046063,mastercard,credito,5,aproximacao,815.58,nao,1,0
+75727,2026-10-08 10:04,1013,padaria,São Paulo,SP,38.61,C51207407,elo,credito,1,aproximacao,34.01,sim,1,0
+75728,2026-10-08 10:36,1052,salao_de_beleza,Salvador,BA,87.92,C38864399,mastercard,debito,1,chip,39.18,nao,1,0
+75729,2026-10-08 10:58,1048,pet_shop,Belém,PA,166.06,C41367476,mastercard,debito,1,aproximacao,128.64,nao,1,0
+75730,2026-10-08 10:59,1012,papelaria,Rio de Janeiro,RJ,60.95,C87089322,visa,credito,1,aproximacao,128.09,nao,1,0
+75731,2026-10-08 11:46,1053,farmacia,São Paulo,SP,73.01,C69091537,hipercard,debito,1,chip,90.7,nao,1,0
+75732,2026-10-08 12:10,1026,moveis_e_decoracao,Manaus,AM,699.47,C90101751,hipercard,credito,5,aproximacao,961.59,nao,1,0
+75733,2026-10-08 12:48,1039,loja_de_roupas,Ananindeua,PA,177.56,C27054563,elo,credito,3,chip,200.17,nao,1,0
+75734,2026-10-08 13:02,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C53187338,visa,debito,1,chip,1134.06,sim,1,0
+75735,2026-10-08 13:39,1015,farmacia,Belém,PA,93.47,C55640483,visa,debito,1,aproximacao,76.65,nao,1,0
+75736,2026-10-08 13:39,1016,acaiteria,Rio de Janeiro,RJ,31.96,C96692927,mastercard,credito,1,aproximacao,27.37,nao,1,0
+75737,2026-10-08 13:52,1007,artesanato,São Paulo,SP,56.57,C13811549,hipercard,credito,1,chip,28.85,nao,1,0
+75738,2026-10-08 14:20,1036,pet_shop,Recife,PE,167.56,C92388202,visa,debito,1,chip,614.56,nao,1,0
+75739,2026-10-08 14:52,1007,artesanato,São Paulo,SP,56.57,C89573114,visa,debito,1,aproximacao,35.81,nao,1,0
+75740,2026-10-08 15:11,1025,moveis_e_decoracao,São Luís,MA,692.46,C86384673,mastercard,credito,4,aproximacao,660.21,sim,1,0
+75741,2026-10-08 15:19,1007,artesanato,São Paulo,SP,56.57,C27373734,visa,credito,1,aproximacao,42.94,nao,1,0
+75742,2026-10-08 16:14,1032,farmacia,São Paulo,SP,67.75,C39445052,visa,debito,1,aproximacao,65.25,sim,1,0
+75743,2026-10-08 17:33,1048,pet_shop,Belém,PA,166.06,C76125261,visa,credito,1,chip,112.77,nao,1,0
+75744,2026-10-08 17:56,1018,acaiteria,Curitiba,PR,36.77,C78104967,elo,debito,1,chip,111.09,sim,1,0
+75745,2026-10-08 18:50,1004,lanchonete,São Luís,MA,32.95,C86548031,visa,debito,1,chip,14.49,nao,1,0
+75746,2026-10-08 19:32,1005,farmacia,Rio de Janeiro,RJ,90.53,C33757499,hipercard,debito,1,digitada,50.93,sim,1,0
+75747,2026-10-08 19:42,1016,acaiteria,Rio de Janeiro,RJ,31.96,C77498518,visa,debito,1,chip,52.97,nao,1,0
+75748,2026-10-08 20:47,1056,padaria,Rio de Janeiro,RJ,23.54,C78500662,mastercard,debito,1,aproximacao,24.95,sim,1,0
+75749,2026-10-08 23:10,1004,lanchonete,São Luís,MA,32.95,C81570065,mastercard,debito,1,aproximacao,35.67,nao,1,0
+75750,2026-10-09 06:29,1056,padaria,Rio de Janeiro,RJ,23.54,C62309000,elo,debito,1,chip,63.95,nao,1,0
+75751,2026-10-09 07:03,1057,padaria,Fortaleza,CE,35.42,C94477795,visa,credito,3,chip,148.54,sim,1,0
+75752,2026-10-09 07:29,1005,farmacia,Rio de Janeiro,RJ,90.53,C11147974,hipercard,credito,1,chip,54.24,sim,1,0
+75753,2026-10-09 08:35,1019,padaria,São Paulo,SP,34.86,C89865519,hipercard,debito,1,aproximacao,42.31,nao,1,0
+75754,2026-10-09 08:39,1015,farmacia,Belém,PA,93.47,C68869216,elo,debito,1,chip,130.9,nao,1,0
+75755,2026-10-09 08:44,1011,papelaria,Salvador,BA,69.94,C82719845,mastercard,debito,1,chip,99.33,sim,1,0
+75756,2026-10-09 09:00,1036,pet_shop,Recife,PE,167.56,C67485154,mastercard,debito,1,chip,133.72,sim,1,0
+75757,2026-10-09 09:42,1019,padaria,São Paulo,SP,34.86,C30342546,visa,debito,1,aproximacao,65.08,sim,1,0
+75758,2026-10-09 09:51,1036,pet_shop,Recife,PE,167.56,C21309746,mastercard,credito,1,digitada,82.83,nao,1,0
+75759,2026-10-09 11:24,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C10670083,visa,credito,3,aproximacao,710.14,sim,1,1
+75760,2026-10-09 11:38,1045,padaria,Belo Horizonte,MG,30.02,C14627723,visa,credito,1,aproximacao,28.48,nao,1,0
+75761,2026-10-09 11:48,1006,artesanato,Belo Horizonte,MG,183.97,C91957440,mastercard,debito,1,chip,247.93,nao,1,0
+75762,2026-10-09 12:48,1060,salao_de_beleza,São Luís,MA,177.55,C42791282,visa,debito,1,chip,183.74,nao,1,0
+75763,2026-10-09 13:16,1048,pet_shop,Belém,PA,166.06,C66396922,visa,credito,2,aproximacao,310.54,sim,1,0
+75764,2026-10-09 13:35,1012,papelaria,Rio de Janeiro,RJ,60.95,C48352471,mastercard,credito,1,chip,78.75,sim,1,0
+75765,2026-10-09 13:37,1011,papelaria,Salvador,BA,69.94,C16485323,visa,credito,1,chip,87.36,nao,1,0
+75766,2026-10-09 14:19,1002,salao_de_beleza,Recife,PE,154.33,C89328895,elo,debito,1,chip,118.92,sim,1,0
+75767,2026-10-09 14:59,1049,moveis_e_decoracao,Recife,PE,1097.37,C28131090,mastercard,credito,3,chip,2035.71,sim,1,0
+75768,2026-10-09 15:14,1060,salao_de_beleza,São Luís,MA,177.55,C41311069,mastercard,debito,1,chip,136.31,nao,1,0
+75769,2026-10-09 15:29,1022,acaiteria,Belo Horizonte,MG,21.35,C13487619,visa,credito,1,chip,23.73,sim,1,0
+75770,2026-10-09 15:35,1021,papelaria,Manaus,AM,63.34,C43162138,elo,debito,1,aproximacao,29.72,sim,1,0
+75771,2026-10-09 15:55,1001,artesanato,Salvador,BA,154.61,C44658054,visa,debito,1,aproximacao,160.21,nao,1,0
+75772,2026-10-09 17:51,1044,pet_shop,Curitiba,PR,192.98,C10604881,mastercard,debito,1,aproximacao,170.13,sim,1,0
+75773,2026-10-09 17:57,1054,loja_de_roupas,Curitiba,PR,101.32,C23592909,elo,credito,1,chip,65.66,nao,1,0
+75774,2026-10-09 18:08,1002,salao_de_beleza,Recife,PE,154.33,C44151767,elo,debito,1,chip,59.47,nao,1,0
+75775,2026-10-09 18:50,1023,lanchonete,Fortaleza,CE,35.55,C52299093,mastercard,credito,1,chip,14.48,sim,1,0
+75776,2026-10-09 19:11,1030,farmacia,Castanhal,PA,73.26,C26059758,visa,credito,1,aproximacao,119.26,nao,1,0
+75777,2026-10-09 19:18,1056,padaria,Rio de Janeiro,RJ,23.54,C51730814,visa,credito,1,aproximacao,18.41,nao,1,0
+75778,2026-10-09 19:38,1043,lanchonete,São Luís,MA,34.19,C31107048,hipercard,debito,1,chip,17.79,nao,1,0
+75779,2026-10-09 20:49,1016,acaiteria,Rio de Janeiro,RJ,31.96,C96635203,mastercard,debito,1,aproximacao,18.63,sim,1,0
+75780,2026-10-09 20:57,1017,farmacia,Castanhal,PA,42.47,C45409292,visa,debito,1,aproximacao,20.5,nao,1,0
+75781,2026-10-09 21:35,1053,farmacia,São Paulo,SP,73.01,C81322539,mastercard,credito,1,chip,76.22,sim,1,0
+75782,2026-10-09 21:40,1051,farmacia,Ananindeua,PA,102.78,C39342944,mastercard,credito,1,chip,75.18,nao,1,0
+75783,2026-10-10 00:14,1004,lanchonete,São Luís,MA,32.95,C94252598,visa,credito,1,aproximacao,33.46,nao,1,0
+75784,2026-10-10 08:04,1051,farmacia,Ananindeua,PA,102.78,C39342944,mastercard,credito,1,chip,119.31,nao,1,0
+75785,2026-10-10 08:19,1034,pet_shop,Castanhal,PA,113.05,C13884637,visa,debito,1,aproximacao,105.88,nao,1,0
+75786,2026-10-10 08:48,1003,padaria,Rio de Janeiro,RJ,42.8,C75314406,mastercard,debito,1,aproximacao,40.73,nao,1,0
+75787,2026-10-10 09:02,1025,moveis_e_decoracao,São Luís,MA,692.46,C24646913,elo,credito,1,chip,284.03,nao,1,0
+75788,2026-10-10 10:12,1012,papelaria,Rio de Janeiro,RJ,60.95,C73554833,hipercard,debito,1,aproximacao,107.12,nao,1,0
+75789,2026-10-10 11:13,1034,pet_shop,Castanhal,PA,113.05,C93240085,hipercard,credito,1,aproximacao,33.17,sim,1,0
+75790,2026-10-10 11:31,1044,pet_shop,Curitiba,PR,192.98,C59043156,visa,debito,1,aproximacao,406.77,sim,1,0
+75791,2026-10-10 12:14,1035,farmacia,Rio de Janeiro,RJ,106.1,C88711762,hipercard,debito,1,aproximacao,134.51,nao,1,0
+75792,2026-10-10 12:17,1052,salao_de_beleza,Salvador,BA,87.92,C59895912,amex,debito,1,chip,111.17,nao,1,0
+75793,2026-10-10 12:17,1012,papelaria,Rio de Janeiro,RJ,60.95,C11055208,elo,debito,1,aproximacao,66.28,sim,1,0
+75794,2026-10-10 12:19,1038,salao_de_beleza,Salvador,BA,156.99,C16556692,elo,credito,2,aproximacao,169.17,nao,1,0
+75795,2026-10-10 12:38,1005,farmacia,Rio de Janeiro,RJ,90.53,C45183382,mastercard,credito,1,digitada,98.18,nao,1,0
+75796,2026-10-10 12:50,1010,acaiteria,Manaus,AM,27.62,C60837914,hipercard,debito,1,aproximacao,31.1,sim,1,0
+75797,2026-10-10 12:54,1017,farmacia,Castanhal,PA,42.47,C11940299,mastercard,credito,1,digitada,38.83,sim,1,1
+75798,2026-10-10 12:56,1017,farmacia,Castanhal,PA,42.47,C11940299,elo,credito,1,digitada,58.0,sim,2,1
+75799,2026-10-10 12:58,1017,farmacia,Castanhal,PA,42.47,C11940299,visa,credito,1,aproximacao,38.2,sim,3,1
+75800,2026-10-10 13:00,1017,farmacia,Castanhal,PA,42.47,C11940299,mastercard,credito,1,aproximacao,53.42,sim,4,1
+75801,2026-10-10 13:01,1039,loja_de_roupas,Ananindeua,PA,177.56,C98421338,visa,credito,1,digitada,256.26,sim,1,0
+75802,2026-10-10 14:00,1010,acaiteria,Manaus,AM,27.62,C66341123,visa,debito,1,aproximacao,26.04,nao,1,0
+75803,2026-10-10 14:01,1056,padaria,Rio de Janeiro,RJ,23.54,C93833986,hipercard,credito,1,chip,18.87,nao,1,0
+75804,2026-10-10 14:06,1015,farmacia,Belém,PA,93.47,C96689010,elo,credito,1,aproximacao,137.52,nao,1,0
+75805,2026-10-10 14:24,1003,padaria,Rio de Janeiro,RJ,42.8,C17604389,elo,debito,1,chip,76.37,nao,1,0
+75806,2026-10-10 14:28,1021,papelaria,Manaus,AM,63.34,C94422120,elo,debito,1,chip,110.42,nao,1,0
+75807,2026-10-10 15:29,1057,padaria,Fortaleza,CE,35.42,C42799470,mastercard,debito,1,aproximacao,81.42,nao,1,0
+75808,2026-10-10 15:34,1025,moveis_e_decoracao,São Luís,MA,692.46,C74520821,mastercard,credito,12,aproximacao,812.47,sim,1,0
+75809,2026-10-10 16:04,1027,salao_de_beleza,Fortaleza,CE,84.28,C99259702,mastercard,credito,1,aproximacao,83.67,nao,1,0
+75810,2026-10-10 16:45,1030,farmacia,Castanhal,PA,73.26,C24401241,elo,debito,1,chip,73.93,nao,1,0
+75811,2026-10-10 17:16,1019,padaria,São Paulo,SP,34.86,C45313218,visa,debito,1,aproximacao,35.42,nao,1,0
+75812,2026-10-10 18:16,1045,padaria,Belo Horizonte,MG,30.02,C35400190,visa,credito,1,chip,27.29,sim,1,0
+75813,2026-10-10 18:24,1028,loja_de_roupas,São Paulo,SP,235.62,C16591884,visa,debito,1,aproximacao,235.27,sim,1,0
+75814,2026-10-10 18:36,1018,acaiteria,Curitiba,PR,36.77,C29192059,visa,debito,1,aproximacao,36.38,sim,1,0
+75815,2026-10-10 18:36,1023,lanchonete,Fortaleza,CE,35.55,C47330101,visa,credito,1,aproximacao,49.75,nao,1,0
+75816,2026-10-10 18:44,1003,padaria,Rio de Janeiro,RJ,42.8,C71134863,visa,debito,1,chip,29.24,nao,1,0
+75817,2026-10-10 18:50,1027,salao_de_beleza,Fortaleza,CE,84.28,C99259702,visa,debito,1,chip,101.52,nao,1,0
+75818,2026-10-10 18:56,1037,loja_de_roupas,Ananindeua,PA,220.67,C49419064,hipercard,debito,1,aproximacao,97.58,nao,1,0
+75819,2026-10-10 18:56,1048,pet_shop,Belém,PA,166.06,C93786252,elo,credito,4,chip,379.17,nao,1,0
+75820,2026-10-10 19:18,1030,farmacia,Castanhal,PA,73.26,C33884702,mastercard,debito,1,chip,52.42,nao,1,0
+75821,2026-10-10 19:23,1016,acaiteria,Rio de Janeiro,RJ,31.96,C59991553,visa,credito,1,chip,52.69,nao,1,0
+75822,2026-10-10 19:29,1043,lanchonete,São Luís,MA,34.19,C35782753,visa,debito,1,chip,30.96,nao,1,0
+75823,2026-10-10 19:38,1037,loja_de_roupas,Ananindeua,PA,220.67,C82243447,mastercard,credito,1,aproximacao,141.78,sim,1,0
+75824,2026-10-10 20:21,1030,farmacia,Castanhal,PA,73.26,C45550651,elo,credito,1,chip,90.64,nao,1,0
+75825,2026-10-10 23:16,1043,lanchonete,São Luís,MA,34.19,C52477113,visa,credito,6,aproximacao,220.95,sim,1,0
+75826,2026-10-11 06:59,1056,padaria,Rio de Janeiro,RJ,23.54,C55582692,elo,debito,1,chip,27.52,nao,1,0
+75827,2026-10-11 08:24,1021,papelaria,Manaus,AM,63.34,C69931626,mastercard,credito,1,aproximacao,47.78,sim,1,0
+75828,2026-10-11 09:06,1011,papelaria,Salvador,BA,69.94,C55644341,visa,credito,1,aproximacao,5.01,sim,1,1
+75829,2026-10-11 09:08,1011,papelaria,Salvador,BA,69.94,C55644341,hipercard,credito,1,digitada,37.5,sim,2,1
+75830,2026-10-11 09:10,1025,moveis_e_decoracao,São Luís,MA,692.46,C38447785,elo,credito,2,aproximacao,928.37,sim,1,0
+75831,2026-10-11 09:10,1011,papelaria,Salvador,BA,69.94,C55644341,elo,credito,1,digitada,85.04,sim,3,1
+75832,2026-10-11 09:13,1011,papelaria,Salvador,BA,69.94,C55644341,mastercard,credito,1,digitada,67.63,sim,4,1
+75833,2026-10-11 09:16,1011,papelaria,Salvador,BA,69.94,C55644341,visa,credito,1,digitada,5.68,sim,5,1
+75834,2026-10-11 09:23,1002,salao_de_beleza,Recife,PE,154.33,C36718882,mastercard,credito,1,aproximacao,140.34,nao,1,0
+75835,2026-10-11 09:46,1052,salao_de_beleza,Salvador,BA,87.92,C98368984,visa,credito,1,aproximacao,92.03,nao,1,0
+75836,2026-10-11 09:48,1054,loja_de_roupas,Curitiba,PR,101.32,C86693080,visa,debito,1,chip,269.19,nao,1,0
+75837,2026-10-11 09:52,1028,loja_de_roupas,São Paulo,SP,235.62,C11634448,mastercard,debito,1,chip,226.3,nao,1,0
+75838,2026-10-11 10:05,1040,padaria,Curitiba,PR,28.05,C72687095,mastercard,debito,1,aproximacao,31.93,nao,1,0
+75839,2026-10-11 10:06,1060,salao_de_beleza,São Luís,MA,177.55,C87671466,mastercard,debito,1,aproximacao,199.72,nao,1,0
+75840,2026-10-11 11:02,1007,artesanato,São Paulo,SP,56.57,C57029781,mastercard,debito,1,chip,20.18,nao,1,0
+75841,2026-10-11 11:40,1012,papelaria,Rio de Janeiro,RJ,60.95,C47368903,visa,credito,1,chip,29.16,nao,1,0
+75842,2026-10-11 11:55,1018,acaiteria,Curitiba,PR,36.77,C70819011,mastercard,debito,1,aproximacao,78.55,sim,1,0
+75843,2026-10-11 12:16,1012,papelaria,Rio de Janeiro,RJ,60.95,C40026553,mastercard,debito,1,aproximacao,74.81,nao,1,0
+75844,2026-10-11 12:25,1025,moveis_e_decoracao,São Luís,MA,692.46,C38587207,mastercard,debito,1,chip,444.14,nao,1,0
+75845,2026-10-11 12:32,1056,padaria,Rio de Janeiro,RJ,23.54,C51730814,visa,credito,1,chip,34.22,nao,1,0
+75846,2026-10-11 12:34,1038,salao_de_beleza,Salvador,BA,156.99,C57300679,visa,credito,1,chip,354.59,nao,1,0
+75847,2026-10-11 14:30,1052,salao_de_beleza,Salvador,BA,87.92,C73921355,mastercard,credito,1,chip,147.96,sim,1,0
+75848,2026-10-11 15:08,1039,loja_de_roupas,Ananindeua,PA,177.56,C39739254,elo,debito,1,aproximacao,270.4,nao,1,0
+75849,2026-10-11 15:34,1052,salao_de_beleza,Salvador,BA,87.92,C36209464,elo,credito,1,chip,78.77,nao,1,0
+75850,2026-10-11 15:59,1007,artesanato,São Paulo,SP,56.57,C13811549,elo,debito,1,aproximacao,44.13,nao,1,0
+75851,2026-10-11 17:09,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C13728756,mastercard,credito,6,aproximacao,3051.28,sim,1,0
+75852,2026-10-11 17:11,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C52671940,visa,credito,2,aproximacao,317.48,nao,1,0
+75853,2026-10-11 17:49,1049,moveis_e_decoracao,Recife,PE,1097.37,C12134278,mastercard,credito,4,chip,551.84,sim,1,0
+75854,2026-10-11 17:51,1003,padaria,Rio de Janeiro,RJ,42.8,C75107486,elo,credito,1,aproximacao,25.76,nao,1,0
+75855,2026-10-11 18:03,1022,acaiteria,Belo Horizonte,MG,21.35,C22447369,hipercard,debito,1,aproximacao,16.6,sim,1,0
+75856,2026-10-11 19:35,1030,farmacia,Castanhal,PA,73.26,C91528522,elo,credito,1,aproximacao,134.96,sim,1,0
+75857,2026-10-11 20:27,1053,farmacia,São Paulo,SP,73.01,C37896347,elo,debito,1,aproximacao,107.73,sim,1,0
+75858,2026-10-11 20:41,1024,lanchonete,Salvador,BA,29.13,C44958947,mastercard,credito,1,aproximacao,27.16,sim,1,0
+75859,2026-10-11 22:00,1014,lanchonete,Fortaleza,CE,41.06,C86681396,visa,credito,1,chip,43.49,nao,1,0
+75860,2026-10-12 00:09,1004,lanchonete,São Luís,MA,32.95,C67326620,mastercard,credito,8,digitada,2368.67,sim,1,1
+75861,2026-10-12 01:47,1024,lanchonete,Salvador,BA,29.13,C42361781,elo,credito,1,chip,45.22,sim,1,0
+75862,2026-10-12 07:35,1032,farmacia,São Paulo,SP,67.75,C33399975,visa,credito,1,aproximacao,112.14,sim,1,0
+75863,2026-10-12 08:20,1012,papelaria,Rio de Janeiro,RJ,60.95,C59278326,mastercard,credito,1,aproximacao,45.42,sim,1,0
+75864,2026-10-12 08:57,1034,pet_shop,Castanhal,PA,113.05,C28613217,mastercard,debito,1,chip,67.19,nao,1,0
+75865,2026-10-12 09:20,1017,farmacia,Castanhal,PA,42.47,C73016174,mastercard,credito,3,aproximacao,154.37,sim,1,0
+75866,2026-10-12 09:26,1017,farmacia,Castanhal,PA,42.47,C73016174,mastercard,credito,3,aproximacao,103.59,sim,2,0
+75867,2026-10-12 09:46,1038,salao_de_beleza,Salvador,BA,156.99,C30465185,elo,credito,3,aproximacao,233.63,sim,1,0
+75868,2026-10-12 09:47,1040,padaria,Curitiba,PR,28.05,C94575874,mastercard,credito,1,chip,23.78,nao,1,0
+75869,2026-10-12 10:15,1032,farmacia,São Paulo,SP,67.75,C83431109,visa,debito,1,aproximacao,65.84,sim,1,0
+75870,2026-10-12 10:44,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C80702235,elo,debito,1,aproximacao,126.14,nao,1,0
+75871,2026-10-12 11:10,1002,salao_de_beleza,Recife,PE,154.33,C31190154,visa,credito,1,chip,133.64,nao,1,0
+75872,2026-10-12 11:16,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C86258046,visa,debito,1,digitada,2129.94,nao,1,0
+75873,2026-10-12 11:17,1039,loja_de_roupas,Ananindeua,PA,177.56,C46282618,mastercard,credito,3,aproximacao,308.73,nao,1,0
+75874,2026-10-12 11:31,1020,farmacia,Recife,PE,72.51,C25407695,mastercard,credito,1,chip,96.78,nao,1,0
+75875,2026-10-12 12:00,1044,pet_shop,Curitiba,PR,192.98,C16267657,visa,debito,1,chip,143.02,nao,1,0
+75876,2026-10-12 12:03,1006,artesanato,Belo Horizonte,MG,183.97,C82751477,visa,credito,1,aproximacao,146.94,nao,1,0
+75877,2026-10-12 12:19,1013,padaria,São Paulo,SP,38.61,C68585310,mastercard,credito,1,chip,35.43,nao,1,0
+75878,2026-10-12 13:53,1026,moveis_e_decoracao,Manaus,AM,699.47,C84335528,visa,credito,6,aproximacao,598.25,nao,1,0
+75879,2026-10-12 14:23,1021,papelaria,Manaus,AM,63.34,C38131295,hipercard,credito,1,aproximacao,95.63,nao,1,0
+75880,2026-10-12 14:27,1034,pet_shop,Castanhal,PA,113.05,C43749706,elo,credito,1,chip,103.21,nao,1,0
+75881,2026-10-12 14:50,1047,farmacia,Curitiba,PR,49.9,C87472087,visa,debito,1,aproximacao,56.09,nao,1,0
+75882,2026-10-12 15:09,1025,moveis_e_decoracao,São Luís,MA,692.46,C53249148,mastercard,credito,1,aproximacao,542.15,sim,1,0
+75883,2026-10-12 15:21,1033,farmacia,Manaus,AM,79.26,C32719266,elo,credito,1,chip,77.94,nao,1,0
+75884,2026-10-12 15:22,1025,moveis_e_decoracao,São Luís,MA,692.46,C79564364,mastercard,credito,10,chip,774.54,nao,1,0
+75885,2026-10-12 15:37,1013,padaria,São Paulo,SP,38.61,C54706177,elo,credito,1,chip,57.65,sim,1,0
+75886,2026-10-12 15:48,1027,salao_de_beleza,Fortaleza,CE,84.28,C29884694,mastercard,credito,1,aproximacao,52.68,sim,1,0
+75887,2026-10-12 16:01,1016,acaiteria,Rio de Janeiro,RJ,31.96,C77498518,mastercard,debito,1,chip,23.28,nao,1,0
+75888,2026-10-12 16:05,1045,padaria,Belo Horizonte,MG,30.02,C48101694,visa,debito,1,aproximacao,55.59,sim,1,0
+75889,2026-10-12 16:07,1025,moveis_e_decoracao,São Luís,MA,692.46,C36201995,elo,credito,10,aproximacao,1140.43,nao,1,0
+75890,2026-10-12 17:16,1056,padaria,Rio de Janeiro,RJ,23.54,C86309438,visa,debito,1,aproximacao,30.17,sim,1,0
+75891,2026-10-12 17:24,1031,salao_de_beleza,Ananindeua,PA,72.41,C70784755,visa,credito,1,aproximacao,73.85,sim,1,0
+75892,2026-10-12 17:31,1052,salao_de_beleza,Salvador,BA,87.92,C43283634,visa,debito,1,chip,53.61,nao,1,0
+75893,2026-10-12 17:47,1038,salao_de_beleza,Salvador,BA,156.99,C57827243,mastercard,debito,1,aproximacao,123.61,nao,1,0
+75894,2026-10-12 18:02,1040,padaria,Curitiba,PR,28.05,C68996596,visa,debito,1,chip,14.98,nao,1,0
+75895,2026-10-12 18:09,1034,pet_shop,Castanhal,PA,113.05,C86311665,mastercard,credito,1,chip,70.06,nao,1,0
+75896,2026-10-12 18:46,1022,acaiteria,Belo Horizonte,MG,21.35,C10350473,visa,credito,1,aproximacao,16.73,sim,1,0
+75897,2026-10-12 19:31,1014,lanchonete,Fortaleza,CE,41.06,C81138602,mastercard,credito,1,aproximacao,30.75,sim,1,0
+75898,2026-10-12 19:39,1046,padaria,Curitiba,PR,18.65,C14752639,elo,credito,1,chip,34.16,nao,1,0
+75899,2026-10-12 20:33,1024,lanchonete,Salvador,BA,29.13,C66958153,mastercard,debito,1,aproximacao,34.79,sim,1,0
+75900,2026-10-12 20:55,1051,farmacia,Ananindeua,PA,102.78,C15609412,visa,debito,1,chip,88.83,nao,1,0
+75901,2026-10-12 20:57,1043,lanchonete,São Luís,MA,34.19,C64442101,elo,credito,1,aproximacao,30.96,nao,1,0
+75902,2026-10-12 23:16,1043,lanchonete,São Luís,MA,34.19,C74457898,visa,credito,1,aproximacao,47.03,sim,1,0
+75903,2026-10-13 07:02,1032,farmacia,São Paulo,SP,67.75,C52559188,visa,credito,1,aproximacao,108.08,nao,1,0
+75904,2026-10-13 09:07,1031,salao_de_beleza,Ananindeua,PA,72.41,C43943021,visa,debito,1,chip,101.03,nao,1,0
+75905,2026-10-13 09:10,1001,artesanato,Salvador,BA,154.61,C62142809,mastercard,debito,1,aproximacao,302.51,nao,1,0
+75906,2026-10-13 09:14,1038,salao_de_beleza,Salvador,BA,156.99,C41058900,mastercard,credito,1,chip,98.04,sim,1,0
+75907,2026-10-13 09:28,1029,artesanato,Fortaleza,CE,144.1,C78679768,mastercard,debito,1,chip,51.37,nao,1,0
+75908,2026-10-13 10:30,1019,padaria,São Paulo,SP,34.86,C11590190,amex,debito,1,aproximacao,30.35,nao,1,0
+75909,2026-10-13 10:47,1028,loja_de_roupas,São Paulo,SP,235.62,C21421897,elo,debito,1,chip,286.33,nao,1,0
+75910,2026-10-13 10:56,1025,moveis_e_decoracao,São Luís,MA,692.46,C99566507,elo,credito,2,chip,633.9,nao,1,0
+75911,2026-10-13 11:22,1013,padaria,São Paulo,SP,38.61,C92703810,visa,debito,1,chip,27.94,nao,1,0
+75912,2026-10-13 11:32,1028,loja_de_roupas,São Paulo,SP,235.62,C63464859,hipercard,credito,2,aproximacao,434.47,sim,1,0
+75913,2026-10-13 11:51,1051,farmacia,Ananindeua,PA,102.78,C57775721,visa,credito,1,aproximacao,59.16,nao,1,0
+75914,2026-10-13 11:59,1060,salao_de_beleza,São Luís,MA,177.55,C28168052,hipercard,credito,3,aproximacao,194.98,nao,1,0
+75915,2026-10-13 12:22,1056,padaria,Rio de Janeiro,RJ,23.54,C49025137,mastercard,credito,1,chip,28.08,nao,1,0
+75916,2026-10-13 12:30,1028,loja_de_roupas,São Paulo,SP,235.62,C63511084,hipercard,credito,4,aproximacao,159.08,nao,1,0
+75917,2026-10-13 13:07,1059,salao_de_beleza,Belém,PA,160.02,C16969247,visa,credito,1,aproximacao,190.95,nao,1,0
+75918,2026-10-13 13:20,1059,salao_de_beleza,Belém,PA,160.02,C84433790,mastercard,credito,1,chip,108.22,sim,1,0
+75919,2026-10-13 13:27,1042,pet_shop,Castanhal,PA,183.52,C94616660,visa,credito,1,aproximacao,166.75,sim,1,0
+75920,2026-10-13 13:49,1042,pet_shop,Castanhal,PA,183.52,C85899059,elo,credito,2,aproximacao,360.69,nao,1,0
+75921,2026-10-13 13:54,1052,salao_de_beleza,Salvador,BA,87.92,C14790868,elo,credito,1,aproximacao,127.67,sim,1,0
+75922,2026-10-13 14:19,1036,pet_shop,Recife,PE,167.56,C17546338,visa,debito,1,chip,357.97,sim,1,0
+75923,2026-10-13 14:21,1016,acaiteria,Rio de Janeiro,RJ,31.96,C79960881,visa,debito,1,aproximacao,59.88,nao,1,0
+75924,2026-10-13 14:29,1048,pet_shop,Belém,PA,166.06,C60768562,visa,credito,2,aproximacao,155.51,nao,1,0
+75925,2026-10-13 14:33,1016,acaiteria,Rio de Janeiro,RJ,31.96,C97706310,visa,credito,1,chip,31.82,sim,1,0
+75926,2026-10-13 14:36,1002,salao_de_beleza,Recife,PE,154.33,C25904706,mastercard,credito,1,aproximacao,30.57,nao,1,0
+75927,2026-10-13 15:18,1060,salao_de_beleza,São Luís,MA,177.55,C82052525,mastercard,credito,2,chip,172.28,nao,1,0
+75928,2026-10-13 15:33,1006,artesanato,Belo Horizonte,MG,183.97,C69064213,hipercard,debito,1,aproximacao,332.45,nao,1,0
+75929,2026-10-13 16:44,1015,farmacia,Belém,PA,93.47,C71397116,visa,credito,1,aproximacao,135.07,sim,1,1
+75930,2026-10-13 16:47,1015,farmacia,Belém,PA,93.47,C71397116,visa,credito,1,digitada,106.7,sim,2,1
+75931,2026-10-13 16:49,1015,farmacia,Belém,PA,93.47,C71397116,visa,credito,1,digitada,54.89,sim,3,1
+75932,2026-10-13 16:50,1015,farmacia,Belém,PA,93.47,C71397116,mastercard,credito,1,digitada,95.8,sim,4,1
+75933,2026-10-13 16:53,1015,farmacia,Belém,PA,93.47,C71397116,elo,credito,1,digitada,28.23,sim,5,1
+75934,2026-10-13 17:01,1060,salao_de_beleza,São Luís,MA,177.55,C17317315,mastercard,debito,1,chip,166.16,sim,1,0
+75935,2026-10-13 17:48,1034,pet_shop,Castanhal,PA,113.05,C11479936,visa,credito,1,chip,51.75,sim,1,0
+75936,2026-10-13 18:10,1056,padaria,Rio de Janeiro,RJ,23.54,C43906060,mastercard,debito,1,chip,26.37,nao,1,0
+75937,2026-10-13 18:14,1012,papelaria,Rio de Janeiro,RJ,60.95,C84911682,mastercard,debito,1,aproximacao,62.81,sim,1,0
+75938,2026-10-13 18:14,1010,acaiteria,Manaus,AM,27.62,C68315363,mastercard,debito,1,chip,22.1,nao,1,0
+75939,2026-10-13 18:14,1043,lanchonete,São Luís,MA,34.19,C27333174,mastercard,debito,1,aproximacao,22.67,nao,1,0
+75940,2026-10-13 18:38,1053,farmacia,São Paulo,SP,73.01,C62107977,mastercard,credito,1,chip,62.14,nao,1,0
+75941,2026-10-13 18:44,1039,loja_de_roupas,Ananindeua,PA,177.56,C74305535,mastercard,credito,4,chip,151.65,nao,1,0
+75942,2026-10-13 18:46,1010,acaiteria,Manaus,AM,27.62,C66844730,visa,debito,1,aproximacao,32.81,sim,1,0
+75943,2026-10-13 18:48,1034,pet_shop,Castanhal,PA,113.05,C56889677,mastercard,credito,1,chip,142.42,nao,1,0
+75944,2026-10-13 19:42,1013,padaria,São Paulo,SP,38.61,C37571004,visa,credito,1,chip,19.28,nao,1,0
+75945,2026-10-13 20:40,1040,padaria,Curitiba,PR,28.05,C18255131,mastercard,credito,1,aproximacao,40.56,nao,1,0
+75946,2026-10-13 20:44,1047,farmacia,Curitiba,PR,49.9,C74291900,mastercard,debito,1,chip,27.62,nao,1,0
+75947,2026-10-13 21:40,1004,lanchonete,São Luís,MA,32.95,C84892681,visa,credito,1,chip,35.14,sim,1,0
+75948,2026-10-14 05:13,1036,pet_shop,Recife,PE,167.56,C67668595,mastercard,credito,10,digitada,2230.28,sim,1,1
+75949,2026-10-14 06:09,1013,padaria,São Paulo,SP,38.61,C55261198,visa,credito,1,chip,38.43,nao,1,0
+75950,2026-10-14 07:53,1056,padaria,Rio de Janeiro,RJ,23.54,C46449465,amex,credito,1,chip,9.0,nao,1,0
+75951,2026-10-14 08:02,1011,papelaria,Salvador,BA,69.94,C55326963,visa,debito,1,aproximacao,93.62,nao,1,0
+75952,2026-10-14 08:08,1046,padaria,Curitiba,PR,18.65,C77205927,amex,credito,1,digitada,29.41,nao,1,0
+75953,2026-10-14 08:45,1034,pet_shop,Castanhal,PA,113.05,C13884637,mastercard,credito,1,chip,55.19,nao,1,0
+75954,2026-10-14 08:50,1021,papelaria,Manaus,AM,63.34,C84790531,visa,credito,1,aproximacao,32.92,sim,1,0
+75955,2026-10-14 08:57,1056,padaria,Rio de Janeiro,RJ,23.54,C32065074,mastercard,credito,1,digitada,15.29,nao,1,0
+75956,2026-10-14 09:21,1034,pet_shop,Castanhal,PA,113.05,C66356860,mastercard,debito,1,aproximacao,147.21,sim,1,0
+75957,2026-10-14 10:25,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C52446177,mastercard,debito,1,chip,190.09,sim,1,0
+75958,2026-10-14 10:35,1026,moveis_e_decoracao,Manaus,AM,699.47,C12685129,visa,credito,3,chip,613.54,nao,1,0
+75959,2026-10-14 10:56,1028,loja_de_roupas,São Paulo,SP,235.62,C20187905,elo,credito,1,chip,277.41,sim,1,0
+75960,2026-10-14 10:57,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C65761233,visa,debito,1,digitada,223.68,nao,1,0
+75961,2026-10-14 10:57,1025,moveis_e_decoracao,São Luís,MA,692.46,C84094834,visa,credito,5,digitada,406.04,nao,1,0
+75962,2026-10-14 11:34,1006,artesanato,Belo Horizonte,MG,183.97,C69064213,visa,debito,1,aproximacao,118.43,nao,1,0
+75963,2026-10-14 11:39,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C52671940,mastercard,credito,1,aproximacao,44.08,nao,1,0
+75964,2026-10-14 11:55,1042,pet_shop,Castanhal,PA,183.52,C83445041,visa,credito,1,aproximacao,115.38,nao,1,0
+75965,2026-10-14 11:57,1040,padaria,Curitiba,PR,28.05,C24616943,mastercard,debito,1,aproximacao,54.99,nao,1,0
+75966,2026-10-14 12:23,1001,artesanato,Salvador,BA,154.61,C49025678,mastercard,debito,1,aproximacao,103.4,nao,1,0
+75967,2026-10-14 12:38,1059,salao_de_beleza,Belém,PA,160.02,C17808541,visa,debito,1,aproximacao,219.29,nao,1,0
+75968,2026-10-14 12:43,1006,artesanato,Belo Horizonte,MG,183.97,C83798276,hipercard,credito,1,aproximacao,97.03,nao,1,0
+75969,2026-10-14 12:44,1006,artesanato,Belo Horizonte,MG,183.97,C50390269,hipercard,credito,3,aproximacao,267.6,nao,1,0
+75970,2026-10-14 12:52,1011,papelaria,Salvador,BA,69.94,C55326963,visa,credito,1,chip,52.79,nao,1,0
+75971,2026-10-14 13:20,1039,loja_de_roupas,Ananindeua,PA,177.56,C95278203,visa,credito,1,chip,103.96,nao,1,0
+75972,2026-10-14 13:55,1032,farmacia,São Paulo,SP,67.75,C94949203,visa,credito,6,aproximacao,229.41,sim,1,0
+75973,2026-10-14 14:02,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C67116620,elo,debito,1,chip,104.39,nao,1,0
+75974,2026-10-14 14:06,1036,pet_shop,Recife,PE,167.56,C49179204,mastercard,credito,2,aproximacao,305.6,sim,1,0
+75975,2026-10-14 15:34,1038,salao_de_beleza,Salvador,BA,156.99,C98917395,mastercard,credito,1,aproximacao,58.07,nao,1,0
+75976,2026-10-14 15:40,1059,salao_de_beleza,Belém,PA,160.02,C97816242,elo,credito,2,aproximacao,201.64,nao,1,0
+75977,2026-10-14 15:56,1026,moveis_e_decoracao,Manaus,AM,699.47,C65973620,visa,credito,3,chip,3378.75,sim,1,0
+75978,2026-10-14 16:16,1007,artesanato,São Paulo,SP,56.57,C14905028,mastercard,debito,1,chip,74.67,nao,1,0
+75979,2026-10-14 16:17,1002,salao_de_beleza,Recife,PE,154.33,C49050708,visa,credito,1,aproximacao,423.65,nao,1,0
+75980,2026-10-14 16:28,1007,artesanato,São Paulo,SP,56.57,C17038072,visa,credito,6,chip,361.02,sim,1,0
+75981,2026-10-14 16:45,1027,salao_de_beleza,Fortaleza,CE,84.28,C29925309,hipercard,debito,1,aproximacao,102.96,sim,1,0
+75982,2026-10-14 16:56,1015,farmacia,Belém,PA,93.47,C51466389,visa,credito,1,aproximacao,87.63,nao,1,0
+75983,2026-10-14 17:01,1007,artesanato,São Paulo,SP,56.57,C15993353,mastercard,debito,1,aproximacao,61.78,sim,1,0
+75984,2026-10-14 17:01,1035,farmacia,Rio de Janeiro,RJ,106.1,C45498744,visa,credito,1,chip,129.33,sim,1,0
+75985,2026-10-14 17:16,1040,padaria,Curitiba,PR,28.05,C92188945,visa,credito,1,aproximacao,46.89,nao,1,0
+75986,2026-10-14 17:26,1004,lanchonete,São Luís,MA,32.95,C17763293,visa,debito,1,chip,36.38,nao,1,0
+75987,2026-10-14 17:51,1005,farmacia,Rio de Janeiro,RJ,90.53,C97147931,amex,credito,1,aproximacao,44.58,nao,1,0
+75988,2026-10-14 17:52,1060,salao_de_beleza,São Luís,MA,177.55,C73650841,mastercard,credito,1,chip,398.65,sim,1,0
+75989,2026-10-14 18:14,1022,acaiteria,Belo Horizonte,MG,21.35,C86678729,mastercard,credito,1,aproximacao,36.79,nao,1,0
+75990,2026-10-14 18:16,1013,padaria,São Paulo,SP,38.61,C23560567,mastercard,debito,1,aproximacao,57.59,nao,1,0
+75991,2026-10-14 18:23,1037,loja_de_roupas,Ananindeua,PA,220.67,C49065297,visa,debito,1,chip,194.25,nao,1,0
+75992,2026-10-14 18:43,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C93669995,visa,debito,1,aproximacao,142.21,nao,1,0
+75993,2026-10-14 18:46,1028,loja_de_roupas,São Paulo,SP,235.62,C63511084,visa,debito,1,aproximacao,233.53,nao,1,0
+75994,2026-10-14 19:26,1059,salao_de_beleza,Belém,PA,160.02,C88401321,visa,credito,1,chip,97.72,nao,1,0
+75995,2026-10-14 19:27,1016,acaiteria,Rio de Janeiro,RJ,31.96,C97331881,mastercard,debito,1,aproximacao,27.65,nao,1,0
+75996,2026-10-14 19:39,1010,acaiteria,Manaus,AM,27.62,C80868899,visa,debito,1,aproximacao,36.86,nao,1,0
+75997,2026-10-14 19:45,1024,lanchonete,Salvador,BA,29.13,C51007537,visa,credito,1,aproximacao,28.7,sim,1,0
+75998,2026-10-14 20:16,1051,farmacia,Ananindeua,PA,102.78,C73166429,visa,credito,1,chip,146.37,sim,1,0
+75999,2026-10-14 20:34,1017,farmacia,Castanhal,PA,42.47,C42057157,visa,credito,1,chip,27.92,sim,1,0
+76000,2026-10-14 20:48,1016,acaiteria,Rio de Janeiro,RJ,31.96,C94601975,mastercard,debito,1,aproximacao,17.48,sim,1,0
+76001,2026-10-14 21:20,1016,acaiteria,Rio de Janeiro,RJ,31.96,C84142027,mastercard,debito,1,chip,12.36,sim,1,0
+76002,2026-10-14 21:39,1047,farmacia,Curitiba,PR,49.9,C59784305,hipercard,credito,1,aproximacao,54.45,nao,1,0
+76003,2026-10-14 21:42,1023,lanchonete,Fortaleza,CE,35.55,C87648810,visa,debito,1,chip,35.23,nao,1,0
+76004,2026-10-14 22:44,1043,lanchonete,São Luís,MA,34.19,C22449616,visa,credito,1,chip,27.74,nao,1,0
+76005,2026-10-15 01:59,1023,lanchonete,Fortaleza,CE,35.55,C12632308,amex,credito,1,chip,102.62,nao,1,0
+76006,2026-10-15 08:36,1019,padaria,São Paulo,SP,34.86,C21261572,elo,credito,1,chip,31.43,sim,1,0
+76007,2026-10-15 08:41,1032,farmacia,São Paulo,SP,67.75,C88192848,mastercard,debito,1,chip,56.45,sim,1,0
+76008,2026-10-15 09:31,1008,padaria,Belo Horizonte,MG,44.03,C80460273,elo,credito,1,aproximacao,612.49,sim,1,1
+76009,2026-10-15 11:07,1025,moveis_e_decoracao,São Luís,MA,692.46,C18041852,mastercard,credito,1,chip,863.43,sim,1,0
+76010,2026-10-15 11:09,1028,loja_de_roupas,São Paulo,SP,235.62,C88649964,mastercard,credito,1,chip,141.82,nao,1,0
+76011,2026-10-15 11:46,1060,salao_de_beleza,São Luís,MA,177.55,C50585468,visa,credito,1,aproximacao,162.3,sim,1,0
+76012,2026-10-15 12:13,1060,salao_de_beleza,São Luís,MA,177.55,C20096388,mastercard,debito,1,chip,101.41,nao,1,0
+76013,2026-10-15 13:02,1027,salao_de_beleza,Fortaleza,CE,84.28,C10360684,mastercard,credito,1,chip,124.43,nao,1,0
+76014,2026-10-15 14:38,1060,salao_de_beleza,São Luís,MA,177.55,C89833511,mastercard,credito,1,aproximacao,144.25,sim,1,0
+76015,2026-10-15 15:05,1012,papelaria,Rio de Janeiro,RJ,60.95,C60037248,mastercard,credito,1,chip,70.75,nao,1,0
+76016,2026-10-15 15:26,1017,farmacia,Castanhal,PA,42.47,C24272865,elo,credito,1,chip,37.67,sim,1,0
+76017,2026-10-15 15:35,1002,salao_de_beleza,Recife,PE,154.33,C92471321,mastercard,debito,1,aproximacao,160.67,nao,1,0
+76018,2026-10-15 15:36,1016,acaiteria,Rio de Janeiro,RJ,31.96,C61727477,visa,credito,1,chip,18.13,sim,1,0
+76019,2026-10-15 15:36,1056,padaria,Rio de Janeiro,RJ,23.54,C15701566,amex,credito,1,chip,17.44,sim,1,0
+76020,2026-10-15 15:38,1045,padaria,Belo Horizonte,MG,30.02,C14627723,visa,credito,1,digitada,36.03,nao,1,0
+76021,2026-10-15 16:22,1026,moveis_e_decoracao,Manaus,AM,699.47,C44500128,mastercard,debito,1,aproximacao,518.33,nao,1,0
+76022,2026-10-15 16:46,1052,salao_de_beleza,Salvador,BA,87.92,C19295513,mastercard,debito,1,chip,76.21,nao,1,0
+76023,2026-10-15 17:02,1037,loja_de_roupas,Ananindeua,PA,220.67,C68289528,visa,credito,2,aproximacao,364.46,nao,1,0
+76024,2026-10-15 17:10,1021,papelaria,Manaus,AM,63.34,C13697118,visa,credito,1,aproximacao,58.72,nao,1,0
+76025,2026-10-15 17:28,1006,artesanato,Belo Horizonte,MG,183.97,C10488685,mastercard,credito,3,aproximacao,216.64,nao,1,0
+76026,2026-10-15 18:00,1052,salao_de_beleza,Salvador,BA,87.92,C61966430,elo,debito,1,aproximacao,54.99,nao,1,0
+76027,2026-10-15 18:22,1048,pet_shop,Belém,PA,166.06,C56972662,hipercard,credito,1,chip,103.6,nao,1,0
+76028,2026-10-15 18:27,1058,acaiteria,São Paulo,SP,27.16,C83655651,visa,credito,1,aproximacao,14.67,sim,1,0
+76029,2026-10-15 18:37,1057,padaria,Fortaleza,CE,35.42,C58140833,visa,debito,1,chip,57.8,nao,1,0
+76030,2026-10-15 18:41,1015,farmacia,Belém,PA,93.47,C16676008,visa,credito,1,aproximacao,86.47,nao,1,0
+76031,2026-10-15 19:44,1056,padaria,Rio de Janeiro,RJ,23.54,C43906060,mastercard,credito,1,aproximacao,28.02,nao,1,0
+76032,2026-10-15 19:55,1014,lanchonete,Fortaleza,CE,41.06,C35209497,elo,credito,1,aproximacao,43.91,sim,1,0
+76033,2026-10-15 19:57,1017,farmacia,Castanhal,PA,42.47,C34810418,hipercard,credito,1,aproximacao,47.49,sim,1,0
+76034,2026-10-15 20:36,1046,padaria,Curitiba,PR,18.65,C90372791,visa,credito,1,chip,8.05,nao,1,0
+76035,2026-10-15 20:40,1013,padaria,São Paulo,SP,38.61,C75091880,elo,credito,1,aproximacao,52.58,nao,1,0
+76036,2026-10-15 21:33,1043,lanchonete,São Luís,MA,34.19,C77403932,hipercard,credito,1,aproximacao,52.39,sim,1,0
+76037,2026-10-15 23:22,1004,lanchonete,São Luís,MA,32.95,C59769375,visa,credito,1,aproximacao,38.83,nao,1,0
+76038,2026-10-16 06:18,1003,padaria,Rio de Janeiro,RJ,42.8,C78686207,visa,credito,1,aproximacao,36.71,sim,1,0
+76039,2026-10-16 07:24,1017,farmacia,Castanhal,PA,42.47,C59733955,elo,credito,1,aproximacao,22.04,sim,1,0
+76040,2026-10-16 07:50,1045,padaria,Belo Horizonte,MG,30.02,C84890806,mastercard,debito,1,aproximacao,43.86,nao,1,0
+76041,2026-10-16 08:08,1013,padaria,São Paulo,SP,38.61,C65244729,elo,credito,1,aproximacao,18.82,nao,1,0
+76042,2026-10-16 08:35,1035,farmacia,Rio de Janeiro,RJ,106.1,C13289179,mastercard,credito,1,chip,90.99,nao,1,0
+76043,2026-10-16 08:38,1044,pet_shop,Curitiba,PR,192.98,C84927635,elo,debito,1,aproximacao,269.7,nao,1,0
+76044,2026-10-16 08:49,1044,pet_shop,Curitiba,PR,192.98,C88453674,visa,credito,10,chip,1073.3,sim,1,0
+76045,2026-10-16 09:24,1034,pet_shop,Castanhal,PA,113.05,C56889677,elo,debito,1,chip,226.78,nao,1,0
+76046,2026-10-16 09:27,1038,salao_de_beleza,Salvador,BA,156.99,C99262694,mastercard,debito,1,aproximacao,87.88,nao,1,0
+76047,2026-10-16 10:05,1042,pet_shop,Castanhal,PA,183.52,C11881308,mastercard,debito,1,chip,111.75,nao,1,0
+76048,2026-10-16 10:23,1054,loja_de_roupas,Curitiba,PR,101.32,C62719316,elo,credito,1,aproximacao,62.74,sim,1,0
+76049,2026-10-16 10:25,1025,moveis_e_decoracao,São Luís,MA,692.46,C91848878,elo,debito,1,aproximacao,930.18,nao,1,0
+76050,2026-10-16 11:14,1038,salao_de_beleza,Salvador,BA,156.99,C77176250,mastercard,credito,1,aproximacao,119.61,nao,1,0
+76051,2026-10-16 11:43,1042,pet_shop,Castanhal,PA,183.52,C78633108,hipercard,debito,1,aproximacao,115.57,nao,1,0
+76052,2026-10-16 12:14,1036,pet_shop,Recife,PE,167.56,C21857934,visa,credito,1,aproximacao,174.81,nao,1,0
+76053,2026-10-16 13:14,1026,moveis_e_decoracao,Manaus,AM,699.47,C98456175,mastercard,credito,5,aproximacao,698.67,sim,1,0
+76054,2026-10-16 13:46,1003,padaria,Rio de Janeiro,RJ,42.8,C72020056,mastercard,credito,1,chip,64.31,sim,1,0
+76055,2026-10-16 14:15,1012,papelaria,Rio de Janeiro,RJ,60.95,C92832926,visa,debito,1,aproximacao,52.32,nao,1,0
+76056,2026-10-16 14:18,1049,moveis_e_decoracao,Recife,PE,1097.37,C42609134,visa,credito,6,digitada,707.14,nao,1,0
+76057,2026-10-16 14:22,1020,farmacia,Recife,PE,72.51,C41231399,mastercard,debito,1,chip,62.18,nao,1,0
+76058,2026-10-16 14:22,1059,salao_de_beleza,Belém,PA,160.02,C20267059,amex,credito,1,aproximacao,292.73,nao,1,0
+76059,2026-10-16 14:52,1040,padaria,Curitiba,PR,28.05,C89861699,mastercard,debito,1,chip,25.5,nao,1,0
+76061,2026-10-16 15:53,1056,padaria,Rio de Janeiro,RJ,23.54,C37458962,visa,credito,1,aproximacao,25.8,sim,1,0
+76062,2026-10-16 16:44,1007,artesanato,São Paulo,SP,56.57,C44924819,elo,debito,1,chip,63.1,sim,1,0
+76063,2026-10-16 17:02,1034,pet_shop,Castanhal,PA,113.05,C85168567,visa,debito,1,chip,165.66,nao,1,0
+76064,2026-10-16 17:31,1017,farmacia,Castanhal,PA,42.47,C14406733,mastercard,credito,1,aproximacao,55.26,nao,1,0
+76065,2026-10-16 17:32,1030,farmacia,Castanhal,PA,73.26,C92791810,visa,debito,1,chip,73.01,nao,1,0
+76066,2026-10-16 18:00,1046,padaria,Curitiba,PR,18.65,C40427855,mastercard,credito,1,chip,19.05,nao,1,0
+76067,2026-10-16 19:25,1043,lanchonete,São Luís,MA,34.19,C18028919,visa,credito,1,aproximacao,71.52,sim,1,0
+76068,2026-10-16 19:39,1033,farmacia,Manaus,AM,79.26,C78042042,visa,debito,1,aproximacao,74.29,sim,1,0
+76069,2026-10-16 21:02,1035,farmacia,Rio de Janeiro,RJ,106.1,C47221113,elo,debito,1,chip,142.92,nao,1,0
+76070,2026-10-16 21:47,1032,farmacia,São Paulo,SP,67.75,C20605951,mastercard,debito,1,aproximacao,64.21,sim,1,0
+76071,2026-10-16 21:53,1047,farmacia,Curitiba,PR,49.9,C13910417,visa,debito,1,chip,66.53,nao,1,0
+76072,2026-10-17 01:00,1014,lanchonete,Fortaleza,CE,41.06,C19448174,elo,credito,1,aproximacao,25.02,nao,1,0
+76073,2026-10-17 01:30,1023,lanchonete,Fortaleza,CE,35.55,C54055180,visa,debito,1,aproximacao,76.11,nao,1,0
+76074,2026-10-17 04:48,1045,padaria,Belo Horizonte,MG,30.02,C85437545,elo,credito,12,digitada,955.3,sim,1,1
+76075,2026-10-17 07:33,1033,farmacia,Manaus,AM,79.26,C32719266,hipercard,debito,1,aproximacao,77.05,nao,1,0
+76076,2026-10-17 07:58,1040,padaria,Curitiba,PR,28.05,C33268442,visa,credito,1,chip,28.31,nao,1,0
+76077,2026-10-17 08:10,1008,padaria,Belo Horizonte,MG,44.03,C70418002,visa,credito,1,aproximacao,24.42,sim,1,1
+76078,2026-10-17 08:12,1008,padaria,Belo Horizonte,MG,44.03,C70418002,elo,credito,1,digitada,27.36,sim,2,1
+76079,2026-10-17 08:13,1008,padaria,Belo Horizonte,MG,44.03,C70418002,visa,credito,1,aproximacao,14.25,sim,3,1
+76080,2026-10-17 09:24,1025,moveis_e_decoracao,São Luís,MA,692.46,C23646589,mastercard,credito,6,chip,1520.41,sim,1,0
+76081,2026-10-17 09:38,1030,farmacia,Castanhal,PA,73.26,C87308457,elo,credito,1,aproximacao,64.11,nao,1,0
+76082,2026-10-17 09:55,1059,salao_de_beleza,Belém,PA,160.02,C97816242,mastercard,debito,1,digitada,160.38,nao,1,0
+76083,2026-10-17 10:17,1038,salao_de_beleza,Salvador,BA,156.99,C86140680,visa,debito,1,aproximacao,344.0,nao,1,0
+76084,2026-10-17 10:33,1056,padaria,Rio de Janeiro,RJ,23.54,C30214597,visa,debito,1,aproximacao,23.65,nao,1,0
+76085,2026-10-17 11:07,1027,salao_de_beleza,Fortaleza,CE,84.28,C24671436,visa,debito,1,aproximacao,133.76,sim,1,0
+76086,2026-10-17 11:17,1037,loja_de_roupas,Ananindeua,PA,220.67,C67511228,mastercard,credito,1,aproximacao,302.33,nao,1,0
+76087,2026-10-17 12:03,1037,loja_de_roupas,Ananindeua,PA,220.67,C66043787,visa,credito,1,chip,152.24,nao,1,0
+76088,2026-10-17 12:51,1056,padaria,Rio de Janeiro,RJ,23.54,C93833986,visa,debito,1,aproximacao,28.32,nao,1,0
+76089,2026-10-17 12:59,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C86714408,visa,credito,1,chip,136.72,nao,1,0
+76090,2026-10-17 13:20,1018,acaiteria,Curitiba,PR,36.77,C70445152,mastercard,debito,1,aproximacao,36.58,nao,1,0
+76091,2026-10-17 13:26,1058,acaiteria,São Paulo,SP,27.16,C58671181,hipercard,debito,1,aproximacao,42.57,nao,1,0
+76092,2026-10-17 14:23,1052,salao_de_beleza,Salvador,BA,87.92,C52315271,mastercard,credito,1,aproximacao,134.02,nao,1,0
+76093,2026-10-17 15:31,1029,artesanato,Fortaleza,CE,144.1,C74585251,mastercard,credito,2,chip,293.98,nao,1,0
+76094,2026-10-17 15:42,1021,papelaria,Manaus,AM,63.34,C38131295,visa,credito,1,chip,51.46,nao,1,0
+76095,2026-10-17 15:48,1001,artesanato,Salvador,BA,154.61,C84344939,hipercard,debito,1,chip,143.54,nao,1,0
+76096,2026-10-17 15:49,1026,moveis_e_decoracao,Manaus,AM,699.47,C38543785,visa,credito,3,aproximacao,1700.26,nao,1,0
+76097,2026-10-17 15:59,1034,pet_shop,Castanhal,PA,113.05,C93726661,mastercard,credito,3,aproximacao,300.53,sim,1,0
+76098,2026-10-17 16:50,1051,farmacia,Ananindeua,PA,102.78,C28897165,mastercard,credito,1,chip,140.78,nao,1,0
+76099,2026-10-17 17:23,1052,salao_de_beleza,Salvador,BA,87.92,C44265912,hipercard,credito,1,aproximacao,106.93,nao,1,0
+76100,2026-10-17 17:37,1051,farmacia,Ananindeua,PA,102.78,C95378094,elo,debito,1,aproximacao,67.24,nao,1,0
+76101,2026-10-17 18:07,1023,lanchonete,Fortaleza,CE,35.55,C12632308,amex,debito,1,aproximacao,51.2,nao,1,0
+76102,2026-10-17 18:25,1046,padaria,Curitiba,PR,18.65,C25065181,mastercard,credito,1,aproximacao,18.9,nao,1,0
+76103,2026-10-17 18:53,1020,farmacia,Recife,PE,72.51,C61406761,mastercard,credito,1,aproximacao,119.67,sim,1,0
+76104,2026-10-17 19:47,1018,acaiteria,Curitiba,PR,36.77,C70445152,visa,credito,1,chip,49.86,nao,1,0
+76105,2026-10-17 20:06,1023,lanchonete,Fortaleza,CE,35.55,C92069855,visa,credito,1,aproximacao,16.53,sim,1,0
+76106,2026-10-17 20:54,1032,farmacia,São Paulo,SP,67.75,C75453309,amex,debito,1,aproximacao,36.15,nao,1,0
+76107,2026-10-17 22:08,1023,lanchonete,Fortaleza,CE,35.55,C10110975,visa,debito,1,chip,46.59,nao,1,0
+76108,2026-10-18 01:07,1024,lanchonete,Salvador,BA,29.13,C59116000,visa,credito,8,digitada,1870.15,sim,1,1
+76109,2026-10-18 01:32,1023,lanchonete,Fortaleza,CE,35.55,C19998470,visa,credito,1,chip,58.51,nao,1,0
+76110,2026-10-18 01:50,1043,lanchonete,São Luís,MA,34.19,C79690231,mastercard,debito,1,aproximacao,70.21,nao,1,0
+76111,2026-10-18 02:49,1059,salao_de_beleza,Belém,PA,160.02,C13226604,mastercard,credito,8,digitada,929.62,sim,1,1
+76112,2026-10-18 04:36,1052,salao_de_beleza,Salvador,BA,87.92,C79332554,elo,credito,8,digitada,1512.06,sim,1,1
+76113,2026-10-18 07:11,1057,padaria,Fortaleza,CE,35.42,C42383337,mastercard,credito,1,aproximacao,49.19,nao,1,0
+76114,2026-10-18 08:55,1048,pet_shop,Belém,PA,166.06,C35955446,mastercard,debito,1,chip,121.7,nao,1,0
+76115,2026-10-18 09:28,1007,artesanato,São Paulo,SP,56.57,C89573114,visa,credito,1,chip,30.57,nao,1,0
+76116,2026-10-18 10:21,1021,papelaria,Manaus,AM,63.34,C36428545,mastercard,debito,1,chip,81.05,nao,1,0
+76117,2026-10-18 11:08,1039,loja_de_roupas,Ananindeua,PA,177.56,C39739254,mastercard,debito,1,aproximacao,184.47,nao,1,0
+76118,2026-10-18 11:14,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C43418643,mastercard,credito,1,chip,130.4,sim,1,0
+76119,2026-10-18 11:35,1011,papelaria,Salvador,BA,69.94,C32132967,visa,debito,1,aproximacao,133.07,nao,1,0
+76120,2026-10-18 11:55,1044,pet_shop,Curitiba,PR,192.98,C99219892,elo,credito,1,chip,375.81,sim,1,0
+76121,2026-10-18 12:42,1029,artesanato,Fortaleza,CE,144.1,C47734514,elo,debito,1,aproximacao,113.49,nao,1,0
+76122,2026-10-18 13:39,1049,moveis_e_decoracao,Recife,PE,1097.37,C85585171,visa,credito,3,chip,816.15,nao,1,0
+76123,2026-10-18 14:11,1042,desconhecida,Castanhal,PA,183.52,C35777030,elo,credito,3,aproximacao,183.34,nao,1,0
+76124,2026-10-18 14:22,1046,padaria,Curitiba,PR,18.65,C97153440,mastercard,debito,1,chip,18.08,sim,1,0
+76125,2026-10-18 15:20,1006,artesanato,Belo Horizonte,MG,183.97,C13254643,visa,debito,1,aproximacao,130.51,nao,1,0
+76126,2026-10-18 15:23,1039,loja_de_roupas,Ananindeua,PA,177.56,C43459266,visa,debito,1,aproximacao,178.76,sim,1,0
+76127,2026-10-18 15:36,1036,pet_shop,Recife,PE,167.56,C26425247,amex,debito,1,aproximacao,199.45,nao,1,0
+76128,2026-10-18 15:38,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C57345447,mastercard,debito,1,aproximacao,272.25,nao,1,0
+76129,2026-10-18 16:17,1035,farmacia,Rio de Janeiro,RJ,106.1,C39977954,mastercard,credito,1,aproximacao,309.73,nao,1,0
+76130,2026-10-18 16:37,1021,papelaria,Manaus,AM,63.34,C94422120,amex,credito,1,aproximacao,25.82,nao,1,0
+76131,2026-10-18 16:40,1044,pet_shop,Curitiba,PR,192.98,C61807063,visa,debito,1,chip,278.92,nao,1,0
+76132,2026-10-18 16:41,1003,padaria,Rio de Janeiro,RJ,42.8,C60845555,mastercard,debito,1,chip,49.44,nao,1,0
+76133,2026-10-18 17:36,1031,salao_de_beleza,Ananindeua,PA,72.41,C20961075,elo,debito,1,chip,66.97,sim,1,0
+76134,2026-10-18 17:58,1058,acaiteria,São Paulo,SP,27.16,C88057273,visa,credito,1,chip,15.8,nao,1,0
+76135,2026-10-18 18:23,1056,padaria,Rio de Janeiro,RJ,23.54,C50260382,elo,credito,1,aproximacao,24.12,nao,1,0
+76136,2026-10-18 18:33,1036,pet_shop,Recife,PE,167.56,C85571603,amex,debito,1,aproximacao,203.19,nao,1,0
+76137,2026-10-18 19:12,1060,salao_de_beleza,São Luís,MA,177.55,C41311069,mastercard,debito,1,chip,219.35,nao,1,0
+76138,2026-10-18 19:27,1043,lanchonete,São Luís,MA,34.19,C46272614,visa,credito,1,aproximacao,37.59,sim,1,0
+76139,2026-10-18 19:35,1031,salao_de_beleza,Ananindeua,PA,72.41,C55259246,visa,debito,1,aproximacao,74.48,nao,1,0
+76140,2026-10-18 20:02,1008,padaria,Belo Horizonte,MG,44.03,C64539901,visa,debito,1,aproximacao,84.36,sim,1,0
+76141,2026-10-18 20:41,1046,padaria,Curitiba,PR,18.65,C59840753,elo,debito,1,aproximacao,27.87,sim,1,0
+76142,2026-10-18 22:50,1004,lanchonete,São Luís,MA,32.95,C23626655,visa,debito,1,aproximacao,15.66,sim,1,0
+76143,2026-10-19 01:17,1004,lanchonete,São Luís,MA,32.95,C20663071,visa,credito,1,aproximacao,27.13,nao,1,0
+76144,2026-10-19 06:47,1040,padaria,Curitiba,PR,28.05,C54747432,mastercard,credito,1,digitada,226.07,sim,1,1
+76145,2026-10-19 06:49,1045,padaria,Belo Horizonte,MG,30.02,C72933603,visa,credito,1,aproximacao,32.73,sim,1,0
+76146,2026-10-19 08:01,1053,farmacia,São Paulo,SP,73.01,C95096790,visa,debito,1,aproximacao,87.29,nao,1,0
+76147,2026-10-19 09:15,1027,salao_de_beleza,Fortaleza,CE,84.28,C25564954,mastercard,debito,1,aproximacao,112.81,nao,1,0
+76148,2026-10-19 10:01,1049,moveis_e_decoracao,Recife,PE,1097.37,C19418573,mastercard,debito,1,aproximacao,872.75,nao,1,0
+76149,2026-10-19 10:09,1031,salao_de_beleza,Ananindeua,PA,72.41,C80466411,elo,debito,1,chip,60.25,nao,1,0
+76150,2026-10-19 10:12,1021,papelaria,Manaus,AM,63.34,C50960605,visa,credito,1,aproximacao,80.3,nao,1,0
+76151,2026-10-19 10:30,1036,pet_shop,Recife,PE,167.56,C54253092,elo,credito,3,digitada,1419.77,sim,1,1
+76152,2026-10-19 10:31,1048,pet_shop,Belém,PA,166.06,C60977858,mastercard,debito,1,aproximacao,237.11,nao,1,0
+76153,2026-10-19 10:50,1032,farmacia,São Paulo,SP,67.75,C48396588,mastercard,debito,1,chip,85.45,sim,1,0
+76154,2026-10-19 11:13,1007,artesanato,São Paulo,SP,56.57,C65038924,mastercard,credito,1,aproximacao,50.33,nao,1,0
+76155,2026-10-19 11:36,1052,salao_de_beleza,Salvador,BA,87.92,C61912791,visa,credito,1,chip,131.05,sim,1,0
+76156,2026-10-19 11:47,1016,acaiteria,Rio de Janeiro,RJ,31.96,C27023650,elo,debito,1,chip,26.36,sim,1,0
+76157,2026-10-19 12:50,1003,padaria,Rio de Janeiro,RJ,42.8,C81932024,visa,debito,1,aproximacao,26.29,nao,1,0
+76158,2026-10-19 12:53,1021,papelaria,Manaus,AM,63.34,C61492757,visa,debito,1,chip,84.96,nao,1,0
+76159,2026-10-19 13:18,1059,salao_de_beleza,Belém,PA,160.02,C31272439,amex,debito,1,aproximacao,247.65,nao,1,0
+76160,2026-10-19 13:32,1025,moveis_e_decoracao,São Luís,MA,692.46,C60124175,mastercard,credito,10,chip,347.26,nao,1,0
+76161,2026-10-19 13:41,1015,farmacia,Belém,PA,93.47,C63814256,mastercard,credito,1,aproximacao,83.4,sim,1,0
+76162,2026-10-19 14:23,1025,moveis_e_decoracao,São Luís,MA,692.46,C71299188,elo,credito,2,aproximacao,754.06,sim,1,0
+76163,2026-10-19 14:33,1013,padaria,São Paulo,SP,38.61,C62780065,mastercard,credito,1,chip,63.68,nao,1,0
+76164,2026-10-19 14:54,1049,moveis_e_decoracao,Recife,PE,1097.37,C25476431,mastercard,debito,1,chip,1289.75,nao,1,0
+76165,2026-10-19 15:24,1059,salao_de_beleza,Belém,PA,160.02,C97947345,mastercard,debito,1,aproximacao,192.28,nao,1,0
+76166,2026-10-19 15:49,1016,acaiteria,Rio de Janeiro,RJ,31.96,C22858265,mastercard,credito,1,chip,25.69,sim,1,0
+76167,2026-10-19 16:06,1017,farmacia,Castanhal,PA,42.47,C87891089,elo,credito,1,chip,69.17,nao,1,0
+76168,2026-10-19 16:07,1025,moveis_e_decoracao,São Luís,MA,692.46,C84094834,mastercard,credito,1,aproximacao,672.59,nao,1,0
+76169,2026-10-19 16:43,1001,artesanato,Salvador,BA,154.61,C87181492,amex,debito,1,chip,146.76,nao,1,0
+76170,2026-10-19 17:43,1035,farmacia,Rio de Janeiro,RJ,106.1,C15532904,visa,credito,2,chip,153.44,nao,1,0
+76171,2026-10-19 18:53,1023,lanchonete,Fortaleza,CE,35.55,C19998470,visa,debito,1,aproximacao,20.63,nao,1,0
+76172,2026-10-19 19:45,1037,loja_de_roupas,Ananindeua,PA,220.67,C45363465,visa,debito,1,chip,177.67,nao,1,0
+76173,2026-10-19 20:43,1016,acaiteria,Rio de Janeiro,RJ,31.96,C96692927,elo,debito,1,aproximacao,28.02,nao,1,0
+76174,2026-10-19 20:45,1016,acaiteria,Rio de Janeiro,RJ,31.96,C96692927,elo,debito,1,aproximacao,19.25,nao,2,0
+76175,2026-10-19 21:10,1030,farmacia,Castanhal,PA,73.26,C71432343,visa,credito,1,aproximacao,103.23,nao,1,0
+76176,2026-10-19 23:54,1024,lanchonete,Salvador,BA,29.13,C43276398,mastercard,credito,1,chip,21.8,sim,1,0
+76177,2026-10-20 08:02,1053,farmacia,São Paulo,SP,73.01,C93475437,mastercard,credito,1,chip,52.3,nao,1,0
+76178,2026-10-20 08:15,1030,farmacia,Castanhal,PA,73.26,C17989497,visa,credito,1,chip,84.7,nao,1,0
+76179,2026-10-20 09:06,1020,farmacia,Recife,PE,72.51,C14548238,mastercard,debito,1,aproximacao,49.89,sim,1,0
+76180,2026-10-20 09:17,1005,farmacia,Rio de Janeiro,RJ,90.53,C36582312,mastercard,credito,1,aproximacao,52.32,nao,1,0
+76181,2026-10-20 09:20,1005,farmacia,Rio de Janeiro,RJ,90.53,C36582312,mastercard,credito,1,aproximacao,39.02,nao,2,0
+76182,2026-10-20 10:21,1053,farmacia,São Paulo,SP,73.01,C19413548,elo,credito,1,aproximacao,73.82,nao,1,0
+76183,2026-10-20 10:23,1045,padaria,Belo Horizonte,MG,30.02,C14627723,elo,debito,1,aproximacao,17.77,nao,1,0
+76184,2026-10-20 11:00,1029,artesanato,Fortaleza,CE,144.1,C57273090,visa,debito,1,aproximacao,150.71,nao,1,0
+76185,2026-10-20 11:11,1035,farmacia,Rio de Janeiro,RJ,106.1,C83947666,visa,credito,1,digitada,105.71,sim,1,0
+76186,2026-10-20 11:39,1059,salao_de_beleza,Belém,PA,160.02,C88401321,visa,credito,1,chip,90.65,nao,1,0
+76187,2026-10-20 11:48,1053,farmacia,São Paulo,SP,73.01,C12039250,visa,credito,1,aproximacao,102.35,sim,1,0
+76188,2026-10-20 11:52,1049,moveis_e_decoracao,Recife,PE,1097.37,C84523983,visa,credito,4,aproximacao,928.73,sim,1,0
+76189,2026-10-20 11:56,1040,padaria,Curitiba,PR,28.05,C84789247,elo,debito,1,aproximacao,25.43,sim,1,0
+76190,2026-10-20 12:03,1031,salao_de_beleza,Ananindeua,PA,72.41,C61425888,mastercard,credito,1,aproximacao,59.51,nao,1,0
+76191,2026-10-20 12:04,1032,farmacia,São Paulo,SP,67.75,C24823552,elo,credito,1,chip,54.23,sim,1,0
+76192,2026-10-20 12:26,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C82101123,visa,debito,1,chip,113.78,nao,1,0
+76193,2026-10-20 13:28,1032,farmacia,São Paulo,SP,67.75,C84904115,amex,credito,1,aproximacao,61.36,sim,1,0
+76194,2026-10-20 13:36,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C64943656,visa,debito,1,digitada,146.36,nao,1,0
+76195,2026-10-20 13:55,1033,farmacia,Manaus,AM,79.26,C96339911,mastercard,credito,1,aproximacao,55.67,nao,1,0
+76196,2026-10-20 14:28,1006,artesanato,Belo Horizonte,MG,183.97,C61452393,elo,debito,1,aproximacao,99.4,sim,1,0
+76197,2026-10-20 15:27,1019,padaria,São Paulo,SP,34.86,C45313218,mastercard,credito,1,chip,21.1,nao,1,0
+76198,2026-10-20 15:27,1039,loja_de_roupas,Ananindeua,PA,177.56,C95278203,elo,credito,2,chip,317.28,nao,1,0
+76199,2026-10-20 15:50,1005,farmacia,Rio de Janeiro,RJ,90.53,C31397024,visa,debito,1,aproximacao,55.82,sim,1,0
+76200,2026-10-20 15:52,1027,salao_de_beleza,Fortaleza,CE,84.28,C63444749,mastercard,debito,1,chip,90.59,nao,1,0
+76201,2026-10-20 16:22,1047,farmacia,Curitiba,PR,49.9,C13910417,mastercard,credito,1,chip,51.72,nao,1,0
+76202,2026-10-20 16:23,1002,salao_de_beleza,Recife,PE,154.33,C28216413,mastercard,debito,1,aproximacao,378.27,nao,1,0
+76203,2026-10-20 17:12,1023,lanchonete,Fortaleza,CE,35.55,C59604244,mastercard,credito,1,chip,37.34,nao,1,0
+76204,2026-10-20 17:25,1027,salao_de_beleza,Fortaleza,CE,84.28,C15420520,mastercard,debito,1,chip,56.4,nao,1,0
+76205,2026-10-20 17:53,1004,lanchonete,São Luís,MA,32.95,C38171536,elo,credito,1,aproximacao,24.6,nao,1,0
+76206,2026-10-20 18:12,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C49338096,elo,credito,1,chip,75.09,sim,1,0
+76207,2026-10-20 18:40,1027,salao_de_beleza,Fortaleza,CE,84.28,C81492716,mastercard,credito,1,aproximacao,43.35,nao,1,0
+76208,2026-10-20 18:52,1008,padaria,Belo Horizonte,MG,44.03,C23359509,mastercard,credito,1,digitada,21.7,nao,1,0
+76209,2026-10-20 19:06,1047,farmacia,Curitiba,PR,49.9,C99134961,visa,credito,1,aproximacao,45.68,nao,1,0
+76210,2026-10-20 19:55,1019,padaria,São Paulo,SP,34.86,C26802183,visa,credito,1,aproximacao,24.22,nao,1,0
+76211,2026-10-20 20:08,1004,lanchonete,São Luís,MA,32.95,C59769375,visa,credito,1,aproximacao,23.78,nao,1,0
+76212,2026-10-20 20:50,1003,padaria,Rio de Janeiro,RJ,42.8,C25094740,visa,credito,1,chip,42.97,nao,1,0
+76213,2026-10-20 21:33,1017,farmacia,Castanhal,PA,42.47,C95783773,mastercard,debito,1,aproximacao,41.86,nao,1,0
+76214,2026-10-20 22:18,1014,lanchonete,Fortaleza,CE,41.06,C86317868,visa,debito,1,chip,40.29,nao,1,0
+76215,2026-10-21 07:37,1005,farmacia,Rio de Janeiro,RJ,90.53,C32132489,mastercard,credito,1,chip,60.39,nao,1,0
+76216,2026-10-21 08:05,1005,farmacia,Rio de Janeiro,RJ,90.53,C13889718,elo,credito,1,aproximacao,54.65,nao,1,0
+76217,2026-10-21 08:51,1056,padaria,Rio de Janeiro,RJ,23.54,C50260382,visa,debito,1,chip,22.43,nao,1,0
+76218,2026-10-21 09:09,1025,moveis_e_decoracao,São Luís,MA,692.46,C50901168,visa,credito,1,chip,375.28,nao,1,0
+76219,2026-10-21 09:38,1036,pet_shop,Recife,PE,167.56,C56589536,elo,credito,1,chip,62.34,nao,1,0
+76220,2026-10-21 09:43,1048,pet_shop,Belém,PA,166.06,C56972662,visa,debito,1,aproximacao,156.58,nao,1,0
+76221,2026-10-21 09:53,1039,loja_de_roupas,Ananindeua,PA,177.56,C90486430,mastercard,credito,1,chip,156.48,nao,1,0
+76222,2026-10-21 10:37,1007,artesanato,São Paulo,SP,56.57,C65467807,visa,debito,1,chip,112.74,nao,1,0
+76223,2026-10-21 11:15,1021,papelaria,Manaus,AM,63.34,C71710018,elo,credito,1,digitada,113.8,sim,1,0
+76224,2026-10-21 11:57,1032,farmacia,São Paulo,SP,67.75,C53098001,mastercard,debito,1,chip,99.55,nao,1,0
+76225,2026-10-21 12:09,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C28485126,visa,debito,1,aproximacao,189.65,nao,1,0
+76226,2026-10-21 12:12,1018,acaiteria,Curitiba,PR,36.77,C46122000,mastercard,credito,1,aproximacao,20.33,nao,1,0
+76227,2026-10-21 12:17,1051,farmacia,Ananindeua,PA,102.78,C39154300,visa,debito,1,aproximacao,106.78,nao,1,0
+76228,2026-10-21 13:11,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C20729577,mastercard,credito,1,aproximacao,80.54,nao,1,0
+76229,2026-10-21 13:16,1056,padaria,Rio de Janeiro,RJ,23.54,C43906060,visa,credito,1,aproximacao,18.12,nao,1,0
+76230,2026-10-21 13:55,1038,salao_de_beleza,Salvador,BA,156.99,C33251979,visa,credito,1,aproximacao,234.46,sim,1,0
+76231,2026-10-21 14:30,1007,artesanato,São Paulo,SP,56.57,C11417449,visa,credito,1,aproximacao,26.51,nao,1,0
+76232,2026-10-21 14:31,1016,acaiteria,Rio de Janeiro,RJ,31.96,C76037814,mastercard,debito,1,chip,32.62,nao,1,0
+76233,2026-10-21 14:57,1007,artesanato,São Paulo,SP,56.57,C65038924,mastercard,credito,1,aproximacao,33.9,nao,1,0
+76234,2026-10-21 15:05,1021,papelaria,Manaus,AM,63.34,C76532522,mastercard,credito,1,aproximacao,31.98,nao,1,0
+76235,2026-10-21 15:07,1029,artesanato,Fortaleza,CE,144.1,C78679768,elo,credito,2,aproximacao,225.57,nao,1,0
+76236,2026-10-21 15:16,1052,salao_de_beleza,Salvador,BA,87.92,C98368984,visa,debito,1,aproximacao,43.95,nao,1,0
+76237,2026-10-21 15:52,1025,moveis_e_decoracao,São Luís,MA,692.46,C52602491,visa,credito,5,aproximacao,442.54,sim,1,0
+76238,2026-10-21 16:03,1027,salao_de_beleza,Fortaleza,CE,84.28,C21342370,visa,debito,1,aproximacao,64.67,nao,1,0
+76239,2026-10-21 16:50,1018,acaiteria,Curitiba,PR,36.77,C17633043,visa,debito,1,aproximacao,40.27,nao,1,0
+76240,2026-10-21 17:16,1032,farmacia,São Paulo,SP,67.75,C42641725,elo,debito,1,aproximacao,66.02,nao,1,0
+76241,2026-10-21 19:48,1059,salao_de_beleza,Belém,PA,160.02,C44770731,visa,debito,1,aproximacao,97.24,nao,1,0
+76242,2026-10-21 22:44,1014,lanchonete,Fortaleza,CE,41.06,C11974433,mastercard,debito,1,chip,55.22,nao,1,0
+76243,2026-10-22 00:10,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C38775034,mastercard,credito,12,digitada,1465.73,sim,1,1
+76244,2026-10-22 07:32,1032,farmacia,São Paulo,SP,67.75,C56981107,visa,credito,1,chip,123.61,nao,1,0
+76245,2026-10-22 07:40,1056,padaria,Rio de Janeiro,RJ,23.54,C48288036,mastercard,credito,1,chip,13.82,sim,1,0
+76246,2026-10-22 08:28,1040,padaria,Curitiba,PR,28.05,C21322631,mastercard,debito,1,chip,23.87,nao,1,0
+76247,2026-10-22 08:48,1032,farmacia,São Paulo,SP,67.75,C33125571,elo,debito,1,aproximacao,48.16,sim,1,0
+76248,2026-10-22 09:02,1047,farmacia,Curitiba,PR,49.9,C60381877,visa,credito,1,aproximacao,68.89,sim,1,0
+76249,2026-10-22 10:02,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C78712935,elo,debito,1,aproximacao,184.43,sim,1,0
+76250,2026-10-22 11:16,1007,artesanato,São Paulo,SP,56.57,C65038924,amex,debito,1,chip,101.33,nao,1,0
+76251,2026-10-22 11:25,1013,padaria,São Paulo,SP,38.61,C31930070,mastercard,debito,1,chip,51.09,nao,1,0
+76252,2026-10-22 11:29,1045,padaria,Belo Horizonte,MG,30.02,C48229923,mastercard,credito,1,chip,44.97,nao,1,0
+76253,2026-10-22 11:41,1033,farmacia,Manaus,AM,79.26,C22187298,visa,credito,1,aproximacao,57.06,nao,1,0
+76254,2026-10-22 11:57,1018,acaiteria,Curitiba,PR,36.77,C78368262,visa,debito,1,aproximacao,17.02,nao,1,0
+76255,2026-10-22 12:21,1048,pet_shop,Belém,PA,166.06,C76723424,amex,debito,1,aproximacao,225.77,sim,1,0
+76256,2026-10-22 12:55,1025,moveis_e_decoracao,São Luís,MA,692.46,C92691431,visa,credito,12,aproximacao,640.05,nao,1,0
+76257,2026-10-22 13:01,1015,farmacia,Belém,PA,93.47,C48537260,visa,credito,1,aproximacao,101.44,sim,1,0
+76258,2026-10-22 13:03,1035,farmacia,Rio de Janeiro,RJ,106.1,C26004877,visa,credito,1,aproximacao,59.33,nao,1,0
+76259,2026-10-22 13:09,1039,loja_de_roupas,Ananindeua,PA,177.56,C91637769,mastercard,debito,1,chip,162.59,nao,1,0
+76260,2026-10-22 13:12,1006,artesanato,Belo Horizonte,MG,183.97,C58585482,hipercard,credito,2,aproximacao,173.52,nao,1,0
+76261,2026-10-22 13:13,1033,farmacia,Manaus,AM,79.26,C37401987,amex,credito,1,chip,111.47,nao,1,0
+76262,2026-10-22 13:16,1006,artesanato,Belo Horizonte,MG,183.97,C58585482,hipercard,credito,2,aproximacao,114.56,nao,2,0
+76263,2026-10-22 13:24,1028,loja_de_roupas,São Paulo,SP,235.62,C24063445,visa,credito,3,chip,303.03,nao,1,0
+76264,2026-10-22 14:05,1017,farmacia,Castanhal,PA,42.47,C16637328,visa,credito,1,digitada,27.16,sim,1,0
+76265,2026-10-22 14:19,1049,moveis_e_decoracao,Recife,PE,1097.37,C83778931,mastercard,credito,12,chip,814.7,sim,1,0
+76266,2026-10-22 14:26,1019,padaria,São Paulo,SP,34.86,C68731052,mastercard,credito,1,aproximacao,23.62,sim,1,0
+76267,2026-10-22 14:45,1034,pet_shop,Castanhal,PA,113.05,C90650987,elo,credito,1,aproximacao,144.87,nao,1,0
+76268,2026-10-22 14:51,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C78284061,mastercard,debito,1,chip,2456.65,sim,1,0
+76269,2026-10-22 14:59,1049,moveis_e_decoracao,Recife,PE,1097.37,C18924127,mastercard,credito,10,chip,885.7,nao,1,0
+76270,2026-10-22 15:12,1042,pet_shop,Castanhal,PA,183.52,C35777030,elo,debito,1,aproximacao,228.8,nao,1,0
+76271,2026-10-22 15:42,1060,salao_de_beleza,São Luís,MA,177.55,C67370201,elo,credito,1,chip,145.49,sim,1,0
+76272,2026-10-22 15:53,1028,loja_de_roupas,São Paulo,SP,235.62,C29675612,visa,debito,1,chip,832.33,sim,1,0
+76273,2026-10-22 16:20,1003,padaria,Rio de Janeiro,RJ,42.8,C76752716,hipercard,credito,1,chip,24.47,sim,1,0
+76274,2026-10-22 16:22,1018,acaiteria,Curitiba,PR,36.77,C82294622,visa,credito,1,aproximacao,24.95,sim,1,0
+76275,2026-10-22 16:58,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C35315390,mastercard,debito,1,aproximacao,75.56,sim,1,0
+76276,2026-10-22 17:24,1025,moveis_e_decoracao,São Luís,MA,692.46,C35260015,visa,credito,4,chip,393.55,nao,1,0
+76277,2026-10-22 18:09,1044,pet_shop,Curitiba,PR,192.98,C99283780,elo,credito,1,chip,110.15,nao,1,0
+76278,2026-10-22 18:18,1039,loja_de_roupas,Ananindeua,PA,177.56,C91637769,mastercard,debito,1,aproximacao,190.2,nao,1,0
+76279,2026-10-22 18:36,1043,lanchonete,São Luís,MA,34.19,C12376227,visa,debito,1,chip,16.0,nao,1,0
+76280,2026-10-22 18:36,1038,salao_de_beleza,Salvador,BA,156.99,C41691897,mastercard,debito,1,chip,235.66,sim,1,0
+76281,2026-10-22 18:46,1023,lanchonete,Fortaleza,CE,35.55,C59604244,mastercard,debito,1,digitada,42.35,nao,1,0
+76282,2026-10-22 19:17,1031,salao_de_beleza,Ananindeua,PA,72.41,C10292118,elo,credito,1,chip,51.89,nao,1,0
+76283,2026-10-22 19:25,1031,salao_de_beleza,Ananindeua,PA,72.41,C57588945,visa,debito,1,aproximacao,60.14,sim,1,0
+76284,2026-10-22 19:37,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C93187276,visa,credito,2,aproximacao,192.11,sim,1,0
+76285,2026-10-22 19:50,1055,farmacia,São Luís,MA,64.83,C60795341,mastercard,credito,1,aproximacao,62.99,nao,1,0
+76286,2026-10-22 20:53,1035,farmacia,Rio de Janeiro,RJ,106.1,C24512865,mastercard,debito,1,chip,107.92,nao,1,0
+76287,2026-10-22 23:29,1014,lanchonete,Fortaleza,CE,41.06,C19448174,visa,credito,1,aproximacao,59.37,nao,1,0
+76288,2026-10-23 01:58,1002,salao_de_beleza,Recife,PE,154.33,C47850649,mastercard,credito,10,digitada,1763.37,sim,1,1
+76289,2026-10-23 06:19,1056,padaria,Rio de Janeiro,RJ,23.54,C76445619,mastercard,credito,1,chip,28.54,sim,1,0
+76290,2026-10-23 08:01,1034,pet_shop,Castanhal,PA,113.05,C76866597,mastercard,credito,1,aproximacao,89.48,nao,1,0
+76291,2026-10-23 08:18,1020,farmacia,Recife,PE,72.51,C36972607,elo,credito,1,chip,102.54,nao,1,0
+76292,2026-10-23 08:24,1040,padaria,Curitiba,PR,28.05,C92188945,mastercard,debito,1,chip,33.32,nao,1,0
+76293,2026-10-23 09:38,1011,papelaria,Salvador,BA,69.94,C15035258,mastercard,debito,1,chip,75.83,nao,1,0
+76294,2026-10-23 09:49,1037,loja_de_roupas,Ananindeua,PA,220.67,C24090089,elo,credito,1,chip,191.06,sim,1,0
+76295,2026-10-23 10:59,1028,loja_de_roupas,São Paulo,SP,235.62,C27078918,visa,credito,4,aproximacao,343.45,nao,1,0
+76296,2026-10-23 11:34,1016,acaiteria,Rio de Janeiro,RJ,31.96,C35929037,visa,debito,1,chip,15.23,sim,1,0
+76297,2026-10-23 11:48,1031,salao_de_beleza,Ananindeua,PA,72.41,C75802237,elo,credito,1,chip,83.97,nao,1,0
+76298,2026-10-23 12:08,1013,padaria,São Paulo,SP,38.61,C55261198,visa,credito,1,aproximacao,12.54,nao,1,0
+76299,2026-10-23 12:52,1021,papelaria,Manaus,AM,63.34,C61492757,mastercard,debito,1,aproximacao,57.77,nao,1,0
+76300,2026-10-23 13:30,1056,padaria,Rio de Janeiro,RJ,23.54,C25900028,elo,debito,1,aproximacao,38.12,sim,1,0
+76301,2026-10-23 13:36,1039,loja_de_roupas,Ananindeua,PA,177.56,C77631751,visa,debito,1,aproximacao,205.21,sim,1,0
+76302,2026-10-23 13:36,1035,farmacia,Rio de Janeiro,RJ,106.1,C24512865,amex,credito,1,chip,145.72,nao,1,0
+76303,2026-10-23 13:42,1011,papelaria,Salvador,BA,69.94,C60876559,visa,debito,1,aproximacao,62.03,nao,1,0
+76304,2026-10-23 13:49,1034,pet_shop,Castanhal,PA,113.05,C20858980,visa,credito,1,aproximacao,81.72,nao,1,0
+76305,2026-10-23 13:58,1055,farmacia,São Luís,MA,64.83,C44813802,mastercard,debito,1,aproximacao,98.0,sim,1,0
+76306,2026-10-23 14:01,1026,moveis_e_decoracao,Manaus,AM,699.47,C56229956,visa,credito,4,aproximacao,2084.58,sim,1,0
+76307,2026-10-23 14:13,1026,moveis_e_decoracao,Manaus,AM,699.47,C35829647,mastercard,credito,3,aproximacao,748.68,sim,1,0
+76308,2026-10-23 14:29,1019,padaria,São Paulo,SP,34.86,C11590190,mastercard,debito,1,chip,73.11,nao,1,0
+76309,2026-10-23 15:00,1030,farmacia,Castanhal,PA,73.26,C79499527,visa,debito,1,aproximacao,110.03,nao,1,0
+76310,2026-10-23 15:39,1003,padaria,Rio de Janeiro,RJ,42.8,C82079575,hipercard,debito,1,chip,62.21,nao,1,0
+76311,2026-10-23 16:36,1017,farmacia,Castanhal,PA,42.47,C65970799,mastercard,credito,1,aproximacao,44.45,nao,1,0
+76312,2026-10-23 16:45,1040,padaria,Curitiba,PR,28.05,C25494802,visa,credito,1,chip,67.04,nao,1,0
+76313,2026-10-23 16:53,1001,artesanato,Salvador,BA,154.61,C99421801,hipercard,debito,1,aproximacao,230.76,sim,1,0
+76314,2026-10-23 17:45,1023,lanchonete,Fortaleza,CE,35.55,C12632308,mastercard,debito,1,chip,24.49,nao,1,0
+76315,2026-10-23 19:05,1060,salao_de_beleza,São Luís,MA,177.55,C23373463,elo,debito,1,aproximacao,470.75,nao,1,0
+76316,2026-10-23 20:54,1024,lanchonete,Salvador,BA,29.13,C33431368,mastercard,debito,1,chip,45.9,nao,1,0
+76317,2026-10-23 21:24,1047,farmacia,Curitiba,PR,49.9,C20701931,hipercard,debito,1,aproximacao,55.33,nao,1,0
+76318,2026-10-23 21:29,1055,farmacia,São Luís,MA,64.83,C75745323,elo,debito,1,chip,71.35,nao,1,0
+76319,2026-10-23 23:44,1043,lanchonete,São Luís,MA,34.19,C81775975,mastercard,credito,1,chip,29.25,nao,1,0
+76320,2026-10-24 01:27,1014,lanchonete,Fortaleza,CE,41.06,C72171996,hipercard,credito,1,aproximacao,46.79,nao,1,0
+76321,2026-10-24 07:05,1047,farmacia,Curitiba,PR,49.9,C17738411,visa,debito,1,aproximacao,87.66,nao,1,0
+76322,2026-10-24 07:21,1053,farmacia,São Paulo,SP,73.01,C25707741,mastercard,credito,1,aproximacao,76.95,sim,1,0
+76323,2026-10-24 07:31,1053,farmacia,São Paulo,SP,73.01,C66619334,mastercard,credito,1,aproximacao,149.96,sim,1,0
+76324,2026-10-24 08:28,1015,farmacia,Belém,PA,93.47,C80380465,hipercard,debito,1,aproximacao,104.73,nao,1,0
+76325,2026-10-24 08:39,1042,pet_shop,Castanhal,PA,183.52,C39657880,visa,credito,1,aproximacao,188.55,sim,1,0
+76326,2026-10-24 09:17,1017,farmacia,Castanhal,PA,42.47,C78642244,mastercard,credito,1,aproximacao,58.35,nao,1,0
+76327,2026-10-24 09:19,1036,pet_shop,Recife,PE,167.56,C40175360,visa,debito,1,aproximacao,165.71,sim,1,0
+76328,2026-10-24 09:21,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C44666834,elo,credito,1,aproximacao,74.8,sim,1,0
+76329,2026-10-24 09:39,1003,padaria,Rio de Janeiro,RJ,42.8,C22522189,mastercard,credito,1,aproximacao,123.36,nao,1,0
+76330,2026-10-24 09:39,1048,pet_shop,Belém,PA,166.06,C96513446,elo,credito,2,aproximacao,201.28,sim,1,0
+76331,2026-10-24 09:54,1038,salao_de_beleza,Salvador,BA,156.99,C50758082,elo,debito,1,chip,62.93,nao,1,0
+76332,2026-10-24 10:16,1027,salao_de_beleza,Fortaleza,CE,84.28,C99259702,elo,debito,1,aproximacao,95.91,nao,1,0
+76333,2026-10-24 10:20,1015,farmacia,Belém,PA,93.47,C96537065,mastercard,debito,1,chip,106.13,nao,1,0
+76334,2026-10-24 11:04,1034,pet_shop,Castanhal,PA,113.05,C32792992,mastercard,credito,1,chip,101.64,nao,1,0
+76335,2026-10-24 11:31,1038,salao_de_beleza,Salvador,BA,156.99,C81733194,mastercard,credito,1,aproximacao,130.83,sim,1,0
+76336,2026-10-24 11:33,1010,acaiteria,Manaus,AM,27.62,C80868899,visa,credito,1,aproximacao,47.83,nao,1,0
+76337,2026-10-24 11:34,1030,farmacia,Castanhal,PA,73.26,C92315973,visa,debito,1,aproximacao,56.4,sim,1,0
+76338,2026-10-24 11:47,1053,farmacia,São Paulo,SP,73.01,C93151036,visa,debito,1,aproximacao,85.75,nao,1,0
+76339,2026-10-24 11:53,1018,acaiteria,Curitiba,PR,36.77,C46122000,mastercard,debito,1,chip,51.71,nao,1,0
+76340,2026-10-24 13:19,1057,padaria,Fortaleza,CE,35.42,C13635930,elo,debito,1,chip,31.5,nao,1,0
+76341,2026-10-24 13:35,1016,acaiteria,Rio de Janeiro,RJ,31.96,C31772041,visa,credito,1,chip,31.33,nao,1,0
+76342,2026-10-24 14:38,1044,pet_shop,Curitiba,PR,192.98,C62973608,hipercard,credito,1,chip,366.58,nao,1,0
+76343,2026-10-24 14:55,1042,pet_shop,Castanhal,PA,183.52,C36038812,mastercard,credito,1,chip,419.37,nao,1,0
+76344,2026-10-24 15:11,1029,artesanato,Fortaleza,CE,144.1,C78679768,amex,credito,1,chip,159.47,nao,1,0
+76345,2026-10-24 15:13,1044,pet_shop,Curitiba,PR,192.98,C23050178,hipercard,debito,1,aproximacao,348.56,sim,1,0
+76346,2026-10-24 15:16,1027,salao_de_beleza,Fortaleza,CE,84.28,C25564954,mastercard,credito,3,aproximacao,173.02,nao,1,0
+76347,2026-10-24 15:18,1054,loja_de_roupas,Curitiba,PR,101.32,C28045528,visa,credito,1,aproximacao,110.1,sim,1,0
+76348,2026-10-24 15:19,1025,moveis_e_decoracao,São Luís,MA,692.46,C84270764,amex,credito,6,aproximacao,707.14,sim,1,0
+76349,2026-10-24 15:36,1027,salao_de_beleza,Fortaleza,CE,84.28,C87705178,mastercard,debito,1,chip,124.87,sim,1,0
+76350,2026-10-24 15:44,1002,salao_de_beleza,Recife,PE,154.33,C58189131,visa,debito,1,aproximacao,173.7,nao,1,0
+76351,2026-10-24 15:52,1030,farmacia,Castanhal,PA,73.26,C42368531,visa,credito,1,aproximacao,115.6,nao,1,0
+76352,2026-10-24 16:08,1026,moveis_e_decoracao,Manaus,AM,699.47,C73189001,elo,credito,6,chip,830.73,nao,1,0
+76353,2026-10-24 16:35,1005,farmacia,Rio de Janeiro,RJ,90.53,C91704983,visa,debito,1,aproximacao,149.03,sim,1,0
+76354,2026-10-24 16:53,1034,pet_shop,Castanhal,PA,113.05,C28613217,mastercard,debito,1,chip,99.02,nao,1,0
+76355,2026-10-24 17:02,1043,lanchonete,São Luís,MA,34.19,C90047059,mastercard,credito,6,chip,212.83,sim,1,0
+76356,2026-10-24 17:14,1024,lanchonete,Salvador,BA,29.13,C12985221,visa,credito,1,chip,19.44,sim,1,0
+76357,2026-10-24 17:24,1040,padaria,Curitiba,PR,28.05,C80033628,mastercard,debito,1,aproximacao,31.11,nao,1,0
+76358,2026-10-24 17:24,1048,pet_shop,Belém,PA,166.06,C95192189,mastercard,debito,1,aproximacao,122.34,nao,1,0
+76359,2026-10-24 17:34,1053,farmacia,São Paulo,SP,73.01,C45323626,mastercard,debito,1,aproximacao,78.09,nao,1,0
+76360,2026-10-24 17:35,1035,farmacia,Rio de Janeiro,RJ,106.1,C70056304,visa,credito,1,chip,181.24,sim,1,0
+76361,2026-10-24 17:58,1033,farmacia,Manaus,AM,79.26,C21517148,visa,credito,1,aproximacao,87.07,nao,1,0
+76362,2026-10-24 18:02,1045,padaria,Belo Horizonte,MG,30.02,C48229923,mastercard,debito,1,aproximacao,50.98,nao,1,0
+76363,2026-10-24 19:29,1008,padaria,Belo Horizonte,MG,44.03,C61517183,elo,credito,1,aproximacao,111.03,nao,1,0
+76364,2026-10-24 20:41,1020,farmacia,Recife,PE,72.51,C63167031,mastercard,credito,1,chip,28.79,nao,1,0
+76365,2026-10-24 20:48,1016,acaiteria,Rio de Janeiro,RJ,31.96,C40071112,visa,credito,1,chip,23.19,sim,1,0
+76366,2026-10-24 21:16,1030,farmacia,Castanhal,PA,73.26,C76014541,mastercard,debito,1,chip,56.17,nao,1,0
+76367,2026-10-24 22:08,1010,acaiteria,Manaus,AM,27.62,C48827637,visa,debito,1,chip,29.56,nao,1,0
+76368,2026-10-25 07:03,1013,padaria,São Paulo,SP,38.61,C85865251,visa,debito,1,chip,84.22,nao,1,0
+76369,2026-10-25 07:14,1051,farmacia,Ananindeua,PA,102.78,C15609412,visa,debito,1,aproximacao,69.79,nao,1,0
+76370,2026-10-25 07:34,1051,farmacia,Ananindeua,PA,102.78,C25330707,visa,credito,1,aproximacao,92.32,nao,1,0
+76371,2026-10-25 08:27,1012,papelaria,Rio de Janeiro,RJ,60.95,C52203861,visa,debito,1,chip,60.4,sim,1,0
+76372,2026-10-25 08:45,1056,padaria,Rio de Janeiro,RJ,23.54,C55582692,mastercard,credito,1,aproximacao,42.34,nao,1,0
+76373,2026-10-25 08:56,1005,farmacia,Rio de Janeiro,RJ,90.53,C26752487,mastercard,debito,1,aproximacao,71.56,sim,1,0
+76374,2026-10-25 09:30,1060,salao_de_beleza,São Luís,MA,177.55,C61611122,visa,credito,1,chip,84.54,sim,1,0
+76375,2026-10-25 10:05,1030,farmacia,Castanhal,PA,73.26,C49390521,hipercard,credito,1,chip,83.45,sim,1,0
+76376,2026-10-25 10:48,1040,padaria,Curitiba,PR,28.05,C68996596,visa,credito,1,chip,55.62,nao,1,0
+76377,2026-10-25 11:38,1053,farmacia,São Paulo,SP,73.01,C19352971,mastercard,credito,1,aproximacao,46.91,nao,1,0
+76378,2026-10-25 11:54,1047,farmacia,Curitiba,PR,49.9,C17738411,mastercard,credito,1,chip,79.31,nao,1,0
+76379,2026-10-25 12:09,1044,pet_shop,Curitiba,PR,192.98,C12139084,elo,credito,2,aproximacao,180.67,nao,1,0
+76380,2026-10-25 13:03,1017,farmacia,Castanhal,PA,42.47,C82078443,amex,debito,1,chip,52.65,nao,1,0
+76381,2026-10-25 13:12,1035,farmacia,Rio de Janeiro,RJ,106.1,C74794736,elo,credito,1,chip,135.97,nao,1,0
+76382,2026-10-25 13:18,1006,artesanato,Belo Horizonte,MG,183.97,C86151511,elo,credito,1,aproximacao,116.24,nao,1,0
+76383,2026-10-25 13:21,1031,salao_de_beleza,Ananindeua,PA,72.41,C45516689,visa,credito,1,chip,52.71,nao,1,0
+76384,2026-10-25 13:57,1038,salao_de_beleza,Salvador,BA,156.99,C95505498,mastercard,credito,1,aproximacao,116.0,nao,1,0
+76385,2026-10-25 14:00,1008,padaria,Belo Horizonte,MG,44.03,C58871149,mastercard,debito,1,chip,18.91,nao,1,0
+76386,2026-10-25 14:04,1028,loja_de_roupas,São Paulo,SP,235.62,C85512768,mastercard,credito,2,aproximacao,166.89,nao,1,0
+76387,2026-10-25 14:14,1028,loja_de_roupas,São Paulo,SP,235.62,C18199256,visa,credito,3,aproximacao,393.97,nao,1,0
+76388,2026-10-25 14:59,1031,salao_de_beleza,Ananindeua,PA,72.41,C16091417,mastercard,credito,1,chip,105.23,nao,1,0
+76389,2026-10-25 16:05,1007,artesanato,São Paulo,SP,56.57,C13811549,visa,debito,1,digitada,57.49,nao,1,0
+76390,2026-10-25 16:25,1040,padaria,Curitiba,PR,28.05,C94154777,visa,credito,1,chip,20.09,sim,1,0
+76391,2026-10-25 16:39,1046,padaria,Curitiba,PR,18.65,C58045601,visa,credito,1,aproximacao,26.31,nao,1,0
+76392,2026-10-25 17:13,1049,moveis_e_decoracao,Recife,PE,1097.37,C58870034,mastercard,debito,1,chip,416.66,sim,1,0
+76393,2026-10-25 17:33,1002,salao_de_beleza,Recife,PE,154.33,C58189131,mastercard,credito,1,chip,126.47,nao,1,0
+76394,2026-10-25 17:36,1020,farmacia,Recife,PE,72.51,C83317459,visa,debito,1,aproximacao,73.07,nao,1,0
+76395,2026-10-25 18:04,1056,padaria,Rio de Janeiro,RJ,23.54,C41372230,mastercard,credito,1,aproximacao,41.93,sim,1,0
+76396,2026-10-25 18:51,1032,farmacia,São Paulo,SP,67.75,C71610586,visa,credito,1,aproximacao,49.68,nao,1,0
+76397,2026-10-25 19:25,1058,acaiteria,São Paulo,SP,27.16,C56788754,amex,debito,1,chip,30.32,sim,1,0
+76398,2026-10-25 19:34,1010,acaiteria,Manaus,AM,27.62,C63074291,mastercard,debito,1,chip,43.09,nao,1,0
+76399,2026-10-25 19:43,1028,loja_de_roupas,São Paulo,SP,235.62,C85512768,amex,debito,1,chip,352.43,nao,1,0
+76400,2026-10-25 19:49,1038,salao_de_beleza,Salvador,BA,156.99,C57827243,elo,credito,1,chip,98.93,nao,1,0
+76401,2026-10-25 20:21,1008,padaria,Belo Horizonte,MG,44.03,C55751746,visa,debito,1,aproximacao,39.42,nao,1,0
+76402,2026-10-25 20:24,1004,lanchonete,São Luís,MA,32.95,C67175830,visa,debito,1,chip,21.38,sim,1,0
+76403,2026-10-25 20:28,1040,padaria,Curitiba,PR,28.05,C32201233,visa,credito,1,aproximacao,22.1,nao,1,0
+76404,2026-10-25 20:30,1005,farmacia,Rio de Janeiro,RJ,90.53,C12156988,elo,credito,1,digitada,67.27,nao,1,0
+76405,2026-10-26 01:21,1002,salao_de_beleza,Recife,PE,154.33,C49016464,visa,credito,8,digitada,1232.13,sim,1,1
+76406,2026-10-26 01:31,1013,padaria,São Paulo,SP,38.61,C10530096,mastercard,credito,12,digitada,1192.51,sim,1,1
+76407,2026-10-26 03:43,1059,salao_de_beleza,Belém,PA,160.02,C35946957,visa,credito,10,digitada,2687.65,sim,1,1
+76408,2026-10-26 04:45,1028,loja_de_roupas,São Paulo,SP,235.62,C42951351,visa,credito,8,digitada,1893.77,sim,1,1
+76409,2026-10-26 05:57,1012,papelaria,Rio de Janeiro,RJ,60.95,C87163192,amex,credito,8,digitada,2385.1,sim,1,1
+76410,2026-10-26 07:19,1013,padaria,São Paulo,SP,38.61,C25241854,mastercard,debito,1,chip,21.12,sim,1,0
+76411,2026-10-26 07:37,1045,padaria,Belo Horizonte,MG,30.02,C70503798,mastercard,debito,1,chip,16.18,nao,1,0
+76412,2026-10-26 08:02,1021,papelaria,Manaus,AM,63.34,C81113980,visa,credito,1,aproximacao,46.0,nao,1,0
+76413,2026-10-26 09:30,1034,pet_shop,Castanhal,PA,113.05,C32792992,visa,debito,1,chip,154.12,nao,1,0
+76414,2026-10-26 09:40,1025,moveis_e_decoracao,São Luís,MA,692.46,C21594342,visa,credito,2,chip,313.56,sim,1,0
+76415,2026-10-26 09:46,1036,pet_shop,Recife,PE,167.56,C21309746,visa,credito,1,chip,92.0,nao,1,0
+76416,2026-10-26 10:09,1027,salao_de_beleza,Fortaleza,CE,84.28,C63391144,amex,credito,1,chip,93.23,sim,1,0
+76417,2026-10-26 10:19,1028,loja_de_roupas,São Paulo,SP,235.62,C74945097,hipercard,credito,1,chip,531.87,nao,1,0
+76418,2026-10-26 10:26,1048,pet_shop,Belém,PA,166.06,C61039842,mastercard,credito,4,chip,197.1,sim,1,0
+76419,2026-10-26 10:47,1030,farmacia,Castanhal,PA,73.26,C45550651,visa,debito,1,chip,76.39,nao,1,0
+76420,2026-10-26 11:22,1015,farmacia,Belém,PA,93.47,C57324353,mastercard,credito,1,aproximacao,116.7,nao,1,0
+76421,2026-10-26 12:38,1001,artesanato,Salvador,BA,154.61,C67560694,visa,debito,1,chip,123.66,nao,1,0
+76422,2026-10-26 13:02,1027,salao_de_beleza,Fortaleza,CE,84.28,C55656343,elo,credito,1,chip,133.27,nao,1,0
+76423,2026-10-26 14:10,1034,pet_shop,Castanhal,PA,113.05,C99819917,elo,debito,1,aproximacao,55.59,sim,1,0
+76424,2026-10-26 14:41,1025,moveis_e_decoracao,São Luís,MA,692.46,C91848878,mastercard,credito,10,chip,829.96,nao,1,0
+76425,2026-10-26 14:48,1007,artesanato,São Paulo,SP,56.57,C29722216,mastercard,debito,1,aproximacao,47.81,nao,1,0
+76426,2026-10-26 15:47,1046,padaria,Curitiba,PR,18.65,C40427855,visa,credito,1,chip,42.0,nao,1,0
+76427,2026-10-26 16:04,1034,pet_shop,Castanhal,PA,113.05,C94738497,mastercard,debito,1,chip,57.63,nao,1,0
+76428,2026-10-26 16:21,1016,acaiteria,Rio de Janeiro,RJ,31.96,C36799951,visa,credito,1,aproximacao,19.48,nao,1,0
+76429,2026-10-26 16:29,1053,farmacia,São Paulo,SP,73.01,C27867461,visa,debito,1,aproximacao,164.24,sim,1,0
+76430,2026-10-26 16:36,1049,moveis_e_decoracao,Recife,PE,1097.37,C38835748,mastercard,debito,1,chip,1672.12,nao,1,0
+76431,2026-10-26 17:04,1014,lanchonete,Fortaleza,CE,41.06,C43288101,mastercard,credito,1,chip,16.2,nao,1,0
+76432,2026-10-26 17:09,1014,lanchonete,Fortaleza,CE,41.06,C66608172,elo,debito,1,chip,51.29,nao,1,0
+76433,2026-10-26 17:57,1025,moveis_e_decoracao,São Luís,MA,692.46,C60507384,visa,debito,1,aproximacao,513.07,sim,1,0
+76434,2026-10-26 19:01,1031,salao_de_beleza,Ananindeua,PA,72.41,C55259246,visa,debito,1,chip,131.55,nao,1,0
+76435,2026-10-26 19:30,1015,farmacia,Belém,PA,93.47,C78528930,visa,credito,1,aproximacao,61.7,nao,1,0
+76436,2026-10-26 20:34,1045,padaria,Belo Horizonte,MG,30.02,C43186309,visa,debito,1,aproximacao,12.43,nao,1,0
+76437,2026-10-26 20:40,1043,lanchonete,São Luís,MA,34.19,C50943258,visa,credito,1,chip,29.96,sim,1,0
+76438,2026-10-26 21:17,1058,acaiteria,São Paulo,SP,27.16,C41118253,elo,credito,1,chip,65.46,sim,1,0
+76439,2026-10-26 23:23,1043,lanchonete,São Luís,MA,34.19,C57067698,visa,credito,1,aproximacao,21.82,sim,1,0
+76440,2026-10-27 07:05,1035,farmacia,Rio de Janeiro,RJ,106.1,C39977954,elo,credito,1,chip,269.07,nao,1,0
+76441,2026-10-27 07:12,1030,farmacia,Castanhal,PA,73.26,C47170080,visa,credito,1,chip,112.71,nao,1,0
+76442,2026-10-27 08:19,1008,padaria,Belo Horizonte,MG,44.03,C68430983,visa,credito,1,aproximacao,103.38,nao,1,0
+76443,2026-10-27 08:51,1005,farmacia,Rio de Janeiro,RJ,90.53,C52204494,mastercard,credito,1,aproximacao,169.86,sim,1,0
+76444,2026-10-27 09:28,1002,salao_de_beleza,Recife,PE,154.33,C28212084,elo,credito,1,aproximacao,213.09,nao,1,0
+76445,2026-10-27 09:38,1056,padaria,Rio de Janeiro,RJ,23.54,C18712913,mastercard,credito,1,aproximacao,31.5,nao,1,0
+76446,2026-10-27 09:43,1029,artesanato,Fortaleza,CE,144.1,C36275157,mastercard,credito,6,chip,982.35,sim,1,1
+76447,2026-10-27 10:07,1036,pet_shop,Recife,PE,167.56,C92388202,visa,debito,1,aproximacao,245.54,nao,1,0
+76448,2026-10-27 10:11,1025,moveis_e_decoracao,São Luís,MA,692.46,C65720717,visa,debito,1,aproximacao,583.5,nao,1,0
+76449,2026-10-27 10:17,1002,salao_de_beleza,Recife,PE,154.33,C95397213,visa,debito,1,aproximacao,93.61,nao,1,0
+76450,2026-10-27 10:43,1040,padaria,Curitiba,PR,28.05,C89861699,mastercard,credito,1,aproximacao,15.9,nao,1,0
+76451,2026-10-27 10:48,1015,farmacia,Belém,PA,93.47,C91299508,mastercard,debito,1,chip,131.59,nao,1,0
+76452,2026-10-27 11:53,1017,farmacia,Castanhal,PA,42.47,C43543210,elo,debito,1,digitada,73.33,nao,1,0
+76453,2026-10-27 11:53,1032,farmacia,São Paulo,SP,67.75,C51573832,mastercard,debito,1,aproximacao,151.27,sim,1,0
+76454,2026-10-27 12:08,1025,moveis_e_decoracao,São Luís,MA,692.46,C26605365,visa,debito,1,aproximacao,616.38,sim,1,0
+76455,2026-10-27 12:13,1027,salao_de_beleza,Fortaleza,CE,84.28,C62617495,amex,debito,1,chip,169.2,nao,1,0
+76456,2026-10-27 12:19,1049,moveis_e_decoracao,Recife,PE,1097.37,C32255102,visa,credito,5,aproximacao,855.6,sim,1,0
+76457,2026-10-27 12:23,1033,farmacia,Manaus,AM,79.26,C95769921,visa,credito,1,aproximacao,85.66,nao,1,0
+76458,2026-10-27 13:10,1034,pet_shop,Castanhal,PA,113.05,C48848518,visa,credito,1,aproximacao,125.64,sim,1,0
+76459,2026-10-27 13:53,1031,salao_de_beleza,Ananindeua,PA,72.41,C64159728,hipercard,debito,1,aproximacao,114.81,nao,1,0
+76460,2026-10-27 13:56,1051,farmacia,Ananindeua,PA,102.78,C61917486,visa,credito,1,chip,147.18,nao,1,0
+76461,2026-10-27 13:57,1031,salao_de_beleza,Ananindeua,PA,72.41,C98130217,visa,credito,1,aproximacao,68.67,nao,1,0
+76462,2026-10-27 14:26,1018,acaiteria,Curitiba,PR,36.77,C36904928,mastercard,credito,1,chip,72.02,nao,1,0
+76463,2026-10-27 15:20,1037,loja_de_roupas,Ananindeua,PA,220.67,C23709403,mastercard,credito,4,aproximacao,267.49,nao,1,0
+76464,2026-10-27 15:44,1051,farmacia,Ananindeua,PA,102.78,C93244735,elo,debito,1,chip,191.78,nao,1,0
+76465,2026-10-27 16:03,1016,acaiteria,Rio de Janeiro,RJ,31.96,C13685226,visa,credito,1,chip,19.85,nao,1,0
+76466,2026-10-27 16:13,1039,loja_de_roupas,Ananindeua,PA,177.56,C50214164,visa,credito,1,chip,121.49,sim,1,0
+76467,2026-10-27 16:18,1028,loja_de_roupas,São Paulo,SP,235.62,C73731005,visa,debito,1,chip,244.3,sim,1,0
+76468,2026-10-27 16:30,1025,moveis_e_decoracao,São Luís,MA,692.46,C21545499,mastercard,debito,1,chip,781.6,sim,1,0
+76469,2026-10-27 16:38,1037,loja_de_roupas,Ananindeua,PA,220.67,C21612705,visa,debito,1,aproximacao,270.54,nao,1,0
+76470,2026-10-27 16:49,1021,papelaria,Manaus,AM,63.34,C13116496,elo,debito,1,aproximacao,76.22,sim,1,0
+76471,2026-10-27 17:41,1052,salao_de_beleza,Salvador,BA,87.92,C68913177,mastercard,credito,1,aproximacao,138.96,nao,1,0
+76472,2026-10-27 18:11,1032,farmacia,São Paulo,SP,67.75,C40552997,visa,credito,1,aproximacao,77.09,nao,1,0
+76473,2026-10-27 19:59,1035,farmacia,Rio de Janeiro,RJ,106.1,C89918994,elo,debito,1,chip,133.62,nao,1,0
+76474,2026-10-27 22:44,1023,lanchonete,Fortaleza,CE,35.55,C54055180,visa,debito,1,chip,53.91,nao,1,0
+76475,2026-10-28 04:37,1042,pet_shop,Castanhal,PA,183.52,C31284531,mastercard,credito,8,digitada,2157.56,sim,1,1
+76476,2026-10-28 08:08,1042,pet_shop,Castanhal,PA,183.52,C83445041,hipercard,debito,1,aproximacao,137.09,nao,1,0
+76477,2026-10-28 08:17,1021,papelaria,Manaus,AM,63.34,C30865100,visa,credito,1,chip,63.95,sim,1,0
+76478,2026-10-28 09:13,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C21516017,visa,credito,5,aproximacao,1145.93,sim,1,0
+76479,2026-10-28 09:19,1019,padaria,São Paulo,SP,34.86,C42884061,mastercard,debito,1,aproximacao,40.96,nao,1,0
+76480,2026-10-28 09:20,1001,artesanato,Salvador,BA,154.61,C39077508,mastercard,credito,4,chip,198.56,nao,1,0
+76481,2026-10-28 09:39,1013,padaria,São Paulo,SP,38.61,C81499846,mastercard,credito,1,aproximacao,32.3,nao,1,0
+76482,2026-10-28 09:54,1036,pet_shop,Recife,PE,167.56,C23204247,mastercard,debito,1,chip,187.22,nao,1,0
+76483,2026-10-28 10:29,1026,moveis_e_decoracao,Manaus,AM,699.47,C86071475,visa,credito,12,aproximacao,382.66,nao,1,0
+76484,2026-10-28 11:00,1044,pet_shop,Curitiba,PR,192.98,C99947971,amex,credito,1,aproximacao,222.11,nao,1,0
+76485,2026-10-28 11:13,1027,salao_de_beleza,Fortaleza,CE,84.28,C81492716,mastercard,debito,1,chip,108.84,nao,1,0
+76486,2026-10-28 11:18,1041,moveis_e_decoracao,Castanhal,PA,1379.87,C56755279,visa,credito,6,aproximacao,4404.65,sim,1,0
+76487,2026-10-28 11:44,1007,artesanato,São Paulo,SP,56.57,C65467807,hipercard,credito,1,chip,74.58,nao,1,0
+76488,2026-10-28 13:07,1039,loja_de_roupas,Ananindeua,PA,177.56,C46282618,visa,credito,2,chip,373.78,nao,1,0
+76489,2026-10-28 13:25,1038,salao_de_beleza,Salvador,BA,156.99,C18162587,mastercard,debito,1,chip,145.09,nao,1,0
+76490,2026-10-28 13:31,1021,papelaria,Manaus,AM,63.34,C22314353,visa,credito,1,digitada,73.7,sim,1,0
+76491,2026-10-28 14:50,1049,moveis_e_decoracao,Recife,PE,1097.37,C90589771,elo,credito,1,chip,9461.63,sim,1,1
+76492,2026-10-28 15:02,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C52954788,visa,debito,1,aproximacao,232.08,nao,1,0
+76493,2026-10-28 15:13,1025,moveis_e_decoracao,São Luís,MA,692.46,C29472012,hipercard,credito,1,chip,363.93,nao,1,0
+76494,2026-10-28 15:51,1050,salao_de_beleza,Belo Horizonte,MG,175.95,C16777948,mastercard,debito,1,aproximacao,237.54,sim,1,0
+76495,2026-10-28 15:52,1026,moveis_e_decoracao,Manaus,AM,699.47,C11713073,visa,debito,1,aproximacao,1080.7,nao,1,0
+76496,2026-10-28 16:00,1048,pet_shop,Belém,PA,166.06,C73947949,mastercard,credito,1,chip,128.39,nao,1,0
+76497,2026-10-28 16:12,1003,padaria,Rio de Janeiro,RJ,42.8,C63431380,mastercard,credito,1,aproximacao,61.85,nao,1,0
+76498,2026-10-28 16:17,1032,farmacia,São Paulo,SP,67.75,C15420329,visa,credito,1,aproximacao,48.67,sim,1,0
+76499,2026-10-28 16:17,1028,loja_de_roupas,São Paulo,SP,235.62,C74945097,mastercard,credito,1,chip,223.35,nao,1,0
+76500,2026-10-28 16:32,1025,moveis_e_decoracao,São Luís,MA,692.46,C62312232,visa,credito,4,digitada,430.48,sim,1,0
+76501,2026-10-28 17:09,1047,farmacia,Curitiba,PR,49.9,C83727989,mastercard,debito,1,chip,80.32,nao,1,0
+76502,2026-10-28 17:34,1025,moveis_e_decoracao,São Luís,MA,692.46,C51961750,visa,credito,1,chip,1090.46,sim,1,0
+76503,2026-10-28 17:45,1037,loja_de_roupas,Ananindeua,PA,220.67,C81873012,elo,credito,1,aproximacao,115.86,sim,1,0
+76504,2026-10-28 17:45,1034,pet_shop,Castanhal,PA,113.05,C64302819,elo,credito,1,chip,128.05,nao,1,0
+76505,2026-10-28 17:55,1059,salao_de_beleza,Belém,PA,160.02,C13165838,elo,credito,1,chip,117.12,nao,1,0
+76506,2026-10-28 18:38,1018,acaiteria,Curitiba,PR,36.77,C71139045,visa,debito,1,aproximacao,52.66,nao,1,0
+76507,2026-10-28 18:55,1059,salao_de_beleza,Belém,PA,160.02,C69784326,visa,credito,4,chip,150.04,nao,1,0
+76508,2026-10-28 19:18,1010,acaiteria,Manaus,AM,27.62,C68718975,elo,credito,1,aproximacao,47.11,nao,1,0
+76509,2026-10-28 21:07,1018,acaiteria,Curitiba,PR,36.77,C32918517,visa,credito,1,chip,38.16,nao,1,0
+76510,2026-10-28 21:56,1055,farmacia,São Luís,MA,64.83,C21373932,mastercard,credito,1,chip,105.21,sim,1,0
+76511,2026-10-28 22:32,1024,lanchonete,Salvador,BA,29.13,C14751475,mastercard,credito,3,aproximacao,150.55,sim,1,0
+76512,2026-10-29 00:36,1014,lanchonete,Fortaleza,CE,41.06,C44579615,elo,credito,1,chip,33.89,nao,1,0
+76513,2026-10-29 01:37,1036,pet_shop,Recife,PE,167.56,C72458359,mastercard,credito,12,digitada,1977.27,sim,1,1
+76514,2026-10-29 04:21,1040,padaria,Curitiba,PR,28.05,C97945898,mastercard,credito,12,chip,812.99,sim,1,1
+76515,2026-10-29 08:07,1011,papelaria,Salvador,BA,69.94,C25569500,mastercard,debito,1,aproximacao,108.98,nao,1,0
+76516,2026-10-29 09:03,1046,padaria,Curitiba,PR,18.65,C47438961,mastercard,debito,1,chip,10.25,sim,1,0
+76517,2026-10-29 09:23,1019,padaria,São Paulo,SP,34.86,C61738473,visa,credito,1,aproximacao,25.87,nao,1,0
+76518,2026-10-29 09:32,1035,farmacia,Rio de Janeiro,RJ,106.1,C50827544,visa,credito,4,aproximacao,164.38,sim,1,0
+76519,2026-10-29 09:59,1044,pet_shop,Curitiba,PR,192.98,C93961070,visa,credito,2,chip,183.95,nao,1,0
+76520,2026-10-29 10:35,1025,moveis_e_decoracao,São Luís,MA,692.46,C64066052,visa,credito,6,aproximacao,699.98,nao,1,0
+76521,2026-10-29 10:37,1027,salao_de_beleza,Fortaleza,CE,84.28,C59802252,visa,debito,1,chip,119.37,nao,1,0
+76522,2026-10-29 10:41,1044,pet_shop,Curitiba,PR,192.98,C93961070,mastercard,credito,1,aproximacao,333.43,nao,1,0
+76523,2026-10-29 10:48,1001,artesanato,Salvador,BA,154.61,C97028512,mastercard,debito,1,aproximacao,209.09,nao,1,0
+76524,2026-10-29 10:54,1007,artesanato,São Paulo,SP,56.57,C98218430,mastercard,debito,1,chip,27.23,nao,1,0
+76525,2026-10-29 11:31,1049,moveis_e_decoracao,Recife,PE,1097.37,C42163266,visa,credito,2,chip,782.14,nao,1,0
+76526,2026-10-29 11:39,1016,acaiteria,Rio de Janeiro,RJ,31.96,C77498518,visa,credito,1,chip,33.94,nao,1,0
+76527,2026-10-29 12:06,1017,farmacia,Castanhal,PA,42.47,C79634861,elo,credito,1,aproximacao,29.36,nao,1,0
+76528,2026-10-29 12:25,1025,moveis_e_decoracao,São Luís,MA,692.46,C91848878,visa,credito,3,digitada,1166.44,nao,1,0
+76529,2026-10-29 13:28,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C29586567,visa,debito,1,chip,122.23,nao,1,0
+76530,2026-10-29 13:30,1028,loja_de_roupas,São Paulo,SP,235.62,C27078918,elo,debito,1,chip,204.57,nao,1,0
+76531,2026-10-29 13:31,1042,pet_shop,Castanhal,PA,183.52,C31620364,mastercard,credito,1,chip,141.62,nao,1,0
+76532,2026-10-29 13:32,1046,padaria,Curitiba,PR,18.65,C61287778,visa,credito,1,chip,13.17,nao,1,0
+76533,2026-10-29 14:09,1046,padaria,Curitiba,PR,18.65,C11789084,visa,credito,1,chip,23.82,sim,1,0
+76534,2026-10-29 14:10,1040,padaria,Curitiba,PR,28.05,C21322631,mastercard,credito,1,aproximacao,38.37,nao,1,0
+76535,2026-10-29 15:22,1013,padaria,São Paulo,SP,38.61,C98023846,mastercard,credito,1,chip,24.96,sim,1,0
+76536,2026-10-29 15:27,1047,farmacia,Curitiba,PR,49.9,C15501565,elo,credito,1,aproximacao,43.87,nao,1,0
+76537,2026-10-29 16:01,1026,moveis_e_decoracao,Manaus,AM,699.47,C38543785,mastercard,debito,1,aproximacao,297.17,nao,1,0
+76538,2026-10-29 16:19,1012,papelaria,Rio de Janeiro,RJ,60.95,C48964609,amex,credito,3,aproximacao,653.2,sim,1,1
+76539,2026-10-29 16:23,1044,pet_shop,Curitiba,PR,192.98,C24015309,mastercard,debito,1,chip,121.62,nao,1,0
+76540,2026-10-29 16:38,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C46070556,visa,credito,4,chip,218.78,nao,1,0
+76541,2026-10-29 16:39,1003,padaria,Rio de Janeiro,RJ,42.8,C34806453,mastercard,debito,1,aproximacao,53.71,sim,1,0
+76542,2026-10-29 16:46,1022,acaiteria,Belo Horizonte,MG,21.35,C20044033,visa,credito,1,chip,35.53,nao,1,0
+76543,2026-10-29 17:39,1025,moveis_e_decoracao,São Luís,MA,692.46,C62233617,visa,credito,4,aproximacao,598.35,sim,1,0
+76544,2026-10-29 17:43,1023,lanchonete,Fortaleza,CE,35.55,C52508390,visa,credito,1,aproximacao,57.68,sim,1,0
+76545,2026-10-29 18:26,1052,salao_de_beleza,Salvador,BA,87.92,C75745080,visa,debito,1,aproximacao,106.23,nao,1,0
+76546,2026-10-29 18:43,1009,loja_de_roupas,Rio de Janeiro,RJ,112.09,C85610344,mastercard,debito,1,aproximacao,116.0,nao,1,0
+76547,2026-10-29 18:52,1023,lanchonete,Fortaleza,CE,35.55,C55735062,mastercard,credito,1,chip,50.89,nao,1,0
+76548,2026-10-29 19:37,1014,lanchonete,Fortaleza,CE,41.06,C40461083,visa,credito,1,digitada,57.38,nao,1,0
+76549,2026-10-29 19:54,1045,padaria,Belo Horizonte,MG,30.02,C43186309,visa,credito,1,aproximacao,18.21,nao,1,0
+76550,2026-10-29 21:01,1032,farmacia,São Paulo,SP,67.75,C52157497,mastercard,debito,1,aproximacao,145.84,nao,1,0
+76551,2026-10-29 21:37,1043,lanchonete,São Luís,MA,34.19,C37235881,visa,credito,1,chip,52.17,sim,1,0
+76552,2026-10-29 22:24,1010,acaiteria,Manaus,AM,27.62,C38459273,mastercard,debito,1,aproximacao,21.22,nao,1,0
+76553,2026-10-29 22:36,1016,acaiteria,Rio de Janeiro,RJ,31.96,C69384786,elo,credito,1,chip,29.82,sim,1,0
+76554,2026-10-29 23:12,1023,lanchonete,Fortaleza,CE,35.55,C77284164,mastercard,credito,1,aproximacao,21.57,sim,1,0
+76555,2026-10-30 00:13,1024,lanchonete,Salvador,BA,29.13,C25231891,mastercard,credito,3,chip,190.13,sim,1,0
+76556,2026-10-30 06:25,1008,padaria,Belo Horizonte,MG,44.03,C33174337,visa,credito,1,aproximacao,25.78,nao,1,0
+76557,2026-10-30 06:31,1019,padaria,São Paulo,SP,34.86,C76122931,visa,debito,1,chip,47.34,nao,1,0
+76558,2026-10-30 08:00,1053,farmacia,São Paulo,SP,73.01,C46295468,mastercard,credito,3,aproximacao,309.97,sim,1,0
+76559,2026-10-30 08:16,1015,farmacia,Belém,PA,93.47,C16676008,elo,credito,1,chip,37.28,nao,1,0
+76560,2026-10-30 08:17,1040,padaria,Curitiba,PR,28.05,C51793109,visa,debito,1,chip,24.02,nao,1,0
+76561,2026-10-30 09:12,1038,salao_de_beleza,Salvador,BA,156.99,C56796538,mastercard,debito,1,aproximacao,81.98,sim,1,0
+76562,2026-10-30 09:17,1006,artesanato,Belo Horizonte,MG,183.97,C20506224,visa,credito,1,chip,149.41,sim,1,0
+76563,2026-10-30 09:23,1057,padaria,Fortaleza,CE,35.42,C88426817,visa,credito,1,aproximacao,19.47,nao,1,0
+76564,2026-10-30 09:36,1056,padaria,Rio de Janeiro,RJ,23.54,C55582692,hipercard,credito,1,chip,30.45,nao,1,0
+76565,2026-10-30 09:46,1045,padaria,Belo Horizonte,MG,30.02,C14627723,hipercard,credito,1,chip,42.67,nao,1,0
+76566,2026-10-30 10:02,1002,salao_de_beleza,Recife,PE,154.33,C79339339,visa,debito,1,aproximacao,191.3,sim,1,0
+76567,2026-10-30 10:14,1030,farmacia,Castanhal,PA,73.26,C92132446,amex,credito,1,aproximacao,121.32,nao,1,0
+76568,2026-10-30 10:24,1039,loja_de_roupas,Ananindeua,PA,177.56,C74780428,elo,debito,1,aproximacao,404.83,nao,1,0
+76569,2026-10-30 10:53,1021,papelaria,Manaus,AM,63.34,C14612368,mastercard,debito,1,chip,183.2,nao,1,0
+76570,2026-10-30 11:06,1018,acaiteria,Curitiba,PR,36.77,C99894574,mastercard,credito,1,chip,36.65,sim,1,0
+76571,2026-10-30 11:42,1036,pet_shop,Recife,PE,167.56,C85087030,visa,credito,1,aproximacao,160.53,nao,1,0
+76572,2026-10-30 12:05,1012,papelaria,Rio de Janeiro,RJ,60.95,C42842742,visa,credito,1,aproximacao,32.46,nao,1,0
+76573,2026-10-30 12:19,1060,salao_de_beleza,São Luís,MA,177.55,C58349699,elo,credito,1,aproximacao,404.36,nao,1,0
+76574,2026-10-30 12:20,1034,pet_shop,Castanhal,PA,113.05,C36642957,mastercard,credito,1,aproximacao,77.19,nao,1,0
+76575,2026-10-30 12:59,1016,acaiteria,Rio de Janeiro,RJ,31.96,C98012528,mastercard,credito,1,aproximacao,31.17,nao,1,0
+76576,2026-10-30 13:59,1008,padaria,Belo Horizonte,MG,44.03,C55638425,mastercard,credito,1,chip,19.58,sim,1,0
+76577,2026-10-30 14:23,1025,moveis_e_decoracao,São Luís,MA,692.46,C17150105,visa,debito,1,chip,1137.87,nao,1,0
+76578,2026-10-30 14:35,1030,farmacia,Castanhal,PA,73.26,C92791810,visa,credito,1,chip,66.23,nao,1,0
+76579,2026-10-30 14:38,1012,papelaria,Rio de Janeiro,RJ,60.95,C47368903,elo,debito,1,aproximacao,17.06,nao,1,0
+76580,2026-10-30 14:39,1053,farmacia,São Paulo,SP,73.01,C19413548,elo,debito,1,digitada,50.33,nao,1,0
+76581,2026-10-30 15:00,1019,padaria,São Paulo,SP,34.86,C13509006,mastercard,debito,1,aproximacao,37.07,sim,1,0
+76582,2026-10-30 15:56,1060,salao_de_beleza,São Luís,MA,177.55,C42791282,visa,credito,1,aproximacao,274.32,nao,1,0
+76583,2026-10-30 16:34,1048,pet_shop,Belém,PA,166.06,C27859723,elo,credito,2,chip,1772.46,sim,1,1
+76584,2026-10-30 16:44,1001,artesanato,Salvador,BA,154.61,C50370257,mastercard,debito,1,aproximacao,110.73,sim,1,0
+76585,2026-10-30 17:27,1049,moveis_e_decoracao,Recife,PE,1097.37,C47327132,mastercard,credito,4,aproximacao,752.31,nao,1,0
+76586,2026-10-30 18:09,1042,pet_shop,Castanhal,PA,183.52,C85899059,mastercard,debito,1,chip,235.5,nao,1,0
+76587,2026-10-30 18:12,1044,pet_shop,Curitiba,PR,192.98,C32449435,mastercard,credito,3,aproximacao,221.72,nao,1,0
+76588,2026-10-30 18:31,1060,salao_de_beleza,São Luís,MA,177.55,C65601001,visa,debito,1,aproximacao,205.44,nao,1,0
+76589,2026-10-30 19:12,1039,loja_de_roupas,Ananindeua,PA,177.56,C91637769,mastercard,debito,1,aproximacao,286.25,nao,1,0
+76590,2026-10-30 19:12,1053,farmacia,São Paulo,SP,73.01,C33168012,elo,credito,1,aproximacao,73.81,nao,1,0
+76591,2026-10-30 19:46,1027,salao_de_beleza,Fortaleza,CE,84.28,C47440843,mastercard,credito,1,aproximacao,81.56,sim,1,0
+76592,2026-10-30 19:52,1038,salao_de_beleza,Salvador,BA,156.99,C51498948,visa,credito,2,aproximacao,345.93,nao,1,0
+76593,2026-10-31 01:28,1051,farmacia,Ananindeua,PA,102.78,C13501103,visa,credito,12,digitada,1078.68,sim,1,1
+76594,2026-10-31 02:27,1008,padaria,Belo Horizonte,MG,44.03,C91816811,elo,credito,8,digitada,2295.58,sim,1,1
+76595,2026-10-31 02:29,1022,acaiteria,Belo Horizonte,MG,21.35,C76716904,mastercard,credito,12,chip,2073.61,sim,1,1
+76596,2026-10-31 03:23,1051,farmacia,Ananindeua,PA,102.78,C21413174,mastercard,credito,10,digitada,1230.28,sim,1,1
+76597,2026-10-31 08:14,1013,padaria,São Paulo,SP,38.61,C65244729,visa,credito,1,aproximacao,56.98,nao,1,0
+76598,2026-10-31 08:35,1046,padaria,Curitiba,PR,18.65,C59459037,mastercard,credito,3,chip,169.42,sim,1,1
+76599,2026-10-31 08:57,1019,padaria,São Paulo,SP,34.86,C50795192,visa,debito,1,digitada,71.03,nao,1,0
+76600,2026-10-31 09:03,1044,pet_shop,Curitiba,PR,192.98,C30124299,visa,credito,3,aproximacao,375.31,nao,1,0
+76601,2026-10-31 09:25,1007,artesanato,São Paulo,SP,56.57,C13811549,visa,credito,1,chip,30.93,nao,1,0
+76602,2026-10-31 09:27,1026,moveis_e_decoracao,Manaus,AM,699.47,C88985282,elo,credito,6,chip,607.89,sim,1,0
+76603,2026-10-31 09:35,1025,moveis_e_decoracao,São Luís,MA,692.46,C99040246,elo,credito,1,aproximacao,1240.93,sim,1,0
+76604,2026-10-31 09:38,1030,farmacia,Castanhal,PA,73.26,C44114742,visa,debito,1,chip,104.09,nao,1,0
+76605,2026-10-31 11:13,1034,pet_shop,Castanhal,PA,113.05,C76866597,visa,credito,1,aproximacao,153.36,nao,1,0
+76606,2026-10-31 12:15,1039,loja_de_roupas,Ananindeua,PA,177.56,C27054563,elo,credito,1,aproximacao,237.27,nao,1,0
+76607,2026-10-31 12:24,1047,farmacia,Curitiba,PR,49.9,C18348046,mastercard,debito,1,chip,85.24,nao,1,0
+76608,2026-10-31 12:30,1031,salao_de_beleza,Ananindeua,PA,72.41,C16091417,hipercard,credito,1,aproximacao,96.1,nao,1,0
+76609,2026-10-31 12:43,1059,salao_de_beleza,Belém,PA,160.02,C24177100,visa,debito,1,chip,167.21,nao,1,0
+76610,2026-10-31 12:52,1048,pet_shop,Belém,PA,166.06,C77342762,amex,credito,1,aproximacao,78.5,sim,1,0
+76611,2026-10-31 13:31,1040,padaria,Curitiba,PR,28.05,C57425069,elo,credito,1,aproximacao,15.08,sim,1,0
+76612,2026-10-31 13:34,1048,pet_shop,Belém,PA,166.06,C41367476,elo,debito,1,aproximacao,104.15,nao,1,0
+76613,2026-10-31 14:01,1006,artesanato,Belo Horizonte,MG,183.97,C21243131,visa,debito,1,aproximacao,138.91,nao,1,0
+76614,2026-10-31 14:02,1002,salao_de_beleza,Recife,PE,154.33,C88494592,visa,credito,2,chip,200.39,sim,1,0
+76615,2026-10-31 14:28,1032,farmacia,São Paulo,SP,67.75,C83525325,elo,debito,1,chip,84.98,sim,1,0
+76616,2026-10-31 14:43,1003,padaria,Rio de Janeiro,RJ,42.8,C64593654,elo,debito,1,aproximacao,83.7,sim,1,0
+76617,2026-10-31 16:07,1001,artesanato,Salvador,BA,154.61,C36429216,visa,credito,1,chip,101.62,sim,1,0
+76618,2026-10-31 16:11,1034,pet_shop,Castanhal,PA,113.05,C79511768,mastercard,debito,1,chip,65.26,nao,1,0
+76619,2026-10-31 17:13,1006,artesanato,Belo Horizonte,MG,183.97,C93501588,visa,credito,1,chip,236.01,nao,1,0
+76620,2026-10-31 17:15,1027,salao_de_beleza,Fortaleza,CE,84.28,C79877361,visa,credito,1,chip,203.1,nao,1,0
+76621,2026-10-31 18:05,1018,acaiteria,Curitiba,PR,36.77,C24859590,mastercard,credito,1,aproximacao,25.66,sim,1,0
+76622,2026-10-31 18:08,1012,papelaria,Rio de Janeiro,RJ,60.95,C91250955,visa,credito,1,aproximacao,35.61,nao,1,0
+76623,2026-10-31 18:49,1023,lanchonete,Fortaleza,CE,35.55,C86277799,visa,credito,1,aproximacao,23.23,sim,1,0
+76624,2026-10-31 21:47,1014,lanchonete,Fortaleza,CE,41.06,C12093085,visa,credito,1,chip,19.11,sim,1,0
+76625,2026-10-31 22:47,1016,acaiteria,Rio de Janeiro,RJ,31.96,C98698615,visa,credito,1,chip,58.16,nao,1,0
