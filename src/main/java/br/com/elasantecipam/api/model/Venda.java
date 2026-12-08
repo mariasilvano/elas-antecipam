@@ -23,10 +23,9 @@ public class Venda {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotNull(message = "A loja é obrigatória")
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "loja_id", nullable = false)
-    private Loja loja; // toda venda pertence obrigatoriamente a uma loja
+    @JoinColumn(name = "loja_id")
+    private Loja loja; // fica vazia até a venda ser atribuída a uma loja no cadastro
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "antecipacao_id")
@@ -59,27 +58,30 @@ public class Venda {
     @Column(length = 500)
     private String motivo; // texto explicando o motivo da recusa ou observação do analista
 
-    @NotNull(message = "A informação de cartão presente é obrigatória") // utilizando o Notnull para garantir que nenhuma venda seja salva em os dados necessário para a anlise
-    @Column(name = "cartao_presente", nullable = false)
-    private Boolean cartaoPresente;
+    // Os campos abaixo são os dados que o modelo de fraude usa (ver ml/modelo_antecipacao.ipynb).
+    // O NotNull garante que nenhuma venda seja salva sem o que a análise precisa.
 
-    @NotNull(message = "A informação de cartão novo na loja é obrigatória")
-    @Column(name = "cartao_novo_na_loja", nullable = false)
-    private Boolean cartaoNovoNaLoja;
+    @NotNull(message = "O tipo de pagamento é obrigatório")
+    @Column(name = "tipo_pagamento", nullable = false)
+    private String tipoPagamento; // credito ou debito
 
-    @NotNull(message = "A quantidade de tentativas recusadas em 24h é obrigatória")
-    @Column(name = "tentativas_recusadas_24h", nullable = false)
-    private Integer tentativasRecusadas24h;
+    @NotNull(message = "O modo de captura é obrigatório")
+    @Column(name = "modo_captura", nullable = false)
+    private String modoCaptura; // aproximacao, chip ou digitada
 
-    @NotNull(message = "A quantidade de vendas com o mesmo cartão em 24h é obrigatória")
-    @Column(name = "vendas_mesmo_cartao_24h", nullable = false)
-    private Integer vendasMesmoCartao24h;
+    @NotNull(message = "A informação de cliente novo é obrigatória")
+    @Column(name = "cliente_novo", nullable = false)
+    private Boolean clienteNovo;
 
-    @NotNull(message = "O ticket médio do lojista é obrigatório")
-    @Column(name = "ticket_medio_lojista", nullable = false, precision = 15, scale = 2)
-    private BigDecimal ticketMedioLojista; // vai ajudar a o nosso modelo indentificar compras muito acima do padrão.
+    @NotNull(message = "A quantidade de vendas do cartão em 10 minutos é obrigatória")
+    @Column(name = "vendas_cartao_10min", nullable = false)
+    private Integer vendasCartao10min; // conta a própria venda, então o mínimo é 1
 
-    @NotNull(message = "A idade do cadastro do lojista em dias é obrigatória")
-    @Column(name = "idade_cadastro_lojista_dias", nullable = false)
-    private Integer idadeCadastroLojistaDias;
+    @NotNull(message = "A categoria da loja é obrigatória")
+    @Column(name = "categoria_loja", nullable = false)
+    private String categoriaLoja;
+
+    @NotNull(message = "O ticket médio da loja é obrigatório")
+    @Column(name = "ticket_medio_loja", nullable = false, precision = 15, scale = 2)
+    private BigDecimal ticketMedioLoja; // ajuda o modelo a identificar compras muito acima do padrão
 }
