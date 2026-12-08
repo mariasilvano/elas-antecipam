@@ -2,11 +2,18 @@ package br.com.elasantecipam.api.service;
 
 import br.com.elasantecipam.api.dto.CadastroLojaDTO;
 import br.com.elasantecipam.api.dto.LojaResponseDTO;
+import br.com.elasantecipam.api.exception.RecursoNaoEncontradoException;
+import br.com.elasantecipam.api.exception.CnpjDuplicadoException;
+import br.com.elasantecipam.api.exception.ContaDuplicadaException;
+import br.com.elasantecipam.api.exception.EmailDuplicadoException;
 import br.com.elasantecipam.api.model.Loja;
 import br.com.elasantecipam.api.model.Usuario;
+import br.com.elasantecipam.api.model.Venda;
 import br.com.elasantecipam.api.model.enums.Perfil;
 import br.com.elasantecipam.api.repository.LojaRepository;
 import br.com.elasantecipam.api.repository.UsuarioRepository;
+import br.com.elasantecipam.api.repository.VendaRepository;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -19,21 +26,28 @@ public class LojaService {
     private final LojaRepository lojaRepository;
     private final UsuarioRepository usuarioRepository;
 
-    public LojaService(LojaRepository lojaRepository, UsuarioRepository usuarioRepository) {
+    private final VendaRepository vendaRepository;
+
+    private final PasswordEncoder passwordEncoder;
+
+    public LojaService(LojaRepository lojaRepository, UsuarioRepository usuarioRepository,
+                       VendaRepository vendaRepository, PasswordEncoder passwordEncoder) {
         this.lojaRepository = lojaRepository;
         this.usuarioRepository = usuarioRepository;
+        this.vendaRepository = vendaRepository;
+        this.passwordEncoder = passwordEncoder;
     }
 
     @Transactional
     public LojaResponseDTO cadastrar(CadastroLojaDTO dto) {
         if (usuarioRepository.existsByEmail(dto.email())) {
-            throw new IllegalArgumentException("E-mail já cadastrado no sistema.");
+            throw new EmailDuplicadoException();
         }
         if (lojaRepository.existsByCnpj(dto.cnpj())) {
-            throw new IllegalArgumentException("CNPJ já cadastrado.");
+            throw new CnpjDuplicadoException();
         }
         if (lojaRepository.existsByConta(dto.conta())) {
-            throw new IllegalArgumentException("Número de conta já está em uso.");
+            throw new ContaDuplicadaException();
         }
 
         Usuario usuario = Usuario.builder()
@@ -41,7 +55,7 @@ public class LojaService {
                 .email(dto.email())
                 .dataNascimento(dto.dataNascimento())
                 .perfil(Perfil.LOJISTA)
-                .senha(dto.senha())
+                .senha(passwordEncoder.encode(dto.senha()))
                 .build();
 
         Usuario usuarioSalvo = usuarioRepository.save(usuario);
@@ -54,12 +68,19 @@ public class LojaService {
                 .saldo(BigDecimal.ZERO)
                 .build();
 
-        return new LojaResponseDTO(lojaRepository.save(loja));
+        Loja lojaSalva = lojaRepository.save(loja);
+
+        // a loja nova recebe até 5 vendas que ainda não têm dono
+        List<Venda> vendasLivres = vendaRepository.findTop5ByLojaIsNullOrderByIdAsc();
+        vendasLivres.forEach(venda -> venda.setLoja(lojaSalva));
+        vendaRepository.saveAll(vendasLivres);
+
+        return new LojaResponseDTO(lojaSalva);
     }
 
     public Loja buscarEntidadePorId(Long id) {
         return lojaRepository.findById(id)
-                .orElseThrow(() -> new IllegalArgumentException("Loja não encontrada."));
+                .orElseThrow(() -> new RecursoNaoEncontradoException("Loja não encontrada."));
     }
 
     public LojaResponseDTO buscarPorId(Long id) {
