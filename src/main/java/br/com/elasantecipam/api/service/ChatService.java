@@ -18,6 +18,10 @@ public class ChatService {
         this.chatClient = chatClient;
     }
 
+
+
+
+
     public ChatResponseDTO conversar(ChatRequestDTO request) {
         String sessionId = (request.conversationId() != null && !request.conversationId().isBlank())
                 ? request.conversationId()

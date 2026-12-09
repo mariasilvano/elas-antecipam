@@ -1,5 +1,6 @@
 package br.com.elasantecipam.api.config;
 
+import br.com.elasantecipam.api.service.ChatTools;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
 import org.springframework.ai.chat.memory.ChatMemory;
@@ -22,11 +23,13 @@ public class ChatConfig {
                 .maxMessages(20)
                 .build();
     }
+
     @Bean
-    public ChatClient chatClient(ChatClient.Builder builder, ChatMemory chatMemory) {
+    public ChatClient chatClient(ChatClient.Builder builder, ChatMemory chatMemory, ChatTools chatTools) {
         return builder
                 .defaultSystem(systemPrompt)
                 .defaultAdvisors(MessageChatMemoryAdvisor.builder(chatMemory).build())
+                .defaultTools(chatTools)
                 .build();
     }
 }
