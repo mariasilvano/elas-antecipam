@@ -40,7 +40,8 @@ public class LojaService {
 
     @Transactional
     public LojaResponseDTO cadastrar(CadastroLojaDTO dto) {
-        if (usuarioRepository.existsByEmail(dto.email())) {
+        String emailNormalizado = dto.email().trim().toLowerCase();
+        if (usuarioRepository.existsByEmailIgnoreCase(emailNormalizado)) {
             throw new EmailDuplicadoException();
         }
         if (lojaRepository.existsByCnpj(dto.cnpj())) {
@@ -51,8 +52,8 @@ public class LojaService {
         }
 
         Usuario usuario = Usuario.builder()
-                .nome(dto.nomeUsuario())
-                .email(dto.email())
+                .nome(dto.nomeUsuario().trim())
+                .email(emailNormalizado)
                 .dataNascimento(dto.dataNascimento())
                 .perfil(Perfil.LOJISTA)
                 .senha(passwordEncoder.encode(dto.senha()))
@@ -91,5 +92,26 @@ public class LojaService {
         return lojaRepository.findAll().stream()
                 .map(LojaResponseDTO::new)
                 .toList();
+    }
+
+    public List<LojaResponseDTO> listarParaUsuario(Usuario usuario) {
+        if (usuario != null && usuario.getPerfil() == Perfil.LOJISTA) {
+            return lojaRepository.findByUsuarioId(usuario.getId())
+                    .map(LojaResponseDTO::new)
+                    .map(List::of)
+                    .orElse(List.of());
+        }
+        return listarTodas();
+    }
+
+    public void validarAcessoALoja(Long lojaId, Usuario usuario) {
+        if (usuario == null || usuario.getPerfil() != Perfil.LOJISTA) {
+            return;
+        }
+        Loja loja = buscarEntidadePorId(lojaId);
+        if (!loja.getUsuario().getId().equals(usuario.getId())) {
+            throw new org.springframework.security.access.AccessDeniedException(
+                    "Você só pode acessar os dados da sua própria loja.");
+        }
     }
 }

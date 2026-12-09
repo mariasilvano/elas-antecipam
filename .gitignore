@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+.env
+.env.local
+application.properties.idea/
+node_modules/
