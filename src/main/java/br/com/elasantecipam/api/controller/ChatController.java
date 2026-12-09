@@ -8,6 +8,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @RequestMapping("/api/chat")
@@ -25,7 +26,10 @@ public class ChatController{
         return ResponseEntity.ok(chatService.conversar(request));
     }
 
-
-
+    // a Ella abre a conversa se apresentando (chamado ao abrir o chat e ao reiniciar a conversa)
+    @PostMapping("/iniciar")
+    public ResponseEntity<ChatResponseDTO> iniciarConversa(@RequestParam(required = false) String conversationId){
+        return ResponseEntity.ok(chatService.iniciar(conversationId));
     }
 
+}

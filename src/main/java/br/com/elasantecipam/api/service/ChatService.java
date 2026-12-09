@@ -12,29 +12,50 @@ import org.springframework.stereotype.Service;
 @Service
 public class ChatService {
 
+    // instrução interna que pede a primeira mensagem; o lojista nunca vê este texto
+    private static final String PEDIDO_APRESENTACAO =
+            "O lojista acabou de abrir o chat. Apresente-se pelo seu nome (Ella), "
+                    + "dê as boas-vindas em uma ou duas frases curtas e pergunte como pode ajudar.";
+
     private final ChatClient chatClient;
 
     public ChatService(ChatClient chatClient) {
         this.chatClient = chatClient;
     }
 
-
-
-
-
     public ChatResponseDTO conversar(ChatRequestDTO request) {
-        String sessionId = (request.conversationId() != null && !request.conversationId().isBlank())
-                ? request.conversationId()
-                : "sessao-padrao";
+        return enviar(sessaoDe(request.conversationId()), request.mensagem());
+    }
 
+    // primeira mensagem da conversa, gerada pela própria Ella
+    public ChatResponseDTO iniciar(String conversationId) {
+        return enviar(sessaoDe(conversationId), PEDIDO_APRESENTACAO);
+    }
+
+    private String sessaoDe(String conversationId) {
+        return (conversationId != null && !conversationId.isBlank())
+                ? conversationId
+                : "sessao-padrao";
+    }
+
+    private ChatResponseDTO enviar(String sessionId, String mensagem) {
         try {
             String resposta = chatClient.prompt()
-                    .user(request.mensagem())
+                    .user(mensagem)
                     .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, sessionId))
                     .call()
                     .content();
 
+            if (resposta == null || resposta.isBlank()) {
+                throw new AssistenteIndisponivelException(
+                        "A assistente virtual não conseguiu gerar uma resposta no momento. Tente novamente.",
+                        HttpStatus.SERVICE_UNAVAILABLE
+                );
+            }
+
             return new ChatResponseDTO(resposta);
+        } catch (AssistenteIndisponivelException ex) {
+            throw ex;
         } catch (Exception ex) {
             String detalhe = ex.getMessage() != null ? ex.getMessage().toLowerCase() : "";
 
