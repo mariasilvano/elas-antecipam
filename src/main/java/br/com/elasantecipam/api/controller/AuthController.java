@@ -33,6 +33,20 @@ public class AuthController {
         this.lojaRepository = lojaRepository;
         this.passwordEncoder = passwordEncoder;
         this.tokenService = tokenService;
+import br.com.elasantecipam.api.service.AuthService;
+import jakarta.validation.Valid;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/auth")
+@CrossOrigin(origins = "*")
+public class AuthController {
+
+    private final AuthService authService;
+
+    public AuthController(AuthService authService) {
+        this.authService = authService;
     }
 
     @PostMapping("/login")
@@ -58,5 +72,6 @@ public class AuthController {
                 usuario.getPerfil().name(),
                 lojaId
         ));
+        return ResponseEntity.ok(authService.login(dto));
     }
 }

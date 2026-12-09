@@ -2,6 +2,8 @@ package br.com.elasantecipam.api.security;
 
 import br.com.elasantecipam.api.repository.UsuarioRepository;
 import com.auth0.jwt.exceptions.JWTVerificationException;
+import br.com.elasantecipam.api.security.TokenService;
+import io.jsonwebtoken.Claims;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -44,6 +46,18 @@ public class FiltroJwt extends OncePerRequestFilter {
             } catch (JWTVerificationException | IllegalStateException ex) {
                 SecurityContextHolder.clearContext();
             }
+
+    public FiltroJwt(TokenService tokenService) {
+        this.tokenService = tokenService;
+    }
+
+    @Override
+    protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response,
+                                    FilterChain filterChain) throws ServletException, IOException {
+        String cabecalho = request.getHeader("Authorization");
+
+        if (cabecalho != null && cabecalho.startsWith("Bearer ")) {
+            tokenService.validar(cabecalho.substring(7)).ifPresent(this::autenticar);
         }
 
         filterChain.doFilter(request, response);
@@ -55,5 +69,15 @@ public class FiltroJwt extends OncePerRequestFilter {
             return header.substring(7).trim();
         }
         return null;
+    }
+}
+    private void autenticar(Claims claims) {
+        String perfil = claims.get("perfil", String.class);
+        List<SimpleGrantedAuthority> permissoes = perfil == null
+                ? List.of()
+                : List.of(new SimpleGrantedAuthority("ROLE_" + perfil));
+
+        SecurityContextHolder.getContext().setAuthentication(
+                new UsernamePasswordAuthenticationToken(claims.getSubject(), null, permissoes));
     }
 }
