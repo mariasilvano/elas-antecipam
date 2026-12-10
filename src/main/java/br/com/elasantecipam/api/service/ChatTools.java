@@ -32,7 +32,7 @@ public class ChatTools {
             description = "Consulta o saldo atual e o resumo de vendas por status (DISPONIVEL, EM_ANALISE, ANTECIPADA, RECUSADA) de uma loja pelo NOME da loja."
     )
     public Map<String, Object> consultarResumoLoja(
-            @ToolParam(description = "Nome da loja (ou parte do nome), como o lojista informou") String nomeLoja) {
+            @ToolParam(description = "Nome da loja a ser consultada") String nomeLoja) {
         if (nomeLoja == null || nomeLoja.isBlank()) {
             return Map.of("erro", "Informe o nome da loja.");
         }
@@ -76,13 +76,25 @@ public class ChatTools {
             }
         }
 
+        Map<String, Long> contagemFormatada = new LinkedHashMap<>();
+        for (StatusVenda status : StatusVenda.values()) {
+            String label = switch (status) {
+                case DISPONIVEL -> "Disponível";
+                case EM_ANALISE -> "Em análise";
+                case ANTECIPADA -> "Antecipada";
+                case RECUSADA -> "Recusada";
+            };
+            contagemFormatada.put(label, contagemPorStatus.get(status));
+        }
+
         Map<String, Object> resumo = new LinkedHashMap<>();
         resumo.put("lojaId", loja.getId());
         resumo.put("nomeLoja", loja.getNome());
         resumo.put("saldoAtual", loja.getSaldo());
         resumo.put("totalVendas", vendas.size());
-        resumo.put("vendasPorStatus", contagemPorStatus);
+        resumo.put("vendasPorStatus", contagemFormatada);
         resumo.put("valorDisponivel", totalDisponivel.setScale(2, RoundingMode.HALF_UP));
         return resumo;
+
     }
 }
