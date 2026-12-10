@@ -53,7 +53,7 @@ public class ChatService {
                 );
             }
 
-            return new ChatResponseDTO(resposta);
+            return new ChatResponseDTO(formatarTextoSemMarkdown(resposta));
         } catch (AssistenteIndisponivelException ex) {
             throw ex;
         } catch (Exception ex) {
@@ -76,5 +76,16 @@ public class ChatService {
                     HttpStatus.SERVICE_UNAVAILABLE
             );
         }
+    }
+
+    private String formatarTextoSemMarkdown(String texto) {
+        return texto
+                .replaceAll("(?m)^#{1,6}\\s+", "")
+                .replace("**", "")
+                .replace("__", "")
+                .replace("`", "")
+                .replaceAll("(?m)^[-*]\\s+", "• ")
+                .replaceAll("\\n{3,}", "\n\n")
+                .trim();
     }
 }
